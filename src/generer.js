@@ -60,7 +60,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   }
 
   // Un H1 par page, jamais deux fois le même : on précise le lieu, puis la date
-  const h1 = new Set(['Voyagerieur', 'À propos', 'Mentions légales', 'Déviation', 'Sans panneau', 'Recherche', ...Object.values(lieux).map(l => l.nom)].map(cle));
+  const h1 = new Set(['Voyagerieur', 'À propos', 'Mentions légales', 'Déviation', 'Sans panneau', 'Recherche', 'Monde', ...Object.values(lieux).map(l => l.nom)].map(cle));
   for (const v of [...videos].reverse().filter(v => v.url)) {
     const jour = new Date(v.publie).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris' });
     const essais = [v.titre, `${v.titre} ${v.lieu.a}`, `${v.titre} (${jour})`, `${v.titre} (${jour}, ${v.id})`];
@@ -143,6 +143,21 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune), histoire],
     donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes, histoire,
   });
+  // Monde : toujours présente, même sans vidéo, car son adresse est publiée. Paroles de David (29/12/2026)
+  const versMonde = (id, nom) => parLieu.has(id) ? `<a href="${esc(chemin0)}monde/${id}/">${nom}</a>` : nom;
+  const nbPays = pays.filter(p => p.lieu.id !== 'paris').length;
+  const recit = `<div class="texte"><h2>Pourquoi je filme mes voyages</h2>
+<p>Mon premier voyage, c’était au ${versMonde('vietnam', 'Vietnam')}. J’y ai eu un déclic : la vie, on n’en a qu’une, et je veux parcourir le monde pendant que je le peux encore.</p>
+<p>Au début, je filmais pour garder des souvenirs, et pour faire marrer mes copains et ma famille. Les retours étaient bons, alors j’ai continué. Je filme le monde tel qu’il est, vu d’un smartphone, avec ses galères et ses beautés.</p>
+<h2>Le pays qui m’a le plus surpris</h2>
+<p>C’est l’${versMonde('inde', 'Inde')}. En mode local et sans chichis, la vie y est dix fois moins chère qu’en France. Et quel choc de culture : les gens, les odeurs, les couleurs ! Un pays absolument stupéfiant.</p></div>`;
+  const longuesMondiales = mondiales.filter(v => !v.short).slice(0, 12);
+  ajouter('monde/', 'monde', {
+    titre: 'Vidéos de voyage drôles : le monde avec humour | Voyagerieur',
+    description: `Des vidéos de voyage drôles${nbPays > 1 ? ` dans ${nbPays} pays` : ''}, filmées au smartphone : galères, rencontres et fous rires, pays par pays, avec Voyagerieur.`,
+    fond: [pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(longuesMondiales), recit],
+    donnees: [ariane([['Accueil', ''], ['Monde', 'monde/']])], pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), dernieres: longuesMondiales, recit,
+  });
   // Des titres entiers seulement, tant qu'ils tiennent dans la description
   const avecTitres = (debut, l) => {
     let s = debut;
@@ -158,7 +173,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
       titre: [enPays ? `Voyage ${lieu.a} en vidéo, avec humour | Voyagerieur` : `${lieu.nom} en vidéo : l’humour normand avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
       description: l.length ? avecTitres(intro, principales.length ? principales : petits) : intro,
       fond: [intro, resumeListe(l)], indexable: l.length > 0,
-      donnees: [ariane([['Accueil', ''], ...(enPays ? [] : [['Normandie', 'normandie/']]), [lieu.nom, chemin]])],
+      donnees: [ariane([['Accueil', ''], enPays ? ['Monde', 'monde/'] : ['Normandie', 'normandie/'], [lieu.nom, chemin]])],
       lieu, intro, videos: principales, shorts: petits, voisines: proches({ lieu, themes: [...new Set(l.flatMap(v => v.themes))] }, 4),
     });
   };
@@ -175,7 +190,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
       id: v.id, titre: complet, description: v.resume || `${v.titre}, une vidéo de Voyagerieur tournée ${l.a}.`, fond: fondVideo(v), v,
       donnees: [
         { '@type': 'VideoObject', name: v.titre, description: v.resume || v.titre, thumbnailUrl: [thumb], uploadDate: v.publie, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: site + v.url, inLanguage: 'fr', ...(v.duree ? { duration: duree(v.duree) } : {}) },
-        ariane([['Accueil', ''], ...(l.type === 'commune' ? [['Normandie', 'normandie/']] : []), [l.nom, urlLieu], [v.titre, v.url]]),
+        ariane([['Accueil', ''], ...(l.type === 'region' ? [] : [enPays ? ['Monde', 'monde/'] : ['Normandie', 'normandie/']]), [l.nom, urlLieu], [v.titre, v.url]]),
       ],
       memeLieu: parLieu.get(l.id).filter(x => x !== v).sort((a, b) => !!b.url - !!a.url || recent(a, b)).slice(0, 4), ailleurs: proches(v, 4),
     });

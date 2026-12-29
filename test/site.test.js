@@ -42,6 +42,14 @@ test('texte hostile échappé partout', () => {
   assert.ok(!s.fichiers.get('flux.xml').includes('<script>'));
   assert.deepEqual(auditer(s, ressources).blocages, []);
 });
+test('page Monde : toujours là, indexable, et reliée aux pays', () => {
+  const vide = generer(avec({ [id(1)]: video() })).pages.get('monde/');
+  assert.ok(vide?.indexable);
+  const s = generer(avec({ [id(1)]: video({ titre: 'TIRANA: la fête' }) }));
+  assert.match(s.pages.get('monde/').html, /href="\/monde\/albanie\/"/);
+  assert.match(s.pages.get('monde/albanie/').html, /href="\/monde\/">Monde<\/a><\/li><li><span aria-current/);
+});
+
 test('description courte : une carte sans page ; Short bien décrit : une page', () => {
   const s = generer(avec({ [id(1)]: video({ description: 'Trop court.' }), [id(2)]: video({ titre: 'CAEN: un Short', short: true }) }));
   assert.equal(s.adresses[id(1)], undefined);
