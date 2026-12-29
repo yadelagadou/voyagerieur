@@ -10,7 +10,7 @@ process.env.SITE_URL = `http://localhost:${port}/`;
 await import('./generer.js');
 
 const racine = resolve(fileURLToPath(new URL('../dist', import.meta.url)));
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg' };
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg' };
 const repondre = async (req, res) => {
   try {
     let f = resolve(join(racine, decodeURIComponent(new URL(req.url, 'http://x').pathname)));
@@ -18,7 +18,9 @@ const repondre = async (req, res) => {
     if (!extname(f)) f = join(f, 'index.html');
     const corps = await readFile(f);
     res.writeHead(200, { 'content-type': types[extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' }).end(corps);
-  } catch { res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' }).end('Page introuvable'); }
+  } catch { // comme GitHub Pages : la page 404 du site
+    res.writeHead(404, { 'content-type': 'text/html; charset=utf-8' }).end(await readFile(join(racine, '404.html')).catch(() => 'Page introuvable'));
+  }
 };
 
 // localhost peut désigner 127.0.0.1 ou ::1 selon le navigateur : on écoute sur les deux

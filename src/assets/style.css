@@ -123,3 +123,14 @@ a.ecran:hover .lire{background:#fff}
 .communes{display:flex;flex-wrap:wrap;gap:1.2rem 1.8rem;margin-bottom:3.5rem}.communes .entree{font-size:1.3rem;color:var(--noir);text-decoration:none}.communes span{font-weight:600;margin-left:.3rem}.communes a:hover{text-decoration:underline}
 .suite .bande+h2{margin-top:3.5rem}.suite .duo+h2{margin-top:3.5rem}
 .suite a:focus-visible,.normandie a:focus-visible,.monde a:focus-visible{outline-color:#fff;box-shadow:0 0 0 4px var(--noir)}
+/* Recherche */
+.loupe{display:grid;place-items:center;width:44px;height:44px}.loupe svg{width:28px;height:28px}
+.chercher{background:#fff;color:var(--noir);border:3px solid var(--noir);border-radius:8px;padding:1rem;width:min(34rem,100%);margin-top:1rem}
+.chercher label{display:block;font-weight:700;margin-bottom:.5rem}.chercher span{display:flex;flex-wrap:wrap;gap:.6rem}
+.chercher input{flex:1 1 12rem;min-width:0;font:inherit;font-size:1.15rem;color:inherit;background:#fff;border:2px solid var(--noir);border-radius:5px;padding:.5rem .7rem}
+.chercher input:focus-visible{outline:4px solid var(--bleu);outline-offset:1px}
+.chercher .fleche{border:0;cursor:pointer;font-size:1.1rem;margin-top:0}
+.bilan{font-size:1.25rem;font-weight:700}.bilan:not(:empty){margin-bottom:1.8rem}.trouvees:not(:empty){margin-bottom:3.5rem}
+.communes .bleu{font-size:1.2rem;color:#fff;text-decoration:none;margin-left:.2em}
+@media(max-width:560px){header .cadre{gap:.6rem .35rem}header .fleche.jaune{font-size:.88rem;padding-inline:.9em 1.5em}header nav ul{flex-wrap:wrap}}
+@media(max-width:350px){header nav ul{gap:.35rem}header nav .fleche{font-size:.82rem}}

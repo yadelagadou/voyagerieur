@@ -1,4 +1,5 @@
 // Dessins SVG du site : vache, boue, herbe
+export const loupe = '<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="13" cy="13" r="9"/><path d="m20 20 9 9"/></svg>';
 const H='M0 38C-62 -4 -56 -50 -27 -50C-8 -50 0 -36 0 -30C0 -36 8 -50 27 -50C56 -50 62 -4 0 38Z';
 const dessinVache = (c,fleur=true)=>`<svg class="vache" viewBox="0 0 400 390" aria-hidden="true" focusable="false">
 <g stroke="${c.trait}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">

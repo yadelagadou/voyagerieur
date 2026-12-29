@@ -60,7 +60,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   }
 
   // Un H1 par page, jamais deux fois le même : on précise le lieu, puis la date
-  const h1 = new Set(['Voyagerieur', 'À propos', 'Mentions légales', 'Déviation', 'Sans panneau', ...Object.values(lieux).map(l => l.nom)].map(cle));
+  const h1 = new Set(['Voyagerieur', 'À propos', 'Mentions légales', 'Déviation', 'Sans panneau', 'Recherche', ...Object.values(lieux).map(l => l.nom)].map(cle));
   for (const v of [...videos].reverse().filter(v => v.url)) {
     const jour = new Date(v.publie).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris' });
     const essais = [v.titre, `${v.titre} ${v.lieu.a}`, `${v.titre} (${jour})`, `${v.titre} (${jour}, ${v.id})`];
@@ -163,6 +163,12 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
     titre: 'Vidéos sans panneau | Voyagerieur', description: 'Les vidéos de Voyagerieur dont le lieu n’est pas encore indiqué.', indexable: false,
     fond: resumeListe(enVrac), h1: 'Sans panneau', contenu: '<p>Ces vidéos n’ont pas encore de lieu. Elles se regardent très bien quand même.</p>', videos: enVrac,
   });
+  const panneaux = [...parLieu].filter(([id]) => lieux[id].type !== 'region').map(([id, l]) => ({ lieu: lieux[id], url: `${lieux[id].type === 'pays' ? 'monde' : 'normandie'}/${id}/`, total: l.length }))
+    .sort((a, b) => a.lieu.nom.localeCompare(b.lieu.nom, 'fr'));
+  ajouter('recherche/', 'recherche', {
+    titre: 'Chercher une vidéo | Voyagerieur', description: 'Chercher une vidéo de Voyagerieur par commune, par pays ou par sujet.', indexable: false,
+    fond: panneaux.map(p => [p.url, p.total]), lieux: panneaux,
+  });
   ajouter('a-propos/', 'simple', {
     titre: 'À propos de David et de Voyagerieur', description: 'Qui se cache derrière Voyagerieur et Yadelagadou ? David, un smartphone, la Normandie et le monde.', h1: 'À propos', fond: 'v1',
     donnees: [ariane([['Accueil', ''], ['À propos', 'a-propos/']])],
@@ -178,7 +184,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
 <h2>Vidéos et données personnelles</h2><p>Ce site ne dépose aucun cookie et ne mesure pas votre visite. Les vignettes viennent des serveurs de YouTube. Le lecteur YouTube ne se charge que si vous lancez une vidéo : les règles de confidentialité de Google s’appliquent alors.</p>`,
   });
   ajouter('404.html', 'simple', {
-    titre: 'Page introuvable | Voyagerieur', description: 'Cette page n’existe pas ou plus.', indexable: false, h1: 'Déviation', fond: 'v1',
+    titre: 'Page introuvable | Voyagerieur', description: 'Cette page n’existe pas ou plus.', indexable: false, h1: 'Déviation', fond: 'v1', avecRecherche: true,
     contenu: `<p>Oh la vache ! Cette page n’existe pas. Reprenez la route par <a href="${esc(new URL(site).pathname)}">l’accueil</a> ou par <a href="${esc(new URL(site).pathname)}normandie/">la Normandie</a>.</p>`,
   });
 
@@ -194,6 +200,11 @@ ${[...pages.values()].filter(p => p.indexable).map(p => {
 </urlset>
 `);
   fichiers.set('robots.txt', provisoire ? 'User-agent: *\nAllow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
+  // Index de la recherche : t titre, l lieu, p pays, u adresse, i vidéo, x texte sans accents
+  fichiers.set('recherche.json', JSON.stringify(videos.map(v => ({
+    t: v.titre, ...(v.lieu ? { l: v.lieu.nom } : {}), ...(v.lieu?.type === 'pays' ? { p: 1 } : {}), u: v.url ? new URL(site).pathname + v.url : lienYoutube(v), i: v.id,
+    x: cle([v.titre, v.lieu?.nom, v.lieu && v.lieu.type !== 'pays' ? 'normandie' : '', v.themes.join(' '), v.short ? 'short' : '', v.resume, enTexte(v.blocs)].filter(Boolean).join(' ')).slice(0, 1200),
+  }))));
   fichiers.set('flux.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Voyagerieur</title><link>${xml(site)}</link><description>Les dernières vidéos de Voyagerieur, en Normandie et ailleurs.</description><language>fr</language><atom:link href="${xml(site)}flux.xml" rel="self" type="application/rss+xml"/>
 ${videos.slice(0, 20).map(v => `<item><title>${xml(v.titre)}</title><link>${xml(v.url ? site + v.url : lienYoutube(v))}</link><guid isPermaLink="false">youtube:${v.id}</guid><pubDate>${new Date(v.publie).toUTCString()}</pubDate>${v.resume ? `<description>${xml(v.resume)}</description>` : ''}</item>`).join('\n')}

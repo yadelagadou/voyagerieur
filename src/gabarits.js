@@ -1,5 +1,5 @@
 // Gabarits HTML. Tout texte venant des données passe par esc().
-import { vache, boue, herbe, triangle } from './dessins.js';
+import { vache, boue, herbe, triangle, loupe } from './dessins.js';
 
 export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const YOUTUBE = 'https://www.youtube.com/@voyagerieur';
@@ -24,7 +24,9 @@ export function gabarits({ site, noindexPartout, son = false }) {
   const lien = v => v.url ? `href="${base}${v.url}"` : `href="${esc(lienYoutube(v))}" ${EXT}`;
   const panneau = l => l.type === 'pays' ? 'bleu' : 'entree';
 
-  function page({ chemin, titre, description, sortie, corps, indexable = true, donnees = [], vue }) {
+  const chercher = (index = '') => `<form class="chercher" role="search" action="${base}recherche/"${index && ` data-index="${base}${index}"`}><label for="q">Une commune, un pays, une bêtise</label><span><input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search"><button class="fleche">Chercher</button></span></form>`;
+
+  function page({ chemin, titre, description, sortie, corps, indexable = true, donnees = [], vue, script }) {
     const url = site + chemin;
     const json = donnees.map(d => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...d }).replace(/</g, '\\u003c')}</script>`).join('\n');
     const [img, w, h] = vue ? vignette(vue, true) : [];
@@ -48,13 +50,13 @@ ${img ? `<meta property="og:image" content="${img}">\n<meta property="og:image:w
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preload" href="${base}assets/polices/overpass.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${base}assets/style.css">
-<script type="module" src="${base}assets/site.js"></script>
+<script type="module" src="${base}assets/site.js"></script>${script ? `\n<script type="module" src="${base}assets/${script}"></script>` : ''}
 ${json}
 </head>
 <body>
 <a class="eviter" href="#contenu">Aller au contenu</a>
 <header><div class="cadre"><a class="logo" href="${base}">Voyagerieur</a>
-<nav aria-label="Principale"><ul><li><a class="fleche" href="${base}normandie/">Normandie</a></li><li><a class="fleche" href="${base}#monde">Monde</a></li><li><a class="fleche" href="${base}#shorts">Shorts</a></li></ul></nav>${abo('abo')}</div></header>
+<nav aria-label="Principale"><ul><li><a class="fleche" href="${base}normandie/">Normandie</a></li><li><a class="fleche" href="${base}#monde">Monde</a></li><li><a class="fleche" href="${base}#shorts">Shorts</a></li></ul></nav><a class="loupe" href="${base}recherche/" aria-label="Chercher une vidéo">${loupe}</a>${abo('abo')}</div></header>
 <main id="contenu">
 ${corps}
 </main>
@@ -123,10 +125,16 @@ ${infos ? `<section class="suite"><div class="cadre">${infos}</div></section>` :
       });
     },
 
-    simple: ({ h1, contenu, suite = '', videos, ...p }) => page({
+    recherche: ({ lieux, ...p }) => page({
+      ...p, sortie: 'Recherche', script: 'recherche.js',
+      corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], ['Recherche']])}<div class="mat"><h1><span class="entree nom petit">Recherche</span></h1>${chercher('recherche.json')}</div></div>${herbe}</section>
+<section class="suite"><div class="cadre"><p class="bilan" role="status"></p><ul class="grille trouvees"></ul><h2>Ou suivez les panneaux</h2><ul class="communes">${lieux.map(({ lieu, url, total }) => `<li><a class="${panneau(lieu)}" href="${base}${url}">${esc(lieu.nom)}</a> <span>${nombre(total)}</span></li>`).join('')}</ul></div></section>`,
+    }),
+
+    simple: ({ h1, contenu, suite = '', videos, avecRecherche, ...p }) => page({
       ...p, sortie: h1,
       corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], [h1]])}<div class="mat"><h1><span class="entree nom petit">${esc(h1)}</span></h1></div></div>${herbe}</section>
-<section class="recit"><div class="cadre"><div class="texte">${contenu}${suite}</div></div></section>${videos?.length ? `<section class="suite"><div class="cadre">${grille(videos)}</div></section>` : ''}`,
+<section class="recit"><div class="cadre"><div class="texte">${contenu}${suite}${avecRecherche ? chercher() : ''}</div></div></section>${videos?.length ? `<section class="suite"><div class="cadre">${grille(videos)}</div></section>` : ''}`,
     }),
   };
 }
