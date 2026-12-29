@@ -55,7 +55,12 @@
       ["Ma plus grosse galère : la carte bancaire", "Impossible de réserver en ligne avec ma carte. Le code de vérification arrivait sur mon 06 français, et moi, comme toujours en voyage, j’avais pris une carte SIM locale. Le code partait donc d’un côté, et moi j’étais de l’autre."],
       ["Mes conseils pour voyager en Inde", "Installez Google Pay : là-bas, c’est instauré partout. Vérifiez quand même avant le départ que cela marche avec votre carte, car en Inde l’application repose surtout sur des comptes bancaires indiens.", "Et n’hésitez pas à prendre l’avion. C’est un pays immense, et sinon, c’est parti pour 48 heures de bus. Cela dit, j’ai aussi testé [l’avion en panne et la baston dans le bus](FUqvkl89Tjo)."]
     ] },
-  "maroc": { "nom": "Maroc", "type": "pays", "a": "au Maroc", "alias": ["Morocco", "Tanger", "Tangier", "Fès", "Meknès"] },
+  "maroc": { "nom": "Maroc", "type": "pays", "a": "au Maroc", "alias": ["Morocco", "Tanger", "Tangier", "Fès", "Meknès"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire au Maroc", "Les lieux insolites ! [Un tabac-charcutier à Tanger](i2av6u9YQW8), un chanteur de rue à la ramasse, [un dentiste d’un autre temps à Fès](UvZJ-_8BPMI)… Non, vraiment, c’est à voir : ça fait partie de ce que j’ai pu tourner de plus drôle. Commencez par [le côté insolite de Fès](FMh5OcczAb4) ou par [mon aventure en solo à Tanger](Fl_W6bwVWS4)."],
+      ["Ma plus grosse galère : les souks et les médinas", "On s’y perd, ce sont de vrais labyrinthes. Et si on demande sa route, c’est bakchich obligatoire !"],
+      ["Mon conseil pour voyager au Maroc", "Marchez à pied et perdez-vous dans les médinas. Ça peut être stressant, mais c’est toujours une aventure !"]
+    ] },
   "thailande": { "nom": "Thaïlande", "type": "pays", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"],
     "recit": [
       ["Mes meilleurs moments en Thaïlande", "Les échanges avec les locaux. Ils sont vraiment, mais vraiment chaleureux, généreux et accueillants ! À voir en vidéo : [chez l’habitant](DZA7xsptnF8) et [l’auto-stop en Thaïlande](BXQ6uyA2p-Q)."],
