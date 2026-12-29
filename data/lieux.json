@@ -30,7 +30,12 @@
   "evrecy": { "nom": "Évrecy", "type": "commune", "a": "à Évrecy" },
   "deauville": { "nom": "Deauville", "type": "commune" },
   "bresil": { "nom": "Brésil", "type": "pays", "a": "au Brésil", "alias": ["Brasil", "Brazil", "Rio de Janeiro", "Salvador de Bahia", "São Paulo"] },
-  "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"] },
+  "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire en Albanie", "Les déconnades avec ma femme ! Tout est dans [ma vidéo d’Albanie](1gUoBan_J3A), et aussi dans [le piège à ours](TPC1eKQGEAo)."],
+      ["Ma plus grosse galère : les routes", "Elles sont chaotiques, et pas toujours sécurisées…"],
+      ["Mes conseils pour voyager en Albanie", "Louez une voiture. Sinon, c’est pas jouable : il y a très peu de transports en commun !", "Les paysages sont magnifiques, et [la gastronomie](rC18WceUikM) est incroyable !"]
+    ] },
   "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Tunisie", "La scène au [Café des Délices, à Sidi Bou Saïd](pPdOvjSciOI), celui de la chanson de Patrick Bruel. La plus rigolote du voyage !"],
