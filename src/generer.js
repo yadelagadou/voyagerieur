@@ -164,10 +164,10 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     for (const v of l.slice(0, 6)) { const t = `${s} ${v.titre}${/[.!?…]$/.test(v.titre) ? '' : '.'}`; if (t.length <= 155) s = t; }
     return couper(s);
   };
-  // « recit » dans data/lieux.json : [titre, paragraphe, …], avec des liens [texte](ID de la vidéo)
+  // « recit » dans data/lieux.json : [titre, paragraphe, …], avec des liens [texte](ID de la vidéo) : sa page, sinon YouTube
   const raconter = recit => !recit?.length ? '' : `<div class="texte">${recit.map(([titre, ...p]) => `<h2>${esc(titre)}</h2>${p.map(t => `<p>${esc(t).replace(/ (?=[:;!?»])/g, '\u00a0').replace(/\[([^\]]+)\]\(([\w-]{11})\)/g, (_, nom, id) => {
     const v = videos.find(x => x.id === id);
-    return v?.url ? `<a href="${esc(chemin0 + v.url)}">${nom}</a>` : nom;
+    return !v ? nom : v.url ? `<a href="${esc(chemin0 + v.url)}">${nom}</a>` : `<a href="${esc(lienYoutube(v))}" target="_blank" rel="noopener">${nom}</a>`;
   })}</p>`).join('')}`).join('')}</div>`;
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;

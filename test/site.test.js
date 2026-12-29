@@ -43,10 +43,10 @@ test('texte hostile échappé partout', () => {
   assert.deepEqual(auditer(s, ressources).blocages, []);
 });
 test('récit d’un lieu : échappé, et liens seulement vers des pages qui existent', () => {
-  const d = avec({ [id(1)]: video() });
-  d.lieux = { ...d.lieux, caen: { ...d.lieux.caen, recit: [['Rire <b>', `Voir [la fête](${id(1)}) et [rien](${id(9)}).`]] } };
+  const d = avec({ [id(1)]: video(), [id(2)]: video({ titre: 'CAEN: court', description: '' }) });
+  d.lieux = { ...d.lieux, caen: { ...d.lieux.caen, recit: [['Rire <b>', `Voir [la fête](${id(1)}) et [rien](${id(9)}). [Court](${id(2)})`]] } };
   const h = generer(d).pages.get('normandie/caen/').html;
-  assert.match(h, /<h2>Rire &lt;b&gt;<\/h2><p>Voir <a href="\/normandie\/caen\/[^"]+">la fête<\/a> et rien\.<\/p>/);
+  assert.match(h, /<h2>Rire &lt;b&gt;<\/h2><p>Voir <a href="\/normandie\/caen\/[^"]+">la fête<\/a> et rien\. <a href="https:\/\/www\.youtube\.com\/watch\?v=[^"]+" target="_blank" rel="noopener">Court<\/a><\/p>/);
 });
 
 test('page Monde : toujours là, indexable, et reliée aux pays', () => {

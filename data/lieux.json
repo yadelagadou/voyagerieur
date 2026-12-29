@@ -36,7 +36,12 @@
   "philippines": { "nom": "Philippines", "type": "pays", "a": "aux Philippines", "alias": ["Cebu"] },
   "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"] },
   "egypte": { "nom": "Égypte", "type": "pays", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"] },
-  "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"] },
+  "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire au Cambodge", "À Phnom Penh, j’ai rencontré Philippe, un Français qui vend des crêpes sur sa mobylette. [Il m’a pris pour Marc Jolivet !](YjDt4gdUCtw) Du coup, il était tout content que je le filme, vous pensez bien !"],
+      ["Ma plus grosse galère : voyager entre deux vagues de Covid", "J’y suis allé entre deux périodes de Covid, et ça, c’était plutôt culotté ! À l’époque, si le test était positif, on vous gardait en quarantaine sur place, dans des lieux sordides. Heureusement pour moi, plus de stress que de mal. J’en ai quand même tiré une vidéo : [le Cambodge et ses défis bureaucratiques](sVvY33AVIns).", "L’autre galère, c’est la communication : là-bas, on ne parle pas beaucoup l’anglais. Ou alors très mal !"],
+      ["Mon conseil pour voyager au Cambodge", "Comme partout, attention dans les bidonvilles : il faut avoir le cœur et la sensibilité bien accrochés."]
+    ] },
   "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"] },
   "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"] },
   "inde": { "nom": "Inde", "type": "pays", "a": "en Inde", "alias": ["India", "Mumbai", "Goa", "New Delhi", "Delhi", "Chennai", "Cochin"],
