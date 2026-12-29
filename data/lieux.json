@@ -15,7 +15,12 @@
   "bagnoles-de-l-orne": { "nom": "Bagnoles-de-l’Orne", "type": "commune" },
   "brectouville": { "nom": "Brectouville", "type": "commune" },
   "breville-sur-mer": { "nom": "Bréville-sur-Mer", "type": "commune" },
-  "caen": { "nom": "Caen", "type": "commune" },
+  "caen": { "nom": "Caen", "type": "commune",
+    "recit": [
+      ["Mon meilleur souvenir de tournage à Caen", "Ma rencontre avec Monsieur Micro-ondes, au [carnaval étudiant de Caen 2026](a9rqw3nkY7w). Il se promenait avec un micro-ondes sur la tête. Des carnavals, j’en ai couvert, mais ça, je n’avais jamais vu !"],
+      ["Mon plus gros fou rire", "Toujours au carnaval, je vais voir le stand des secours et je demande de l’alcool et de la drogue. Réponse : « Non, c’est que de l’eau. » Et heureusement qu’ils sont là !"],
+      ["Mes conseils pour le carnaval étudiant de Caen", "N’ayez pas peur des kilomètres à pied, et attention aux bousculades. Au milieu du cortège, dès que ça pousse un peu, il faut vraiment faire attention."]
+    ] },
   "chalandrey": { "nom": "Chalandrey", "type": "commune" },
   "dives-sur-mer": { "nom": "Dives-sur-Mer", "type": "commune" },
   "epinay-sur-odon": { "nom": "Épinay-sur-Odon", "type": "commune" },
