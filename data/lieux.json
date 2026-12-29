@@ -27,6 +27,7 @@
   "port-en-bessin": { "nom": "Port-en-Bessin-Huppain", "type": "commune", "alias": ["Port en Bessin"] },
   "saint-pierre-sur-dives": { "nom": "Saint-Pierre-sur-Dives", "type": "commune" },
   "vire": { "nom": "Vire", "type": "commune" },
+  "evrecy": { "nom": "Évrecy", "type": "commune", "a": "à Évrecy" },
   "deauville": { "nom": "Deauville", "type": "commune" },
   "bresil": { "nom": "Brésil", "type": "pays", "a": "au Brésil", "alias": ["Brasil", "Brazil", "Rio de Janeiro", "Salvador de Bahia", "São Paulo"] },
   "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"] },
