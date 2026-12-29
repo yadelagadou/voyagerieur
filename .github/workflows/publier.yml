@@ -1,0 +1,64 @@
+name: Publier le site
+
+on:
+  schedule:
+    - cron: '17 */3 * * *' # toutes les 3 h ; la minute 17 évite l'heure pile, très chargée chez GitHub
+  workflow_dispatch: # bouton « Run workflow »
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publier
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    env:
+      # Variable du dépôt. Tant qu'elle n'existe pas, on publie la version provisoire, en noindex
+      SITE_URL: ${{ vars.SITE_URL || 'https://yadelagadou.github.io/voyagerieur/' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Tests
+        if: github.event_name != 'schedule'
+        run: npm test
+      - name: Lire le flux YouTube
+        id: synchro
+        run: npm run synchro
+      - name: Générer et auditer
+        run: node scripts/generer.js --enregistrer
+      - name: Enregistrer les données
+        # même si l'audit bloque : une vidéo peut quitter le flux avant la réparation
+        if: ${{ !cancelled() && steps.synchro.outcome == 'success' }}
+        run: |
+          git add -A data
+          if git diff --cached --quiet; then echo "Aucune donnée nouvelle"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Données : mise à jour automatique"
+          for essai in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+          done
+          exit 1
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploiement
+        uses: actions/deploy-pages@v5
+      - name: Prévenir si YouTube ne répond plus depuis 24 h
+        run: node scripts/synchroniser.js --alerte

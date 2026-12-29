@@ -1,0 +1,44 @@
+# Voyagerieur
+
+Site statique de https://voyagerieur.com : des vidéos drôles, en Normandie et ailleurs.
+Aucune dépendance, il faut seulement Node 22.
+
+| Commande | Effet |
+|---|---|
+| `npm run voir` | Site local sur http://localhost:4321 |
+| `npm run seo` | Génère `dist/`, audite et écrit `rapport-seo.md` |
+| `npm run synchro` | Lit le flux YouTube et met à jour `data/videos.json` |
+| `npm test` | Tests |
+
+## Publication automatique
+Le workflow **Publier le site** tourne toutes les 3 h, à chaque modification de `main`, et à la demande :
+onglet *Actions* > *Publier le site* > *Run workflow*. Le rapport SEO s'affiche dans le résumé de chaque passage.
+
+GitHub peut retarder un passage planifié. Un passage raté est rattrapé par le suivant.
+
+## Depuis le téléphone
+Sur github.com, ouvrir le fichier dans `data/`, crayon, modifier, *Commit changes*. Le site se republie seul.
+
+- **`voyages.json`** : pendant ces dates (incluses, heure de Paris), une vidéo sans lieu va dans ce pays.
+- **`overrides.json`** : corrections à la main, par identifiant de vidéo. Exemple :
+  ```json
+  "abcdefghijk": { "titre": "Mon titre", "lieu": "bresil", "texte": ["Un paragraphe."], "infos": ["Entrée libre"], "masquer": false }
+  ```
+- **`lieux.json`** : ajouter une commune ou un pays.
+
+Une virgule oubliée ? La publication s'arrête, GitHub envoie un e-mail et le site en ligne ne change pas.
+
+## Quand GitHub envoie un e-mail
+Le site en ligne reste tel quel. Ouvrir le lien de l'e-mail : l'étape en rouge explique le problème.
+- **Lire le flux YouTube** ne bloque jamais. Après 24 h de panne, la dernière étape échoue exprès pour prévenir.
+- **Générer et auditer** : lire les lignes « BLOQUÉ » ou « illisible ».
+
+## Workflow désactivé après une longue inactivité
+Dans un dépôt public, GitHub désactive les tâches planifiées après 60 jours sans activité.
+Pour réactiver : onglet *Actions* > *Publier le site* > *Enable workflow*.
+
+## Adresse du site
+La variable de dépôt `SITE_URL` (*Settings* > *Secrets and variables* > *Actions* > *Variables*) décide de tout.
+- Absente : version provisoire https://yadelagadou.github.io/voyagerieur/, en `noindex`.
+- `https://voyagerieur.com/` : version finale. Les adresses des pages sont alors figées dans `data/adresses.json`,
+  qu'il ne faut ni supprimer ni modifier.

@@ -1,0 +1,208 @@
+// Transforme les données en pages. Aucune écriture sur disque ici : c'est plus simple à tester.
+import { gabarits, esc, lienYoutube, vignette, YOUTUBE, INSTAGRAM } from './gabarits.js';
+import { trouverLieu, trouverThemes } from './classer.js';
+import { lireDescription, nettoyerTitre, enTexte, couper, slug, cle, hashtags } from './texte.js';
+import { createHash } from 'node:crypto';
+
+export const DOMAINE = 'https://voyagerieur.com/';
+export const SEUIL = 300;
+const ID = /^[\w-]{11}$/;
+const recent = (a, b) => b.publie.localeCompare(a.publie) || a.id.localeCompare(b.id);
+const duree = s => `PT${Math.floor(s / 3600) ? Math.floor(s / 3600) + 'H' : ''}${Math.floor(s / 60) % 60 ? Math.floor(s / 60) % 60 + 'M' : ''}${s % 60 || s < 60 ? s % 60 + 'S' : ''}`;
+
+export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString(), exclues = new Map(), son = false } = {}) {
+  if (!site.endsWith('/')) site += '/';
+  const provisoire = site !== DOMAINE;
+  const lieux = Object.fromEntries(Object.entries(d.lieux).map(([id, l]) => [id, { a: `à ${l.nom}`, ...l, id }]));
+  const g = gabarits({ site, noindexPartout: provisoire, son });
+  const adresses = { ...d.adresses };
+  const prises = new Set(Object.values(adresses));
+  const ecartees = [], signalements = [], videos = [];
+
+  // 1. Fiches : une vidéo inutilisable est écartée, jamais bloquante
+  for (const [id, x] of Object.entries(d.videos)) {
+    const o = d.overrides[id] || {};
+    const ecarter = raison => ecartees.push({ id, titre: x?.titre || '', raison });
+    if (o.masquer) continue;
+    if (exclues.has(id)) { ecarter(exclues.get(id)); continue; }
+    if (!ID.test(id)) { ecarter('identifiant YouTube invalide'); continue; }
+    if (!x || Number.isNaN(Date.parse(x.publie))) { ecarter('date de publication absente ou invalide'); continue; }
+    const titre = o.titre || nettoyerTitre(x.titre || '');
+    if (!/[\p{L}\p{N}]/u.test(titre)) { ecarter('titre vide'); continue; }
+    const { lieu, par } = trouverLieu(x, { lieux, voyages: d.voyages, manuel: o.lieu });
+    if (!lieu) signalements.push({ id, titre, message: par === 'inconnu' ? 'lieu inconnu : rangée dans « À classer »' : par });
+    const tags = hashtags(`${x.titre} ${x.description || ''}`).map(cle);
+    const lu = lireDescription(x.description, x.duree);
+    const blocs = o.texte ? o.texte.map(p => ({ p })) : lu.blocs;
+    const vertical = o.vertical ?? (x.short || tags.includes('vertical') || tags.includes('shorts') || false);
+    videos.push({
+      id, titre, publie: new Date(x.publie).toISOString(), duree: x.duree, hd: x.hd, sansPortrait: x.sansPortrait, vertical,
+      short: x.short || tags.includes('shorts') || false,
+      lieu: lieu ? lieux[lieu] : null, blocs, chapitres: lu.chapitres, infos: o.infos,
+      resume: o.resume || (blocs.length ? couper(enTexte(blocs)) : ''),
+      longueur: enTexte(blocs).length, ecrit: !!o.texte, adresse: o.adresse,
+      themes: trouverThemes(`${x.titre} ${titre} ${tags.join(' ')}`, d.themes),
+    });
+  }
+  videos.sort(recent);
+
+  // 2. Adresses : une adresse déjà publiée ne change plus et sa page ne disparaît plus
+  for (const v of [...videos].reverse()) {
+    if (adresses[v.id]) { v.url = adresses[v.id]; if (!v.lieu) v.lieu = lieux[v.url.split('/')[1]] || null; if (v.lieu) continue; }
+    delete v.url;
+    if (!v.lieu || v.lieu.type === 'region' || !(v.ecrit || v.longueur >= SEUIL)) continue;
+    const debut = `${v.lieu.type === 'pays' ? 'monde' : 'normandie'}/${v.lieu.id}/`;
+    let nom = v.adresse || slug(v.titre) || v.id.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    let url = `${debut}${nom}/`;
+    for (let n = 2; prises.has(url); n++) url = `${debut}${nom}-${n}/`;
+    prises.add(url);
+    adresses[v.id] = v.url = url;
+  }
+
+  // Un H1 par page, jamais deux fois le même : on précise le lieu, puis la date
+  const h1 = new Set(['Voyagerieur', 'À propos', 'Mentions légales', 'Déviation', 'Sans panneau', ...Object.values(lieux).map(l => l.nom)].map(cle));
+  for (const v of [...videos].reverse().filter(v => v.url)) {
+    const jour = new Date(v.publie).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris' });
+    const essais = [v.titre, `${v.titre} ${v.lieu.a}`, `${v.titre} (${jour})`, `${v.titre} (${jour}, ${v.id})`];
+    v.titre = essais.find(t => !h1.has(cle(t)));
+    h1.add(cle(v.titre));
+  }
+
+  // 3. Pages
+  const pages = new Map();
+  const titres = new Set(), descriptions = new Set();
+  const unique = (deja, s, suffixe) => { let t = s; for (let n = 2; deja.has(t); n++) t = `${s} ${suffixe}${n > 2 ? ` ${n}` : ''}`; deja.add(t); return t; };
+  const ariane = etapes => ({ '@type': 'BreadcrumbList', itemListElement: etapes.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + u })) });
+  const ajouter = (chemin, gabarit, { titre, description, fond, id, indexable = true, donnees = [], ...reste }) => {
+    const suffixe = id ? `(${new Date(fond.publie).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris' })})` : '(suite)';
+    titre = unique(titres, titre, suffixe);
+    description = unique(descriptions, description, suffixe);
+    const empreinte = createHash('sha256').update(JSON.stringify([titre, description, fond])).digest('hex').slice(0, 16);
+    const avant = d.etat[chemin];
+    const modifie = avant?.empreinte === empreinte ? avant.modifie : maintenant;
+    pages.set(chemin, { chemin, id, indexable, empreinte, modifie, video: reste.v, html: g[gabarit]({ chemin, titre, description, indexable, donnees, ...reste }) });
+  };
+
+  const classees = videos.filter(v => v.lieu), enVrac = videos.filter(v => !v.lieu);
+  const parLieu = new Map();
+  for (const v of classees) parLieu.set(v.lieu.id, [...(parLieu.get(v.lieu.id) || []), v]);
+  const normandes = classees.filter(v => v.lieu.type !== 'pays'), mondiales = classees.filter(v => v.lieu.type === 'pays');
+  const longues = l => l.filter(v => !v.short || v.url);
+  const proches = (v, n) => {
+    const commun = x => x.themes.filter(t => v.themes.includes(t)).length;
+    const pool = longues(v.lieu.type === 'pays' ? mondiales : normandes).filter(x => x.lieu.id !== v.lieu.id);
+    return pool.sort((a, b) => commun(b) - commun(a) || !!b.url - !!a.url || recent(a, b)).slice(0, n);
+  };
+  const fondVideo = v => ({ id: v.id, titre: v.titre, publie: v.publie, blocs: v.blocs, infos: v.infos, chapitres: v.chapitres });
+  const resumeListe = l => l.map(v => [v.id, v.titre, v.resume]);
+
+  // Accueil
+  const longuesNormandes = normandes.filter(v => !v.short);
+  const une = longuesNormandes[0];
+  const choisies = (d.accueil?.normandie || []).map(id => normandes.find(v => v.id === id)).filter(Boolean);
+  const cartes = [...new Set([...choisies, ...longuesNormandes])].filter(v => v !== une).slice(0, 8);
+  const pays = [...parLieu.entries()].filter(([id]) => lieux[id].type === 'pays')
+    .map(([id, l]) => ({ lieu: lieux[id], derniere: longues(l)[0] || l[0], total: l.length }))
+    .sort((a, b) => recent(a.derniere, b.derniere));
+  const shorts = videos.filter(v => v.short).slice(0, 12);
+  ajouter('', 'accueil', {
+    titre: 'Voyagerieur : vidéos drôles de Normandie et du monde',
+    description: 'Des vidéos drôles, filmées au smartphone : fêtes de village, foires et caisses à savon en Normandie, et rencontres dans le monde entier.',
+    fond: [une?.id, resumeListe(cartes), pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(shorts)],
+    donnees: [
+      { '@type': 'WebSite', '@id': `${site}#site`, name: 'Voyagerieur', url: site, inLanguage: 'fr', publisher: { '@id': `${site}#david` } },
+      { '@type': 'Person', '@id': `${site}#david`, name: 'David', alternateName: 'Voyagerieur', url: site, sameAs: [YOUTUBE, INSTAGRAM] },
+    ],
+    une, normandie: cartes, pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), shorts, enVrac: enVrac.length,
+  });
+
+  // Normandie, communes et pays
+  const communes = [...parLieu.entries()].filter(([id]) => lieux[id].type === 'commune').map(([id, l]) => ({ lieu: lieux[id], videos: l }))
+    .sort((a, b) => a.lieu.nom.localeCompare(b.lieu.nom, 'fr'));
+  const vedettes = parLieu.get('normandie') || [];
+  ajouter('normandie/', 'normandie', {
+    titre: 'Normandie en vidéo : Yadelagadou, l’humour normand',
+    description: `Yadelagadou, c’est la Normandie de Voyagerieur : ${communes.length} communes filmées au smartphone, leurs fêtes, leurs foires et leurs habitants.`,
+    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(vedettes)],
+    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, vedettes,
+  });
+  const pageLieu = (lieu, l) => {
+    const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;
+    const principales = longues(l), petits = l.filter(v => !principales.includes(v));
+    const intro = !l.length ? `Ouverture de la route en janvier 2027. Les vidéos tournées ${lieu.a} arriveront ici.`
+      : lieu.intro || `${l.length > 1 ? `${l.length} vidéos tournées` : 'Une vidéo tournée'} ${lieu.a} par Voyagerieur, au smartphone et avec le sourire.`;
+    ajouter(chemin, 'lieu', {
+      titre: [`${lieu.nom} en vidéo : ${enPays ? 'voyage et humour' : 'l’humour normand'} avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
+      description: couper(l.length ? `${intro} ${(principales.length ? principales : petits).slice(0, 2).map(v => v.titre).join(' ; ')}.` : intro),
+      fond: [intro, resumeListe(l)], indexable: l.length > 0,
+      donnees: [ariane([['Accueil', ''], ...(enPays ? [] : [['Normandie', 'normandie/']]), [lieu.nom, chemin]])],
+      lieu, intro, videos: principales, shorts: petits, voisines: proches({ lieu, themes: [...new Set(l.flatMap(v => v.themes))] }, 4),
+    });
+  };
+  for (const [id, l] of parLieu) if (lieux[id].type !== 'region') pageLieu(lieux[id], l);
+  if (lieux.bresil && !parLieu.has('bresil')) pageLieu(lieux.bresil, []);
+
+  // Vidéos
+  for (const v of classees.filter(v => v.url)) {
+    const l = v.lieu, enPays = l.type === 'pays';
+    const complet = cle(v.titre).includes(cle(l.nom)) || `${v.titre} | ${l.nom}`.length > 60 ? v.titre : `${v.titre} | ${l.nom}`;
+    const urlLieu = l.type === 'region' ? 'normandie/' : `${enPays ? 'monde' : 'normandie'}/${l.id}/`;
+    const [thumb] = vignette(v, true);
+    ajouter(v.url, 'video', {
+      id: v.id, titre: complet, description: v.resume || `${v.titre}, une vidéo de Voyagerieur tournée ${l.a}.`, fond: fondVideo(v), v,
+      donnees: [
+        { '@type': 'VideoObject', name: v.titre, description: v.resume || v.titre, thumbnailUrl: [thumb], uploadDate: v.publie, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: site + v.url, inLanguage: 'fr', ...(v.duree ? { duration: duree(v.duree) } : {}) },
+        ariane([['Accueil', ''], ...(l.type === 'commune' ? [['Normandie', 'normandie/']] : []), [l.nom, urlLieu], [v.titre, v.url]]),
+      ],
+      memeLieu: parLieu.get(l.id).filter(x => x !== v).sort((a, b) => !!b.url - !!a.url || recent(a, b)).slice(0, 4), ailleurs: proches(v, 4),
+    });
+  }
+
+  // Pages fixes
+  if (enVrac.length) ajouter('a-classer/', 'simple', {
+    titre: 'Vidéos sans panneau | Voyagerieur', description: 'Les vidéos de Voyagerieur dont le lieu n’est pas encore indiqué.', indexable: false,
+    fond: resumeListe(enVrac), h1: 'Sans panneau', contenu: '<p>Ces vidéos n’ont pas encore de lieu. Elles se regardent très bien quand même.</p>', videos: enVrac,
+  });
+  ajouter('a-propos/', 'simple', {
+    titre: 'À propos de David et de Voyagerieur', description: 'Qui se cache derrière Voyagerieur et Yadelagadou ? David, un smartphone, la Normandie et le monde.', h1: 'À propos', fond: 'v1',
+    donnees: [ariane([['Accueil', ''], ['À propos', 'a-propos/']])],
+    contenu: `<p>Moi c’est David. Je filme le monde tel qu’il est, vu d’un smartphone, avec ses galères et ses beautés.</p>
+<p>Voyagerieur, c’est le nom de ma chaîne. Yadelagadou, c’est sa partie normande : des fêtes de village, des foires, des caisses à savon et des vaches.</p>
+<h2>Me suivre et m’écrire</h2><ul><li><a href="${YOUTUBE}">Voyagerieur sur YouTube</a></li><li><a href="${INSTAGRAM}">Voyagerieur sur Instagram</a></li><li><a href="mailto:contact@voyagerieur.com">contact@voyagerieur.com</a></li></ul>`,
+  });
+  ajouter('mentions-legales/', 'simple', {
+    titre: 'Mentions légales | Voyagerieur', description: 'Éditeur, hébergeur, vidéos YouTube et données personnelles : les mentions légales du site voyagerieur.com.', h1: 'Mentions légales', fond: 'v1',
+    donnees: [ariane([['Accueil', ''], ['Mentions légales', 'mentions-legales/']])],
+    contenu: `<h2>Éditeur</h2><p>Site personnel édité par David, à titre non professionnel. Contact : <a href="mailto:contact@voyagerieur.com">contact@voyagerieur.com</a>.</p>
+<h2>Hébergeur</h2><p>GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<h2>Vidéos et données personnelles</h2><p>Ce site ne dépose aucun cookie et ne mesure pas votre visite. Les vignettes viennent des serveurs de YouTube. Le lecteur YouTube ne se charge que si vous lancez une vidéo : les règles de confidentialité de Google s’appliquent alors.</p>`,
+  });
+  ajouter('404.html', 'simple', {
+    titre: 'Page introuvable | Voyagerieur', description: 'Cette page n’existe pas ou plus.', indexable: false, h1: 'Déviation', fond: 'v1',
+    contenu: `<p>Oh la vache ! Cette page n’existe pas. Reprenez la route par <a href="${esc(new URL(site).pathname)}">l’accueil</a> ou par <a href="${esc(new URL(site).pathname)}normandie/">la Normandie</a>.</p>`,
+  });
+
+  // 4. Fichiers pour les moteurs et les lecteurs de flux
+  const fichiers = new Map();
+  const xml = s => esc(s);
+  fichiers.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+${[...pages.values()].filter(p => p.indexable).map(p => {
+    const v = p.video;
+    return `<url><loc>${xml(site + p.chemin)}</loc><lastmod>${p.modifie}</lastmod>${v ? `<video:video><video:thumbnail_loc>${xml(vignette(v, true)[0])}</video:thumbnail_loc><video:title>${xml(v.titre)}</video:title><video:description>${xml(v.resume || v.titre)}</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/${v.id}</video:player_loc>${v.duree ? `<video:duration>${v.duree}</video:duration>` : ''}<video:publication_date>${v.publie}</video:publication_date></video:video>` : ''}</url>`;
+  }).join('\n')}
+</urlset>
+`);
+  fichiers.set('robots.txt', provisoire ? 'User-agent: *\nAllow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
+  fichiers.set('flux.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Voyagerieur</title><link>${xml(site)}</link><description>Les dernières vidéos de Voyagerieur, en Normandie et ailleurs.</description><language>fr</language><atom:link href="${xml(site)}flux.xml" rel="self" type="application/rss+xml"/>
+${videos.slice(0, 20).map(v => `<item><title>${xml(v.titre)}</title><link>${xml(v.url ? site + v.url : lienYoutube(v))}</link><guid isPermaLink="false">youtube:${v.id}</guid><pubDate>${new Date(v.publie).toUTCString()}</pubDate>${v.resume ? `<description>${xml(v.resume)}</description>` : ''}</item>`).join('\n')}
+</channel></rss>
+`);
+
+  return {
+    site, provisoire, pages, fichiers, ecartees, signalements,
+    adresses: Object.fromEntries(Object.entries(adresses).sort()),
+    etat: Object.fromEntries([...pages.values()].map(p => [p.chemin, { empreinte: p.empreinte, modifie: p.modifie }]).sort()),
+  };
+}
