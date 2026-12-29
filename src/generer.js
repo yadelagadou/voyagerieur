@@ -119,12 +119,13 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   // Normandie, communes et pays
   const communes = [...parLieu.entries()].filter(([id]) => lieux[id].type === 'commune').map(([id, l]) => ({ lieu: lieux[id], videos: l }))
     .sort((a, b) => a.lieu.nom.localeCompare(b.lieu.nom, 'fr'));
-  const vedettes = parLieu.get('normandie') || [];
+  const dernieres = longuesNormandes.slice(0, 12);
+  const vedettes = (parLieu.get('normandie') || []).filter(v => !dernieres.includes(v));
   ajouter('normandie/', 'normandie', {
     titre: 'Normandie en vidéo : Yadelagadou, l’humour normand',
     description: `Yadelagadou, c’est la Normandie de Voyagerieur : ${communes.length} communes filmées au smartphone, leurs fêtes, leurs foires et leurs habitants.`,
-    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(vedettes)],
-    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, vedettes,
+    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(vedettes)],
+    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes,
   });
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;

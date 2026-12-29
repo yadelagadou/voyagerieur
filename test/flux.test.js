@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { fusionner, lireFlux, panneLongue, telecharger, verifierVignettes } from '../src/flux.js';
+import { fusionner, lireFlux, panneLongue, telecharger, toutLire, verifierVignettes } from '../src/flux.js';
 
 const xml = readFileSync(new URL('./donnees/flux.xml', import.meta.url), 'utf8');
 const reponse = (corps, status = 200) => ({ ok: status === 200, status, text: async () => corps });
@@ -53,4 +53,15 @@ test('alerte seulement après 24 h de panne', () => {
   assert.equal(panneLongue(null, t), false);
   assert.equal(panneLongue({ depuis: '2027-01-10T00:00:00Z' }, t), false);
   assert.equal(panneLongue({ depuis: '2027-01-09T11:00:00Z' }, t), true);
+});
+test('listes complémentaires : les vidéos longues reviennent, leur panne ne bloque rien', async () => {
+  const longue = xml.replace(/<entry>[\s\S]*<\/entry>/, m => m.slice(0, m.indexOf('</entry>') + 8).replace(/<yt:videoId>.*?</, '<yt:videoId>longue00000<').replace('/shorts/', '/watch?v='));
+  const requete = async u => u === 'a' ? reponse(xml) : u === 'b' ? reponse(longue) : reponse('', 404);
+  const r = await toutLire({}, 'a', ['b', 'c'], { ...vite, requete });
+  assert.equal(r.ids.length, 16);
+  assert.ok(r.videos.longue00000);
+  assert.ok(r.ajoutees.includes('longue00000'));
+  assert.equal(r.pannes.length, 1);
+  assert.deepEqual(r.disparues, []);
+  await assert.rejects(toutLire({}, 'c', ['b'], { ...vite, requete }), /404/);
 });

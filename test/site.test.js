@@ -114,3 +114,8 @@ test('avertissements sans blocage : texte court et textes trop semblables', () =
   assert.ok(r.avertissements.some(a => /très proche/.test(a.message)));
   assert.ok(r.avertissements.some(a => /texte court/.test(a.message)));
 });
+test('page Normandie : les plus récentes d’abord, même sans commune précise', () => {
+  const h = generer(avec({ [id(1)]: video({ titre: 'Un grand jour', description: '#normandie', publie: '2026-12-01T10:00:00Z' }) })).pages.get('normandie/').html;
+  const debut = h.indexOf('Les dernières vidéos');
+  assert.ok(debut > 0 && h.indexOf('Un grand jour', debut) < h.indexOf('Rallye Paris-Trouville', debut));
+});

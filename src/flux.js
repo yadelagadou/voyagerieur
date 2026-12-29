@@ -2,6 +2,9 @@
 export const CHAINE = 'UCc34U2mPCondPLKXtT1VGjg';
 export const FLUX = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHAINE}`;
 
+// Le flux principal mélange tout : une série de Shorts en chasse les vidéos longues. Ces deux listes complètent.
+export const COMPLEMENTS = ['UULF', 'UUSH'].map(p => `https://www.youtube.com/feeds/videos.xml?playlist_id=${p}${CHAINE.slice(2)}`);
+
 const ENTITES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 const decoder = s => s.replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/, '$1').replace(/&(?:#x([\da-f]+)|#(\d+)|(\w+));/gi, (m, h, d, n) => {
   if (n) return ENTITES[n] ?? m;
@@ -51,6 +54,23 @@ export function fusionner(existantes, flux) {
   const fin = flux.map(v => new Date(v.publie).toISOString()).sort()[0], vus = new Set(flux.map(v => v.id));
   const disparues = Object.entries(existantes).filter(([id, v]) => v?.publie > fin && !vus.has(id)).map(([id]) => id);
   return { videos: tri, ajoutees, modifiees, disparues };
+}
+
+/** Flux principal obligatoire, compléments facultatifs : leur panne ne bloque rien. */
+export async function toutLire(existantes, principal, complements, options) {
+  const flux = await telecharger(principal, options);
+  const r = fusionner(existantes, flux), ids = new Set(flux.map(v => v.id)), pannes = [];
+  for (const url of complements) {
+    try {
+      const plus = await telecharger(url, { ...options, essais: 2 });
+      const s = fusionner(r.videos, plus);
+      plus.forEach(v => ids.add(v.id));
+      r.videos = s.videos;
+      r.ajoutees.push(...s.ajoutees);
+      r.modifiees = [...new Set([...r.modifiees, ...s.modifiees])];
+    } catch (e) { pannes.push(e.message); }
+  }
+  return { ...r, ids: [...ids], pannes };
 }
 
 /** Vérifie quelles vignettes existent, pour ne jamais afficher une image cassée. */

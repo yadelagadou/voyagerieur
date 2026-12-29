@@ -87,12 +87,12 @@ ${grille(normandie)}<p class="toutes"><a class="fleche" href="${base}normandie/"
 ${shorts.length ? `<section class="shorts" id="shorts"><div class="cadre"><h2>Shorts, voie rapide</h2>${bande(shorts, 'Shorts')}${enVrac ? `<p class="toutes"><a class="fleche" href="${base}a-classer/">Vidéos sans panneau</a></p>` : ''}</div></section>` : '<div id="shorts"></div>'}`,
     }),
 
-    normandie: ({ communes, vedettes, ...p }) => page({
-      ...p, sortie: 'Normandie', vue: vedettes[0] || communes[0]?.videos[0],
+    normandie: ({ communes, dernieres, vedettes, ...p }) => page({
+      ...p, sortie: 'Normandie', vue: dernieres[0] || vedettes[0],
       corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], ['Normandie']])}<div class="mat"><div class="brun"><h1 class="titre">Yadelagadou, la Normandie en vidéo</h1><p>Fêtes de village, foires et caisses à savon. Prévoir des bottes.</p></div></div></div>${herbe}</section>
 <section class="suite"><div class="cadre"><h2>Commune par commune</h2><ul class="communes">${communes.map(({ lieu, videos }) => `<li><a class="entree" href="${base}normandie/${lieu.id}/">${esc(lieu.nom)}</a> <span>${nombre(videos.length)}</span></li>`).join('')}</ul>
-${vedettes.length ? `<h2>Partout en Normandie</h2>${grille(vedettes)}` : ''}
-<h2>Les dernières vidéos</h2>${grille(communes.flatMap(c => c.videos).filter(v => !v.short).sort((a, b) => b.publie.localeCompare(a.publie)).slice(0, 12))}</div></section>`,
+<h2>Les dernières vidéos</h2>${grille(dernieres)}
+${vedettes.length ? `<h2>Partout en Normandie</h2>${grille(vedettes)}` : ''}</div></section>`,
     }),
 
     lieu: ({ lieu, intro, videos, shorts, voisines, ...p }) => page({

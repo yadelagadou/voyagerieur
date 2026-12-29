@@ -57,3 +57,8 @@ test('textes courts, adresses et mots-clés', () => {
   assert.ok(!listeDeMotsCles('Hier, à Falaise, nous avons croisé un magicien qui jonglait, puis un âne.'));
   assert.equal(enTexte([{ p: 'A.' }, { ul: ['b', 'c'] }]), 'A. b, c.');
 });
+test('mots-clés écrits un par ligne : écartés, une vraie phrase reste', () => {
+  const cles = 'sidi bou said\nvisiter sidi bou said\nplus beau village tunisie\nvoyage tunis\nvlog tunisie\nmusique tunisienne\nruelles bleues tunisie';
+  assert.deepEqual(lireDescription(cles).blocs, []);
+  assert.equal(enTexte(lireDescription('Un village au bord de la mer.\n' + cles).blocs), 'Un village au bord de la mer.');
+});

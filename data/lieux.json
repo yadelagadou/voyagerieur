@@ -3,6 +3,7 @@
   "seulline": { "nom": "Seulline", "type": "commune" },
   "falaise": { "nom": "Falaise", "type": "commune", "intro": "Une fête de quartier et des Médiévales : Falaise vue par Voyagerieur." },
   "courseulles-sur-mer": { "nom": "Courseulles-sur-Mer", "type": "commune", "alias": ["Courseulles"] },
+  "sainte-mere-eglise": { "nom": "Sainte-Mère-Église", "type": "commune" },
   "saint-lo": { "nom": "Saint-Lô", "type": "commune" },
   "lessay": { "nom": "Lessay", "type": "commune" },
   "val-d-arry": { "nom": "Val d’Arry", "type": "commune", "a": "au Val d’Arry" },

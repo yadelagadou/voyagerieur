@@ -48,6 +48,14 @@ export function lireDescription(brut = '', duree) {
     if (!/\p{L}{2}/u.test(t) || RUBRIQUE.test(cle(t)) && mots(t).length <= 4 || listeDeMotsCles(t)) t = '';
     lignes.push({ t, puce, vide: !ligne.trim() });
   }
+  // une longue suite de bouts de phrase sans majuscule ni ponctuation : des mots-clés, un par ligne
+  const motCle = l => l?.t && !l.puce && /^\p{Ll}/u.test(l.t) && !/[.!?…:,]/.test(l.t) && mots(l.t).length <= 6;
+  for (let i = 0; i < lignes.length; i++) {
+    let j = i;
+    while (motCle(lignes[j])) j++;
+    if (j - i >= 6) for (let k = i; k < j; k++) lignes[k].t = '';
+    i = Math.max(i, j - 1);
+  }
   const blocs = [];
   for (let i = 0; i < lignes.length; i++) {
     const { t } = lignes[i];
