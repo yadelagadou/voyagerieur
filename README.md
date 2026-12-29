@@ -42,3 +42,10 @@ La variable de dépôt `SITE_URL` (*Settings* > *Secrets and variables* > *Actio
 - Absente : version provisoire https://yadelagadou.github.io/voyagerieur/, en `noindex`.
 - `https://voyagerieur.com/` : version finale. Les adresses des pages sont alors figées dans `data/adresses.json`,
   qu'il ne faut ni supprimer ni modifier.
+
+## Écrire les textes des pages
+
+- **Récit d'un pays ou d'une commune** : champ `recit` dans `data/lieux.json`. Une liste de `["Titre", "Paragraphe", "Paragraphe"]`.
+  Pour un lien vers une vidéo : `[texte du lien](ID de la vidéo)`. Il mène à la page de la vidéo, sinon à YouTube.
+- **Vidéos conseillées à l'accueil** : liste `pourRire` dans `data/accueil.json` (des ID de vidéos qui ont une page).
+- **Titre d'une vidéo sur le site** : champ `titre` dans `data/overrides.json`. L'adresse de la page ne change pas.
