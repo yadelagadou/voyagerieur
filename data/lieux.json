@@ -56,7 +56,13 @@
       ["Mes conseils pour voyager en Inde", "Installez Google Pay : là-bas, c’est instauré partout. Vérifiez quand même avant le départ que cela marche avec votre carte, car en Inde l’application repose surtout sur des comptes bancaires indiens.", "Et n’hésitez pas à prendre l’avion. C’est un pays immense, et sinon, c’est parti pour 48 heures de bus. Cela dit, j’ai aussi testé [l’avion en panne et la baston dans le bus](FUqvkl89Tjo)."]
     ] },
   "maroc": { "nom": "Maroc", "type": "pays", "a": "au Maroc", "alias": ["Morocco", "Tanger", "Tangier", "Fès", "Meknès"] },
-  "thailande": { "nom": "Thaïlande", "type": "pays", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"] },
+  "thailande": { "nom": "Thaïlande", "type": "pays", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"],
+    "recit": [
+      ["Mes meilleurs moments en Thaïlande", "Les échanges avec les locaux. Ils sont vraiment, mais vraiment chaleureux, généreux et accueillants ! À voir en vidéo : [chez l’habitant](DZA7xsptnF8) et [l’auto-stop en Thaïlande](BXQ6uyA2p-Q)."],
+      ["Ma plus grosse galère : le petit déjeuner", "La Thaïlande est un pays facile, idéal pour débuter en mode baroudeur, sac à dos. Par contre, j’ai eu affaire à un petit déjeuner explosif ! Ils n’y vont pas mollo sur les épices."],
+      ["Mon conseil pour voyager en Thaïlande", "Attention aux chiens ! Autant les Thaïlandais sont sympas et souriants, autant les chiens sont cons, en grande majorité."],
+      ["Et la nuit, à Bangkok ?", "C’est une autre ambiance : [Khaosan Road en mode WTF](Qo5_glskZWE), avec un crocodile, un crapaud, un cadavre et une folle."]
+    ] },
   "grece": { "nom": "Grèce", "type": "pays", "a": "en Grèce", "alias": ["Mykonos"] },
   "paris": { "nom": "Paris", "type": "pays", "a": "à Paris", "alias": ["Foire du Trône"] },
   "etats-unis": { "nom": "États-Unis", "type": "pays", "a": "aux États-Unis", "alias": ["Chicago"] }
