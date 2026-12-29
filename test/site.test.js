@@ -42,6 +42,13 @@ test('texte hostile échappé partout', () => {
   assert.ok(!s.fichiers.get('flux.xml').includes('<script>'));
   assert.deepEqual(auditer(s, ressources).blocages, []);
 });
+test('récit d’un lieu : échappé, et liens seulement vers des pages qui existent', () => {
+  const d = avec({ [id(1)]: video() });
+  d.lieux = { ...d.lieux, caen: { ...d.lieux.caen, recit: [['Rire <b>', `Voir [la fête](${id(1)}) et [rien](${id(9)}).`]] } };
+  const h = generer(d).pages.get('normandie/caen/').html;
+  assert.match(h, /<h2>Rire &lt;b&gt;<\/h2><p>Voir <a href="\/normandie\/caen\/[^"]+">la fête<\/a> et rien\.<\/p>/);
+});
+
 test('page Monde : toujours là, indexable, et reliée aux pays', () => {
   const vide = generer(avec({ [id(1)]: video() })).pages.get('monde/');
   assert.ok(vide?.indexable);

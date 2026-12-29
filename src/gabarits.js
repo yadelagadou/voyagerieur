@@ -107,11 +107,12 @@ ${vedettes.length ? `<h2>Partout en Normandie</h2>${grille(vedettes)}` : ''}${co
 ${dernieres.length ? `<section class="suite"><div class="cadre"><h2>Les dernières vidéos de voyage</h2>${grille(dernieres)}</div></section>` : ''}`,
     }),
 
-    lieu: ({ lieu, intro, videos, shorts, voisines, ...p }) => page({
+    lieu: ({ lieu, intro, recit = '', videos, shorts, voisines, ...p }) => page({
       ...p, sortie: lieu.nom, vue: videos[0] || shorts[0],
       corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], lieu.type === 'pays' ? ['Monde', 'monde/'] : ['Normandie', 'normandie/'], [lieu.nom]])}
 <div class="mat"><h1><span class="${panneau(lieu)} nom">${esc(lieu.nom)}${boue('width:20%;right:-6%;bottom:-22%')}</span> <span class="plaque">${lieu.type === 'pays' ? `Voyage et humour ${esc(lieu.a)}` : 'L’humour normand, en vidéo'}</span></h1><p class="plaque">${esc(intro)}</p></div></div>${herbe}</section>
 <section class="suite"><div class="cadre">${videos.length ? `<h2>Les vidéos tournées ${esc(lieu.a)}</h2><ul class="grille duo">${videos.map((v, i) => `<li><a class="vid" ${lien(v)}><span class="photo">${image({ ...v, vertical: false }, { grande: true, paresse: i > 1 })}</span><h3>${esc(v.titre)}</h3></a>${v.resume ? `<p>${esc(v.resume)}</p>` : ''}</li>`).join('')}</ul>` : ''}
+${recit}
 ${shorts.length ? `<h2>Les Shorts ${esc(lieu.a)}</h2>${bande(shorts, `Shorts ${lieu.a}`)}` : ''}
 ${voisines.length ? `<h2>${lieu.type === 'pays' ? 'Ailleurs dans le monde' : 'Ailleurs en Normandie'}</h2>${grille(voisines)}` : ''}</div></section>`,
     }),
