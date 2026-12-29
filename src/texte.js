@@ -37,7 +37,10 @@ const secondes = t => t.split(':').reduce((n, x) => n * 60 + Number(x), 0);
 const phrases = s => s.match(/[^.!?…]+(?:[.!?…]+["»”)]*|$)\s*/gu) || [];
 
 /** Description YouTube -> { blocs: [{p}|{ul}], chapitres: [[secondes, nom]] } */
+// Ligne ajoutée par David à la fin de ses descriptions : YouTube la colle parfois au dernier paragraphe, ou plusieurs fois
+const LIGNE_SITE = /(?:🐄\s*)?Toutes mes vidéos, ville par ville et pays par pays\s*:?\s*(?:https?:\/\/)?(?:www\.)?voyagerieur\.com\/?/giu;
 export function lireDescription(brut = '', duree) {
+  brut = brut.replace(LIGNE_SITE, '\n');
   const chapitres = [];
   const lignes = [];
   for (const ligne of brut.replace(/\r/g, '').split('\n')) {

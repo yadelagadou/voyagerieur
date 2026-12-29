@@ -72,3 +72,11 @@ test('accent isolé, dièse seul et guillemet orphelin', () => {
   assert.equal(enTexte(lireDescription('"Bienvenue à San Juan, la ville la plus animée !').blocs), 'Bienvenue à San Juan, la ville la plus animée !');
 });
 test('titre entièrement entre guillemets : sans guillemets', () => assert.equal(nettoyerTitre('"Quand le Chien Prend le Guidon 🐶"'), 'Quand le Chien Prend le Guidon'));
+
+test('la ligne « Toutes mes vidéos » de YouTube ne s’affiche jamais, même collée ou répétée', () => {
+  const ligne = '🐄 Toutes mes vidéos, ville par ville et pays par pays : https://voyagerieur.com';
+  const texte = 'Une balade à Nabeul, entre le marché aux poissons et la médina.';
+  const attendu = lireDescription(texte);
+  assert.deepEqual(lireDescription(`${texte} ${[ligne, ligne, ligne, ligne].join(' ')}`), attendu);
+  assert.deepEqual(lireDescription(`${texte}\n\n${ligne}`), attendu);
+});
