@@ -2,7 +2,7 @@ name: Publier le site
 
 on:
   schedule:
-    - cron: '17 */3 * * *' # toutes les 3 h ; la minute 17 évite l'heure pile, très chargée chez GitHub
+    - cron: '41 * * * *' # TEST : toutes les heures. À remettre toutes les 3 h ('41 */3 * * *') après deux passages réussis
   workflow_dispatch: # bouton « Run workflow »
   push:
     branches: [main]
