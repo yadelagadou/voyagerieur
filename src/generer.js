@@ -179,11 +179,21 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
     titre: 'Chercher une vidéo | Voyagerieur', description: 'Chercher une vidéo de Voyagerieur par commune, par pays ou par sujet.', indexable: false,
     fond: panneaux.map(p => [p.url, p.total]), lieux: panneaux,
   });
+  const versPays = (id, nom) => parLieu.has(id) ? `<a href="${esc(new URL(site).pathname)}monde/${id}/">${nom}</a>` : nom;
   ajouter('a-propos/', 'simple', {
-    titre: 'À propos de David et de Voyagerieur', description: 'Qui se cache derrière Voyagerieur et Yadelagadou ? David, un smartphone, la Normandie et le monde.', h1: 'À propos', fond: 'v1',
+    titre: 'À propos de David, pianiste-chanteur et voyageur', description: 'Qui se cache derrière Voyagerieur et Yadelagadou ? David, pianiste-chanteur, un smartphone et une envie : parcourir le monde en faisant rire.', h1: 'À propos', fond: 'v2',
     donnees: [ariane([['Accueil', ''], ['À propos', 'a-propos/']])],
+    // Paroles de David (29/12/2026)
     contenu: `<p>Moi c’est David. Je filme le monde tel qu’il est, vu d’un smartphone, avec ses galères et ses beautés.</p>
-<p>Voyagerieur, c’est le nom de ma chaîne. Yadelagadou, c’est sa partie normande : des fêtes de village, des foires, des caisses à savon et des vaches.</p>
+<h2>Pianiste, chanteur et voyageur</h2>
+<p>Je suis pianiste-chanteur, et j’ai fait ce métier pratiquement toute ma vie, avec des hauts, mais aussi des bas en début de carrière. Comme tout le monde, quoi ! Mon truc, c’est la chanson, avec une préférence pour la chanson française : elle m’a toujours fait vibrer. J’ai conscience d’avoir cette chance immense : faire mon métier passion.</p>
+<p>Mes chansons en clips sont comme moi, à tendance humoristique. Elles sont sur <a href="https://www.youtube.com/@davidvallet">ma chaîne musicale</a>.</p>
+<h2>Pourquoi je filme mes voyages</h2>
+<p>Mon premier voyage, c’était au ${versPays('vietnam', 'Vietnam')}. J’y ai eu un déclic : la vie, on n’en a qu’une, et je veux parcourir le monde pendant que je le peux encore.</p>
+<p>Au début, je filmais pour garder des souvenirs, et pour faire marrer mes copains et ma famille. Les retours étaient bons, alors j’ai continué.</p>
+<p>Le pays qui m’a le plus surpris, c’est l’${versPays('inde', 'Inde')}. En mode local et sans chichis, la vie y est dix fois moins chère qu’en France. Et quel choc de culture : les gens, les odeurs, les couleurs ! Un pays absolument stupéfiant.</p>
+<h2>Voyagerieur et Yadelagadou</h2>
+<p>Voyagerieur, c’est le nom de ma chaîne. <a href="${esc(new URL(site).pathname)}normandie/">Yadelagadou</a>, c’est sa partie normande : des fêtes de village, des foires, des caisses à savon et des vaches. Tout a commencé par une chanson.</p>
 <h2>Me suivre et m’écrire</h2><ul><li><a href="${YOUTUBE}">Voyagerieur sur YouTube</a></li><li><a href="${INSTAGRAM}">Voyagerieur sur Instagram</a></li><li><a href="mailto:contact@voyagerieur.com">contact@voyagerieur.com</a></li></ul>`,
   });
   ajouter('mentions-legales/', 'simple', {
