@@ -50,7 +50,12 @@
       ["Ma plus grosse galère : la sécurité", "Il faut faire attention, surtout dans la capitale, [Managua](UWRIbV-MhTM). Je suis tombé plusieurs fois sur des types, disons… ivres. Et dangereux, du coup. Prudence !"],
       ["Mon conseil pour voyager au Nicaragua", "Sortez des villes ! Allez surtout voir les deux îles, [Corn Island](A_67R6VZPMs) et [Little Corn Island](hR9ZFF7b5TU), et puis [l’île d’Ometepe](LB6M55IlDA0). Inoubliable."]
     ] },
-  "egypte": { "nom": "Égypte", "type": "pays", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"] },
+  "egypte": { "nom": "Égypte", "type": "pays", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire en Égypte", "La balade dans les ruelles de Gizeh ! Elle est dans [ma vidéo du Caire](2fEr3tcUmgM), à partir de 5:51. Et si vous êtes pressé, il y a [la version courte](B8xabC9Yklc)."],
+      ["Ma plus grosse galère : séquestré dans un taxi", "Le chauffeur nous réclamait un billet de 200 et ne voulait plus nous laisser partir. Je ne voyageais pas seul, on était fatigués du voyage… On a fini par payer."],
+      ["Mon conseil pour voyager en Égypte", "N’hésitez pas à laisser des pourboires : [la vie est tellement peu chère, là-bas](52j24gzYtJY) ! C’est peut-être un détail pour nous, mais pour eux, ça veut dire beaucoup. (Michel Berger… ou presque.)"]
+    ] },
   "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
     "recit": [
       ["Ce qui m’a fait le plus rire au Cambodge", "À Phnom Penh, j’ai rencontré Philippe, un Français qui vend des crêpes sur sa mobylette. [Il m’a pris pour Marc Jolivet !](YjDt4gdUCtw) Du coup, il était tout content que je le filme, vous pensez bien !"],
