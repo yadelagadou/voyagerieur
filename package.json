@@ -2,12 +2,15 @@
   "name": "voyagerieur",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "generer": "node scripts/generer.js",
     "seo": "node scripts/generer.js",
     "synchro": "node scripts/synchroniser.js",
     "test": "node --test",
-    "voir": "node scripts/voir.js"
+    "voir": "node scripts/voir.js",
+    "importer": "node scripts/importer.js"
   }
 }

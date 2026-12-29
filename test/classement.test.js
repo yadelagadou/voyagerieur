@@ -62,3 +62,13 @@ test('mots-clés écrits un par ligne : écartés, une vraie phrase reste', () =
   assert.deepEqual(lireDescription(cles).blocs, []);
   assert.equal(enTexte(lireDescription('Un village au bord de la mer.\n' + cles).blocs), 'Un village au bord de la mer.');
 });
+test('restes de description et phrases en anglais : écartés, le français reste', () => {
+  const d = 'Me voici à Kep, chez les pêcheurs.\n***Sommaire***\nhumour en voyage\nKep Cambodge 2024\nSuivez mes aventures sur :\nSite web : exemple.com\nInstagram : @voyagerieur\nJoin me on this journey through the market with my smartphone.\nLe marché est à deux pas de la plage.';
+  assert.equal(enTexte(lireDescription(d).blocs), 'Me voici à Kep, chez les pêcheurs. Le marché est à deux pas de la plage.');
+  assert.equal(enTexte(lireDescription('Je filme la fête de Caen en 2026.').blocs), 'Je filme la fête de Caen en 2026.');
+});
+test('accent isolé, dièse seul et guillemet orphelin', () => {
+  assert.equal(nettoyerTitre('Nuit d´enfer à Chicago # #chicago'), 'Nuit d’enfer à Chicago');
+  assert.equal(enTexte(lireDescription('"Bienvenue à San Juan, la ville la plus animée !').blocs), 'Bienvenue à San Juan, la ville la plus animée !');
+});
+test('titre entièrement entre guillemets : sans guillemets', () => assert.equal(nettoyerTitre('"Quand le Chien Prend le Guidon 🐶"'), 'Quand le Chien Prend le Guidon'));

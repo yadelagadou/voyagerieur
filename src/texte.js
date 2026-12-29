@@ -12,10 +12,11 @@ export const hashtags = s => (s.match(/#[\p{L}\p{N}_]+/gu) || []).map(h => h.sli
 export const mots = s => s.split(/\s+/).filter(m => /[\p{L}\p{N}]/u.test(m));
 
 const typo = s => s.replace(/[ \t\u00a0]+/g, ' ').replace(/([!?])\1+/g, '$1').replace(/'/g, '’').replace(/(\p{L}’)\s+(?=\p{L})/gu, '$1').replace(/["“”]([^"“”]+)["“”]/g, '« $1 »').replace(/\s+([.,…])/g, '$1').replace(/\s*([!?]+|[;:])(?=\s|$)/g, ' $1').replace(/^[\s:|,–-]+/, '').trim();
-const sansDecor = s => s.replace(/\bhttps?:\/\/\S+/gi, ' ').replace(/#[\p{L}\p{N}_]+/gu, ' ').replace(PICTO, ' ').replace(/[♪♫♬•✦★☆►▶]+/gu, ' ').replace(/_{2,}/g, ' ');
+const sansDecor = s => s.replace(/\s*[´`]\s*/g, '’').replace(/\bhttps?:\/\/\S+/gi, ' ').replace(/#[\p{L}\p{N}_]+/gu, ' ').replace(PICTO, ' ').replace(/[♪♫♬•✦★☆►▶]+/gu, ' ').replace(/_{2,}/g, ' ').replace(/(^|\s)#(?=\s|$)/g, '$1');
 
 export function nettoyerTitre(brut) {
   let t = typo(sansDecor(brut).replace(/["“”«»]/g, m => (brut.split(m).length % 2 ? m : ' ')));
+  t = t.replace(/^«\s*([^«»]*?)\s*»$/, '$1').replace(/\s+»/g, ' »'); // titre entièrement entre guillemets
   return t.replace(/\s*[|–-]\s*$/, '').trim();
 }
 
@@ -25,7 +26,12 @@ export const listeDeMotsCles = s => {
 };
 
 const APPEL = /\b(abonn\p{L}*|lik(?:er|ez|e)|partagez|partager et|laissez un commentaire|en commentaires?|inscris-toi)\b/iu;
-const RUBRIQUE = /^(mots[- ]?cles?|tags?|chapitres?|timestamps?|description|hashtags?)\b/;
+const RUBRIQUE = /^(mots[- ]?cles?|tags?|chapitres?|timestamps?|description|hashtags?|sommaire|fin)\b/;
+// Restes habituels : liens vers les réseaux, étiquettes « Kep Cambodge 2024 », accroches répétées
+const RESTE = /^(site web|instagram|facebook|tiktok|suivez (mes aventures|moi) sur|(humour en voyage|voyage humoristique)$|(\S+ ){1,5}20\d\d$)/;
+const compter = (s, liste) => cle(s).split(' ').filter(m => liste.has(m)).length;
+const EN = new Set('the and of to with my you your is this for from we our be'.split(' ')), FR = new Set('le la les des et un une du dans je vous pour est avec sur qui au'.split(' '));
+const anglais = p => compter(p, EN) >= 2 && compter(p, EN) > compter(p, FR);
 const CHAPITRE = /^\W*((?:\d{1,2}:)?\d{1,2}:\d{2})\s*(?:[-–—:|]\s*)?(.+)$/u;
 const secondes = t => t.split(':').reduce((n, x) => n * 60 + Number(x), 0);
 const phrases = s => s.match(/[^.!?…]+(?:[.!?…]+["»”)]*|$)\s*/gu) || [];
@@ -43,9 +49,10 @@ export function lireDescription(brut = '', duree) {
       continue;
     }
     const puce = /^\s*(?:[•\-–*]|\p{Extended_Pictographic}|\p{Regional_Indicator})/u.test(ligne);
-    const sansAppel = phrases(sansDecor(ligne)).filter(p => !APPEL.test(p) && !/\[[^\]]*lien[^\]]*\]/i.test(p)).join('');
-    let t = typo(sansAppel);
-    if (!/\p{L}{2}/u.test(t) || RUBRIQUE.test(cle(t)) && mots(t).length <= 4 || listeDeMotsCles(t)) t = '';
+    const sansAppel = phrases(sansDecor(ligne)).filter(p => !APPEL.test(p) && !anglais(p) && !listeDeMotsCles(p) && !/\[[^\]]*lien[^\]]*\]/i.test(p)).join('');
+    let t = typo(sansAppel.replace(/(^|\s)@[\w.]+/g, ' ').replace(/(?:,\s*){2,}/g, ' '));
+    if (!/\p{L}{2}/u.test(t) || RUBRIQUE.test(cle(t)) && mots(t).length <= 4 || RESTE.test(cle(t)) || listeDeMotsCles(t)) t = '';
+    if ((t.match(/"/g) || []).length === 1) t = t.replace(/^"\s*|\s*"$/, '');
     lignes.push({ t, puce, vide: !ligne.trim() });
   }
   // une longue suite de bouts de phrase sans majuscule ni ponctuation : des mots-clés, un par ligne

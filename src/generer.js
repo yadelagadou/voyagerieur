@@ -29,7 +29,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
     if (!x || Number.isNaN(Date.parse(x.publie))) { ecarter('date de publication absente ou invalide'); continue; }
     const titre = o.titre || nettoyerTitre(x.titre || '');
     if (!/[\p{L}\p{N}]/u.test(titre)) { ecarter('titre vide'); continue; }
-    const { lieu, par } = trouverLieu(x, { lieux, voyages: d.voyages, manuel: o.lieu });
+    const { lieu, par } = trouverLieu(x, { lieux, voyages: d.voyages, manuel: o.lieu || x.lieu });
     if (!lieu) signalements.push({ id, titre, message: par === 'inconnu' ? 'lieu inconnu : rangée dans « À classer »' : par });
     const tags = hashtags(`${x.titre} ${x.description || ''}`).map(cle);
     const lu = lireDescription(x.description, x.duree);
@@ -40,7 +40,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
       short: x.short || tags.includes('shorts') || false,
       lieu: lieu ? lieux[lieu] : null, blocs, chapitres: lu.chapitres, infos: o.infos,
       resume: o.resume || (blocs.length ? couper(enTexte(blocs)) : ''),
-      longueur: enTexte(blocs).length, ecrit: !!o.texte, adresse: o.adresse,
+      longueur: enTexte(blocs).length, ecrit: !!o.texte, sansPage: !!x.sansPage, adresse: o.adresse,
       themes: trouverThemes(`${x.titre} ${titre} ${tags.join(' ')}`, d.themes),
     });
   }
@@ -50,7 +50,7 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   for (const v of [...videos].reverse()) {
     if (adresses[v.id]) { v.url = adresses[v.id]; if (!v.lieu) v.lieu = lieux[v.url.split('/')[1]] || null; if (v.lieu) continue; }
     delete v.url;
-    if (!v.lieu || v.lieu.type === 'region' || !(v.ecrit || v.longueur >= SEUIL)) continue;
+    if (!v.lieu || v.lieu.type === 'region' || !(v.ecrit || !v.sansPage && v.longueur >= SEUIL)) continue;
     const debut = `${v.lieu.type === 'pays' ? 'monde' : 'normandie'}/${v.lieu.id}/`;
     let nom = v.adresse || slug(v.titre) || v.id.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     let url = `${debut}${nom}/`;
@@ -120,12 +120,13 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   const communes = [...parLieu.entries()].filter(([id]) => lieux[id].type === 'commune').map(([id, l]) => ({ lieu: lieux[id], videos: l }))
     .sort((a, b) => a.lieu.nom.localeCompare(b.lieu.nom, 'fr'));
   const dernieres = longuesNormandes.slice(0, 12);
-  const vedettes = (parLieu.get('normandie') || []).filter(v => !dernieres.includes(v));
+  const sansCommune = (parLieu.get('normandie') || []).filter(v => !dernieres.includes(v));
+  const vedettes = sansCommune.filter(v => !v.short), courtes = sansCommune.filter(v => v.short);
   ajouter('normandie/', 'normandie', {
     titre: 'Normandie en vidéo : Yadelagadou, l’humour normand',
     description: `Yadelagadou, c’est la Normandie de Voyagerieur : ${communes.length} communes filmées au smartphone, leurs fêtes, leurs foires et leurs habitants.`,
-    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(vedettes)],
-    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes,
+    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune)],
+    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes,
   });
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;

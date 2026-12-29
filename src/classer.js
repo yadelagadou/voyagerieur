@@ -23,7 +23,7 @@ export function trouverLieu(video, { lieux, voyages = [], manuel } = {}) {
     .flatMap(([id, l]) => noms(l).map(n => [id, cle(n)])).sort((a, b) => b[1].length - a[1].length);
   const prefixe = permis.find(([, n]) => t.startsWith(` ${n} `));
   if (prefixe) return { lieu: prefixe[0], par: 'préfixe du titre' };
-  const dedans = permis.find(([, n]) => ['a', 'de', 'd', 'en', 'au', 'aux'].some(p => t.includes(` ${p} ${n} `)));
+  const dedans = permis.find(([, n]) => ['a', 'de', 'd', 'du', 'des', 'en', 'au', 'aux'].some(p => t.includes(` ${p} ${n} `)));
   if (dedans) return { lieu: dedans[0], par: 'titre' };
   if (region) return { lieu: region, par: 'hashtag' };
 
