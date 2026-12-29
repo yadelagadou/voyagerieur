@@ -47,7 +47,12 @@
       ["Ma plus grosse galère : voyager entre deux vagues de Covid", "J’y suis allé entre deux périodes de Covid, et ça, c’était plutôt culotté ! À l’époque, si le test était positif, on vous gardait en quarantaine sur place, dans des lieux sordides. Heureusement pour moi, plus de stress que de mal. J’en ai quand même tiré une vidéo : [le Cambodge et ses défis bureaucratiques](sVvY33AVIns).", "L’autre galère, c’est la communication : là-bas, on ne parle pas beaucoup l’anglais. Ou alors très mal !"],
       ["Mon conseil pour voyager au Cambodge", "Comme partout, attention dans les bidonvilles : il faut avoir le cœur et la sensibilité bien accrochés."]
     ] },
-  "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"] },
+  "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"],
+    "recit": [
+      ["Mes meilleurs moments au Vietnam", "C’était mon premier voyage, et il est inoubliable ! Mon meilleur souvenir : [un karaoké improvisé chez l’habitant](zLUz5tJNEDo). [Ça chante partout, là-bas](_aXg2uV2W00) ! On y retrouve même des chansons françaises en vietnamien, comme « T’as le look, coco ». Et puis il y a les rencontres improbables, avec des personnages hors du commun."],
+      ["Ma plus grosse galère : les transports", "Six heures de retard pour un avion, c’est normal, là-bas !"],
+      ["Mon conseil pour voyager au Vietnam", "La cuisine est délicieuse, mais essayez aussi les restaurants végétariens : ce sont des as dans ce domaine, vraiment ! Pour vous mettre en appétit : [l’explosion de saveurs du Vietnam](Db-mVOFzmjQ)."]
+    ] },
   "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"] },
   "inde": { "nom": "Inde", "type": "pays", "a": "en Inde", "alias": ["India", "Mumbai", "Goa", "New Delhi", "Delhi", "Chennai", "Cochin"],
     "recit": [
