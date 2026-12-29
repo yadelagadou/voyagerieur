@@ -34,7 +34,12 @@
   "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"] },
   "oman": { "nom": "Oman", "type": "pays", "a": "à Oman", "alias": ["Mascate"] },
   "philippines": { "nom": "Philippines", "type": "pays", "a": "aux Philippines", "alias": ["Cebu"] },
-  "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"] },
+  "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire au Nicaragua", "Le défi que je m’étais imposé dans chaque ville : aller sonner la cloche des églises ! Là-bas, les curés vous ouvrent les portes, et même [les toits des cathédrales](BDFUREwB7Qo), pour arrondir les fins de mois. À Granada, [j’ai voulu sonner toutes les cloches](KXR5tbhnd-k)."],
+      ["Ma plus grosse galère : la sécurité", "Il faut faire attention, surtout dans la capitale, [Managua](UWRIbV-MhTM). Je suis tombé plusieurs fois sur des types, disons… ivres. Et dangereux, du coup. Prudence !"],
+      ["Mon conseil pour voyager au Nicaragua", "Sortez des villes ! Allez surtout voir les deux îles, [Corn Island](A_67R6VZPMs) et [Little Corn Island](hR9ZFF7b5TU), et puis [l’île d’Ometepe](LB6M55IlDA0). Inoubliable."]
+    ] },
   "egypte": { "nom": "Égypte", "type": "pays", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"] },
   "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
     "recit": [
