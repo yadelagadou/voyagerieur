@@ -31,7 +31,12 @@
   "deauville": { "nom": "Deauville", "type": "commune" },
   "bresil": { "nom": "Brésil", "type": "pays", "a": "au Brésil", "alias": ["Brasil", "Brazil", "Rio de Janeiro", "Salvador de Bahia", "São Paulo"] },
   "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"] },
-  "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"] },
+  "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"],
+    "recit": [
+      ["Ce qui m’a fait le plus rire en Tunisie", "La scène au [Café des Délices, à Sidi Bou Saïd](pPdOvjSciOI), celui de la chanson de Patrick Bruel. La plus rigolote du voyage !"],
+      ["Ma plus grosse galère : la drôle d’impression d’être suivi", "Ce n’est pas vraiment une galère, mais j’avais la drôle d’impression d’être suivi tout le temps par la police. Je me suis fait accoster plusieurs fois pendant que je filmais. Et à chaque fois, ça passait !"],
+      ["Mes conseils pour voyager en Tunisie", "N’écoutez pas les rabatteurs : avec eux, les bus sont toujours en grève et il n’y a que des taxis ! On me l’a fait dès [mon arrivée à Tunis](hrxoSebOjY0).", "Et une fois de plus, sortez des sentiers battus, comme [à Sousse](ThOuYo3ln3A) ou [à Nabeul](ou97enjlnwA), et allez au contact ! Les Tunisiens sont accueillants, souriants et généreux."]
+    ] },
   "oman": { "nom": "Oman", "type": "pays", "a": "à Oman", "alias": ["Mascate"] },
   "philippines": { "nom": "Philippines", "type": "pays", "a": "aux Philippines", "alias": ["Cebu"] },
   "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"],
