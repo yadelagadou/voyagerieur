@@ -134,3 +134,4 @@ a.ecran:hover .lire{background:#fff}
 .communes .bleu{font-size:1.2rem;color:#fff;text-decoration:none;margin-left:.2em}
 @media(max-width:560px){header .cadre{gap:.6rem .35rem}header .fleche.jaune{font-size:.88rem;padding-inline:.9em 1.5em}header nav ul{flex-wrap:wrap}}
 @media(max-width:350px){header nav ul{gap:.35rem}header nav .fleche{font-size:.82rem}}
+.mat h1 .bleu.nom+.plaque{margin-top:1.5rem}

@@ -91,7 +91,7 @@ for (const [nom, f, attendu] of [
   ['description en double', (h, s) => h.replace(/<meta name="description"[^>]*>/, s.pages.get('').html.match(/<meta name="description"[^>]*>/)[0]), /description en double/],
   ['H1 absent', h => h.replace(/<h1>[\s\S]*?<\/h1>/, ''), /H1 absent/],
   ['deux H1', h => h.replace('</main>', '<h1>Encore</h1></main>'), /2 H1/],
-  ['H1 en double', (h, s) => h.replace(/<h1>[\s\S]*?<\/h1>/, '<h1>Lessay</h1>'), /H1 en double/],
+  ['H1 en double', (h, s) => h.replace(/<h1>[\s\S]*?<\/h1>/, s.pages.get('normandie/lessay/').html.match(/<h1>[\s\S]*?<\/h1>/)[0]), /H1 en double/],
   ['canonical absent', h => h.replace(/<link rel="canonical"[^>]*>/, ''), /canonical absent/],
   ['canonical faux', h => h.replace(/(<link rel="canonical" href=")[^"]*/, '$1https://exemple.fr/'), /canonical inattendu/],
   ['lien cassé', h => h.replace('</main>', '<a href="/nulle-part/">x</a></main>'), /lien interne cassé/],

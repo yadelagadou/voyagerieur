@@ -105,15 +105,22 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
     .map(([id, l]) => ({ lieu: lieux[id], derniere: longues(l)[0] || l[0], total: l.length }))
     .sort((a, b) => recent(a.derniere, b.derniere));
   const shorts = videos.filter(v => v.short).slice(0, 12);
+  // Paroles de David (29/12/2026). Vidéos conseillées : « pourRire » dans data/accueil.json
+  const pourRire = (d.accueil?.pourRire || []).map(id => videos.find(v => v.id === id && v.url)).filter(Boolean);
+  const chemin0 = new URL(site).pathname;
+  const presentation = `<div class="texte"><h2>Envie de rigoler un bon coup ?</h2>
+<p>Voyagerieur, c’est le voyage avec humour : des vidéos drôles, filmées au smartphone, en Normandie et dans le monde. Je filme le monde tel qu’il est, avec ses galères et ses beautés.</p>
+<p>Au début, je filmais pour garder des souvenirs, et pour faire marrer mes copains et ma famille. Les retours étaient bons, alors j’ai continué. <a href="${esc(chemin0)}a-propos/">Qui je suis</a></p>
+${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href="${esc(chemin0 + v.url)}">${esc(v.titre)}</a></li>`).join('')}</ul>` : ''}</div>`;
   ajouter('', 'accueil', {
-    titre: 'Voyagerieur : vidéos drôles de Normandie et du monde',
-    description: 'Des vidéos drôles, filmées au smartphone : fêtes de village, foires et caisses à savon en Normandie, et rencontres dans le monde entier.',
-    fond: [une?.id, resumeListe(cartes), pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(shorts)],
+    titre: 'Voyagerieur : voyage et humour en vidéo, Normandie et monde',
+    description: 'Envie de rigoler ? Des vidéos de voyage drôles, filmées au smartphone : fêtes de village en Normandie, galères et rencontres dans le monde entier.',
+    fond: [une?.id, resumeListe(cartes), pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(shorts), presentation],
     donnees: [
       { '@type': 'WebSite', '@id': `${site}#site`, name: 'Voyagerieur', url: site, inLanguage: 'fr', publisher: { '@id': `${site}#david` } },
       { '@type': 'Person', '@id': `${site}#david`, name: 'David', alternateName: 'Voyagerieur', url: site, sameAs: [YOUTUBE, INSTAGRAM] },
     ],
-    une, normandie: cartes, pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), shorts, enVrac: enVrac.length,
+    une, normandie: cartes, pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), shorts, enVrac: enVrac.length, presentation,
   });
 
   // Normandie, communes et pays
@@ -136,14 +143,20 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
     fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune), histoire],
     donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes, histoire,
   });
+  // Des titres entiers seulement, tant qu'ils tiennent dans la description
+  const avecTitres = (debut, l) => {
+    let s = debut;
+    for (const v of l.slice(0, 6)) { const t = `${s} ${v.titre}${/[.!?…]$/.test(v.titre) ? '' : '.'}`; if (t.length <= 155) s = t; }
+    return couper(s);
+  };
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;
     const principales = longues(l), petits = l.filter(v => !principales.includes(v));
     const intro = !l.length ? `Ouverture de la route en janvier 2027. Les vidéos tournées ${lieu.a} arriveront ici.`
-      : lieu.intro || `${l.length > 1 ? `${l.length} vidéos tournées` : 'Une vidéo tournée'} ${lieu.a} par Voyagerieur, au smartphone et avec le sourire.`;
+      : lieu.intro || `${l.length > 1 ? `${l.length} vidéos tournées` : 'Une vidéo tournée'} ${lieu.a} par Voyagerieur, au smartphone et avec humour.`;
     ajouter(chemin, 'lieu', {
-      titre: [`${lieu.nom} en vidéo : ${enPays ? 'voyage et humour' : 'l’humour normand'} avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
-      description: couper(l.length ? `${intro} ${(principales.length ? principales : petits).slice(0, 2).map(v => v.titre).join(' ; ')}.` : intro),
+      titre: [enPays ? `Voyage ${lieu.a} en vidéo, avec humour | Voyagerieur` : `${lieu.nom} en vidéo : l’humour normand avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
+      description: l.length ? avecTitres(intro, principales.length ? principales : petits) : intro,
       fond: [intro, resumeListe(l)], indexable: l.length > 0,
       donnees: [ariane([['Accueil', ''], ...(enPays ? [] : [['Normandie', 'normandie/']]), [lieu.nom, chemin]])],
       lieu, intro, videos: principales, shorts: petits, voisines: proches({ lieu, themes: [...new Set(l.flatMap(v => v.themes))] }, 4),

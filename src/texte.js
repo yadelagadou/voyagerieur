@@ -11,7 +11,7 @@ export const slug = (s, max = 60) => {
 export const hashtags = s => (s.match(/#[\p{L}\p{N}_]+/gu) || []).map(h => h.slice(1));
 export const mots = s => s.split(/\s+/).filter(m => /[\p{L}\p{N}]/u.test(m));
 
-const typo = s => s.replace(/[ \t\u00a0]+/g, ' ').replace(/([!?])\1+/g, '$1').replace(/'/g, '’').replace(/(\p{L}’)\s+(?=\p{L})/gu, '$1').replace(/["“”]([^"“”]+)["“”]/g, '« $1 »').replace(/\s+([.,…])/g, '$1').replace(/\s*([!?]+|[;:])(?=\s|$)/g, ' $1').replace(/^[\s:|,–-]+/, '').trim();
+const typo = s => s.replace(/[ \t\u00a0]+/g, ' ').replace(/([!?])\1+/g, '$1').replace(/'/g, '’').replace(/(\p{L}’)\s+(?=\p{L})/gu, '$1').replace(/["“”]([^"“”]+)["“”]/g, '« $1 »').replace(/\s+([.,…])/g, '$1').replace(/\s*([!?]+|[;:])(?=\s|$)/g, ' $1').replace(/(\p{L}{2}):(?=\p{L})/gu, '$1 : ').replace(/^[\s:|,–-]+/, '').trim();
 const sansDecor = s => s.replace(/\s*[´`]\s*/g, '’').replace(/\bhttps?:\/\/\S+/gi, ' ').replace(/#[\p{L}\p{N}_]+/gu, ' ').replace(PICTO, ' ').replace(/[♪♫♬•✦★☆►▶]+/gu, ' ').replace(/_{2,}/g, ' ').replace(/(^|\s)#(?=\s|$)/g, '$1');
 
 export function nettoyerTitre(brut) {

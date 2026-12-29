@@ -74,16 +74,17 @@ ${corps}
   const blocs = b => b.map(x => x.ul ? `<ul>${x.ul.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(x.p)}</p>`).join('');
 
   return {
-    accueil: ({ une, normandie, pays, bresilVide, shorts, enVrac, ...p }) => page({
+    accueil: ({ une, normandie, pays, bresilVide, shorts, enVrac, presentation = '', ...p }) => page({
       ...p, sortie: 'Voyagerieur', vue: une,
       corps: `<section class="hero"><div class="cadre">
-<div class="mat"><h1><span class="entree nom">Voyagerieur${boue('width:22%;right:-5%;bottom:-24%')}${boue('width:12%;left:3%;bottom:-16%;transform:rotate(70deg)')}</span> <span class="plaque">Des vidéos drôles, filmées au smartphone, en Normandie et ailleurs</span></h1>${abo()}</div>
+<div class="mat"><h1><span class="entree nom">Voyagerieur${boue('width:22%;right:-5%;bottom:-24%')}${boue('width:12%;left:3%;bottom:-16%;transform:rotate(70deg)')}</span> <span class="plaque">Voyage et humour : des vidéos drôles, en Normandie et ailleurs</span></h1>${abo()}</div>
 <div class="mat danger-mat"><button class="meuh" type="button" aria-label="Faire meugler la vache"${son ? ` data-son="${base}assets/meuh.mp3"` : ''}>${triangle}${vache}</button><p class="plaque dit" aria-live="polite">Oh la vache !</p></div>
 </div>${herbe}</section>
 <section class="normandie" id="normandie"><div class="cadre"><div class="brun"><h2>Yadelagadou, la Normandie</h2><p>Fêtes de village, foires et caisses à savon. Prévoir des bottes.</p></div>
 ${une ? `<a class="une" ${lien(une)}><span class="photo">${image(une, { grande: true })}</span><span><span class="entree">${esc(une.lieu.nom)}</span><h3>${esc(une.titre)}</h3></span></a>` : ''}
 ${grille(normandie)}<p class="toutes"><a class="fleche" href="${base}normandie/">Toute la Normandie</a></p></div></section>
 <section class="monde" id="monde"><div class="ligne"></div><div class="cadre"><h2>Le monde, toutes directions</h2><ul class="grille">${pays.map(({ lieu, derniere, total }) => `<li><a class="pays" href="${base}monde/${lieu.id}/"><span><strong>${esc(lieu.nom)}</strong><span class="photo">${image({ ...derniere, vertical: false })}</span><h3>${esc(derniere.titre)}</h3>${total > 1 ? `<span class="nb">${nombre(total)}</span>` : ''}</span></a></li>`).join('')}${bresilVide ? `<li class="travaux"><a href="${base}monde/bresil/"><strong>Brésil</strong><span>Ouverture de la route en janvier 2027.</span></a></li>` : ''}</ul></div></section>
+${presentation ? `<section class="recit"><div class="cadre">${presentation}</div></section>` : ''}
 ${shorts.length ? `<section class="shorts" id="shorts"><div class="cadre"><h2>Shorts, voie rapide</h2>${bande(shorts, 'Shorts')}${enVrac ? `<p class="toutes"><a class="fleche" href="${base}a-classer/">Vidéos sans panneau</a></p>` : ''}</div></section>` : '<div id="shorts"></div>'}`,
     }),
 
@@ -99,7 +100,7 @@ ${vedettes.length ? `<h2>Partout en Normandie</h2>${grille(vedettes)}` : ''}${co
     lieu: ({ lieu, intro, videos, shorts, voisines, ...p }) => page({
       ...p, sortie: lieu.nom, vue: videos[0] || shorts[0],
       corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], ...(lieu.type === 'pays' ? [] : [['Normandie', 'normandie/']]), [lieu.nom]])}
-<div class="mat"><h1><span class="${panneau(lieu)} nom">${esc(lieu.nom)}${boue('width:20%;right:-6%;bottom:-22%')}</span></h1><p class="plaque">${esc(intro)}</p></div></div>${herbe}</section>
+<div class="mat"><h1><span class="${panneau(lieu)} nom">${esc(lieu.nom)}${boue('width:20%;right:-6%;bottom:-22%')}</span> <span class="plaque">${lieu.type === 'pays' ? `Voyage et humour ${esc(lieu.a)}` : 'L’humour normand, en vidéo'}</span></h1><p class="plaque">${esc(intro)}</p></div></div>${herbe}</section>
 <section class="suite"><div class="cadre">${videos.length ? `<h2>Les vidéos tournées ${esc(lieu.a)}</h2><ul class="grille duo">${videos.map((v, i) => `<li><a class="vid" ${lien(v)}><span class="photo">${image({ ...v, vertical: false }, { grande: true, paresse: i > 1 })}</span><h3>${esc(v.titre)}</h3></a>${v.resume ? `<p>${esc(v.resume)}</p>` : ''}</li>`).join('')}</ul>` : ''}
 ${shorts.length ? `<h2>Les Shorts ${esc(lieu.a)}</h2>${bande(shorts, `Shorts ${lieu.a}`)}` : ''}
 ${voisines.length ? `<h2>${lieu.type === 'pays' ? 'Ailleurs dans le monde' : 'Ailleurs en Normandie'}</h2>${grille(voisines)}` : ''}</div></section>`,
