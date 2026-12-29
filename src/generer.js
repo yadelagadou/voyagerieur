@@ -122,11 +122,19 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   const dernieres = longuesNormandes.slice(0, 12);
   const sansCommune = (parLieu.get('normandie') || []).filter(v => !dernieres.includes(v));
   const vedettes = sansCommune.filter(v => !v.short), courtes = sansCommune.filter(v => v.short);
+  // Paroles de David (29/12/2026). Une commune sans page reste en texte simple
+  const versCommune = (id, nom) => parLieu.has(id) ? `<a href="${esc(new URL(site).pathname)}normandie/${id}/">${nom}</a>` : nom;
+  const histoire = `<div class="texte"><h2>Yadelagadou, ça vient d’où ?</h2>
+<p>Au départ, Yadelagadou, c’est une chanson humoristique que j’ai écrite sur la Normandie. Elle a remporté son petit succès, alors je m’en suis servi comme rampe de lancement pour créer Yadelagadou TV. Et comme je suis un grand voyageur, j’ai fini par évoluer vers l’international, avec Voyagerieur. Yadelagadou est resté le nom de la partie normande.</p>
+<p>C’est un peu l’histoire de ma vie de musicien, auteur et compositeur : j’ai commencé en Normandie.</p>
+<h2>Mes fêtes normandes préférées</h2>
+<p>Les carnavals, comme à ${versCommune('granville', 'Granville')} ou à ${versCommune('caen', 'Caen')}, et les courses de caisses à savon, comme à ${versCommune('saint-lo', 'Saint-Lô')}, à ${versCommune('clecy', 'Clécy')} ou à ${versCommune('aunay-sur-odon', 'Aunay-sur-Odon')}. Les gens sont déguisés, donc dans le délire. Et une fois costumés, ils sont moins réticents devant la caméra, voire carrément intéressés par un passage sur YouTube.</p>
+<p>Il y a aussi ceux qui refusent d’être filmés. Je le respecte et je le comprends, mais j’avoue que c’est frustrant !</p></div>`;
   ajouter('normandie/', 'normandie', {
     titre: 'Normandie en vidéo : Yadelagadou, l’humour normand',
     description: `Yadelagadou, c’est la Normandie de Voyagerieur : ${communes.length} communes filmées au smartphone, leurs fêtes, leurs foires et leurs habitants.`,
-    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune)],
-    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes,
+    fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune), histoire],
+    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes, histoire,
   });
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;

@@ -26,7 +26,7 @@ export function lire(html) {
     ids: new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1])),
     jsonld: [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => m[1]),
     // le texte propre à la page, sans les listes de vidéos voisines
-    texte: texte(principal.replace(/<section class="suite[\s\S]*?<\/section>/g, m => /<ul class="grille duo">/.test(m) ? m.replace(/<ul class="grille">[\s\S]*?<\/ul>/g, '') : '')),
+    texte: texte(principal.replace(/<section class="suite[\s\S]*?<\/section>/g, m => /<ul class="grille duo">/.test(m) ? m.replace(/<ul class="grille">[\s\S]*?<\/ul>/g, '') : (m.match(/<div class="texte">[\s\S]*?<\/div>/g) || []).join(' '))),
   };
 }
 

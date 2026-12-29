@@ -116,7 +116,7 @@ a.ecran:hover .lire{background:#fff}
 .mat h1+.plaque{margin-top:1rem}
 .scene.large .titre{margin-bottom:1.6rem}
 .nom.petit{font-size:clamp(2.2rem,8vw,5rem)}
-.texte ul{padding-left:1.2rem;margin:0 0 1rem;list-style:disc;font-size:1.15rem;line-height:1.6}.texte h2{margin-top:1.8rem}
+.texte ul{padding-left:1.2rem;margin:0 0 1rem;list-style:disc;font-size:1.15rem;line-height:1.6}.texte h2{margin-top:1.8rem}.suite .texte{margin:2.5rem 0}
 .toutes{margin-top:2.5rem}.toutes .fleche{font-size:1.1rem}
 .nb{display:block;margin-top:.4rem;font-weight:700}
 .travaux a{border:3px solid var(--noir);border-radius:7px;padding:1rem;height:100%;display:grid;align-content:center;gap:.6rem;text-decoration:none}
