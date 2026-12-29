@@ -42,7 +42,10 @@
       ["Ma plus grosse galère : la drôle d’impression d’être suivi", "Ce n’est pas vraiment une galère, mais j’avais la drôle d’impression d’être suivi tout le temps par la police. Je me suis fait accoster plusieurs fois pendant que je filmais. Et à chaque fois, ça passait !"],
       ["Mes conseils pour voyager en Tunisie", "N’écoutez pas les rabatteurs : avec eux, les bus sont toujours en grève et il n’y a que des taxis ! On me l’a fait dès [mon arrivée à Tunis](hrxoSebOjY0).", "Et une fois de plus, sortez des sentiers battus, comme [à Sousse](ThOuYo3ln3A) ou [à Nabeul](ou97enjlnwA), et allez au contact ! Les Tunisiens sont accueillants, souriants et généreux."]
     ] },
-  "oman": { "nom": "Oman", "type": "pays", "a": "à Oman", "alias": ["Mascate"] },
+  "oman": { "nom": "Oman", "type": "pays", "a": "à Oman", "alias": ["Mascate"],
+    "recit": [
+      ["Oman, juste un petit passage", "C’était une escale, donc je n’ai pas eu le temps d’y faire grand-chose. Quand même : le port de Mascate, le marché, la cuisine et des toilettes surprenantes. Tout est dans [mon escale de 14 h](NbvnOpzypkM)."]
+    ] },
   "philippines": { "nom": "Philippines", "type": "pays", "a": "aux Philippines", "alias": ["Cebu"],
     "recit": [
       ["Ce qui m’a fait le plus rire aux Philippines", "Les scènes de [karaoké avec les locaux](t6krZQ10nLk), et aussi [le baseball virtuel](-IXT4zF_QT4). À découvrir !"],
@@ -73,7 +76,11 @@
       ["Ma plus grosse galère : les transports", "Six heures de retard pour un avion, c’est normal, là-bas !"],
       ["Mon conseil pour voyager au Vietnam", "La cuisine est délicieuse, mais essayez aussi les restaurants végétariens : ce sont des as dans ce domaine, vraiment ! Pour vous mettre en appétit : [l’explosion de saveurs du Vietnam](Db-mVOFzmjQ)."]
     ] },
-  "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"] },
+  "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"],
+    "recit": [
+      ["Mon souvenir de Hongrie", "Un pays riche par son architecture, mais où la vie a l’air dure et où les gens n’ont pas l’air de rouler sur l’or. Comme dans beaucoup de pays de l’Est, j’ai trouvé ça un peu triste."],
+      ["Ma plus grosse galère : la gastronomie", "Pas très ragoûtante ! [Jean-Pierre Coffe aurait hurlé](9Uqa_UC1Hiw). Et je ne vous parle pas [du pâté en tube](oNyVbit5GEQ)."]
+    ] },
   "inde": { "nom": "Inde", "type": "pays", "a": "en Inde", "alias": ["India", "Mumbai", "Goa", "New Delhi", "Delhi", "Chennai", "Cochin"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Inde", "Les vaches sacrées au milieu de la circulation, en plein centre-ville ! C’est dingue : elles ont tous les droits, là-bas. J’ai même croisé [une vache fumeuse](BB_Q_6FwDN4)."],
@@ -93,7 +100,14 @@
       ["Mon conseil pour voyager en Thaïlande", "Attention aux chiens ! Autant les Thaïlandais sont sympas et souriants, autant les chiens sont cons, en grande majorité."],
       ["Et la nuit, à Bangkok ?", "C’est une autre ambiance : [Khaosan Road en mode WTF](Qo5_glskZWE), avec un crocodile, un crapaud, un cadavre et une folle."]
     ] },
-  "grece": { "nom": "Grèce", "type": "pays", "a": "en Grèce", "alias": ["Mykonos"] },
+  "grece": { "nom": "Grèce", "type": "pays", "a": "en Grèce", "alias": ["Mykonos"],
+    "recit": [
+      ["Mon souvenir de Grèce", "Des paysages de carte postale : du bleu, du blanc, avec des nuances de… de… ben, bleu et blanc !", "Côté ambiance, en revanche, j’ai trouvé que ça faisait un peu la gueule. Il faut dire que la vie a l’air dure, là-bas : j’ai eu l’impression que le pays ne s’était toujours pas remis de sa crise."],
+      ["Ce qu’il en reste en vidéo", "Un compagnon qui m’entraîne au bout de la nuit pour [le kébab de minuit](_zZ3M5aQ4jE), [une moussaka](vRy390Mjklk) et [deux pêcheurs à Mykonos](Zg4MAt4WrTA)."]
+    ] },
   "paris": { "nom": "Paris", "type": "pays", "a": "à Paris", "alias": ["Foire du Trône"] },
-  "etats-unis": { "nom": "États-Unis", "type": "pays", "a": "aux États-Unis", "alias": ["Chicago"] }
+  "etats-unis": { "nom": "États-Unis", "type": "pays", "a": "aux États-Unis", "alias": ["Chicago"],
+    "recit": [
+      ["Ma plus grosse galère de voyage, tous pays confondus", "Je me suis retrouvé à Chicago sans hôtel et sans téléphone. J’ai passé la nuit sur un banc, dans un couloir d’immeuble, à dormir d’un seul œil, tel un squatteur. C’est [ma nuit d’enfer à Chicago](dwGYvLFKxjk)."]
+    ] }
 }
