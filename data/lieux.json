@@ -7,11 +7,26 @@
   "saint-lo": { "nom": "Saint-Lô", "type": "commune" },
   "lessay": { "nom": "Lessay", "type": "commune" },
   "val-d-arry": { "nom": "Val d’Arry", "type": "commune", "a": "au Val d’Arry" },
-  "aunay-sur-odon": { "nom": "Aunay-sur-Odon", "type": "commune" },
+  "aunay-sur-odon": { "nom": "Aunay-sur-Odon", "type": "commune",
+    "recit": [
+      ["Mon meilleur souvenir à Aunay-sur-Odon", "[La course de caisses à savon](B7CcsHAD0BM) !"],
+      ["Mon plus gros fou rire", "[Les frères Gourdin](Q0bQHfnlJcc) ! Et pour la suite, il y a eu [la saucisse sans pain](ipsGgJiaCRE), à la fête de la musique."],
+      ["Mon conseil pour la course de caisses à savon", "Renseignez-vous auprès du comité des fêtes d’Aunay-sur-Odon pour les prochaines années : je ne sais pas si elle sera reconduite."]
+    ] },
   "clecy": { "nom": "Clécy", "type": "commune" },
   "caumont-l-evente": { "nom": "Caumont-l’Éventé", "type": "commune" },
-  "bayeux": { "nom": "Bayeux", "type": "commune" },
-  "trouville-sur-mer": { "nom": "Trouville-sur-Mer", "type": "commune", "alias": ["Trouville"] },
+  "bayeux": { "nom": "Bayeux", "type": "commune",
+    "recit": [
+      ["Mon meilleur souvenir à Bayeux", "[Les Médiévales](TgmiDuN9gVg) !"],
+      ["Mon plus gros fou rire", "La trompette bouchée ! Dans le même genre, il y a eu aussi [un guerrier à la corne molle](WD86BRFXTL8)."],
+      ["Mon conseil pour les Médiévales de Bayeux", "Laissez-vous transporter dans ce moment intemporel, tout simplement. Les gens jouent le jeu à fond !"]
+    ] },
+  "trouville-sur-mer": { "nom": "Trouville-sur-Mer", "type": "commune", "alias": ["Trouville"],
+    "recit": [
+      ["Mon meilleur souvenir à Trouville", "Les voitures anciennes du [rallye Paris-Trouville](21pTGjqQ_Qo)."],
+      ["Mon plus gros fou rire", "Ma rencontre avec Gaëlle, dite [Monique](coJHHQIOef4) pour les intimes."],
+      ["Mon conseil pour le rallye", "Restez toute la journée ! J’y suis allé le matin, mais l’après-midi, il y avait des véhicules encore plus anciens. Je n’ai pas pu les filmer, je n’étais pas disponible."]
+    ] },
   "bagnoles-de-l-orne": { "nom": "Bagnoles-de-l’Orne", "type": "commune" },
   "brectouville": { "nom": "Brectouville", "type": "commune" },
   "breville-sur-mer": { "nom": "Bréville-sur-Mer", "type": "commune" },
@@ -24,7 +39,12 @@
   "chalandrey": { "nom": "Chalandrey", "type": "commune" },
   "dives-sur-mer": { "nom": "Dives-sur-Mer", "type": "commune" },
   "epinay-sur-odon": { "nom": "Épinay-sur-Odon", "type": "commune" },
-  "granville": { "nom": "Granville", "type": "commune" },
+  "granville": { "nom": "Granville", "type": "commune",
+    "recit": [
+      ["Mon meilleur souvenir à Granville", "Le carnaval, filmé [à bord d’un char](y1aydwYT8yM) ! C’est une vraie chance d’avoir pu être embarqué pour filmer, tel un carnavalier."],
+      ["Mon plus gros fou rire", "Mon reportage [derrière les chars](o3VoLbCrfcI), et le feu d’artifice tiré… en plein jour !"],
+      ["Mon conseil pour le carnaval de Granville", "Mettez une bonne paire de chaussures, parce que ça monte, et il y a des kilomètres !"]
+    ] },
   "la-ferte-mace": { "nom": "La Ferté-Macé", "type": "commune" },
   "mondeville": { "nom": "Mondeville", "type": "commune" },
   "percy-en-normandie": { "nom": "Percy-en-Normandie", "type": "commune", "alias": ["Percy"] },
