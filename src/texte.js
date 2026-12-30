@@ -14,7 +14,11 @@ export const mots = s => s.split(/\s+/).filter(m => /[\p{L}\p{N}]/u.test(m));
 const typo = s => s.replace(/[ \t\u00a0]+/g, ' ').replace(/([!?])\1+/g, '$1').replace(/'/g, '’').replace(/(\p{L}’)\s+(?=\p{L})/gu, '$1').replace(/["“”]([^"“”]+)["“”]/g, '« $1 »').replace(/\s+([.,…])/g, '$1').replace(/\s*([!?]+|[;:])(?=\s|$)/g, ' $1').replace(/(\p{L}{2}):(?=\p{L})/gu, '$1 : ').replace(/^[\s:|,–-]+/, '').trim();
 const sansDecor = s => s.replace(/\s*[´`]\s*/g, '’').replace(/\bhttps?:\/\/\S+/gi, ' ').replace(/#[\p{L}\p{N}_]+/gu, ' ').replace(PICTO, ' ').replace(/[♪♫♬•✦★☆►▶]+/gu, ' ').replace(/_{2,}/g, ' ').replace(/(^|\s)#(?=\s|$)/g, '$1');
 
+// « Siquijor 🇵🇭 Le poisson » : un drapeau entre deux morceaux de titre tient lieu de ponctuation
+const DRAPEAU = /(?<=[\p{L}\p{N}])\s*(?:\p{Regional_Indicator}{2}\s*)+(?=\p{Lu})/gu;
+
 export function nettoyerTitre(brut) {
+  brut = brut.replace(DRAPEAU, (_, i) => (brut.slice(i).includes(':') ? ' – ' : ' : '));
   let t = typo(sansDecor(brut).replace(/["“”«»]/g, m => (brut.split(m).length % 2 ? m : ' ')));
   t = t.replace(/^«\s*([^«»]*?)\s*»$/, '$1').replace(/\s+»/g, ' »'); // titre entièrement entre guillemets
   return t.replace(/\s*[|–-]\s*$/, '').trim();

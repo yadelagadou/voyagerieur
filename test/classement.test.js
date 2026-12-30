@@ -71,6 +71,12 @@ test('accent isolé, dièse seul et guillemet orphelin', () => {
   assert.equal(nettoyerTitre('Nuit d´enfer à Chicago # #chicago'), 'Nuit d’enfer à Chicago');
   assert.equal(enTexte(lireDescription('"Bienvenue à San Juan, la ville la plus animée !').blocs), 'Bienvenue à San Juan, la ville la plus animée !');
 });
+test('drapeau au milieu du titre : remplacé par une ponctuation', () => {
+  assert.equal(nettoyerTitre('Siquijor 🇵🇭 Le poisson qui sourit'), 'Siquijor : Le poisson qui sourit');
+  assert.equal(nettoyerTitre('Dumaguete, Philippines 🇵🇭 Ma technique : je déconnecte'), 'Dumaguete, Philippines – Ma technique : je déconnecte');
+  assert.equal(nettoyerTitre('Quoi, Nabeul ? 🇹🇳 Tunisie'), 'Quoi, Nabeul ? Tunisie');
+});
+
 test('titre entièrement entre guillemets : sans guillemets', () => assert.equal(nettoyerTitre('"Quand le Chien Prend le Guidon 🐶"'), 'Quand le Chien Prend le Guidon'));
 
 test('la ligne « Toutes mes vidéos » de YouTube ne s’affiche jamais, même collée ou répétée', () => {
