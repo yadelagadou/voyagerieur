@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "d1e386ba718e0140",
-    "modifie": "2026-12-30T08:32:32.222Z"
+    "empreinte": "412f7c89c96383a8",
+    "modifie": "2026-12-30T14:48:23.456Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -20,8 +20,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/": {
-    "empreinte": "f2f2f9963030c927",
-    "modifie": "2026-12-29T22:14:00.616Z"
+    "empreinte": "5005a289e33f6ee5",
+    "modifie": "2026-12-30T14:48:23.456Z"
   },
   "monde/albanie/": {
     "empreinte": "49cf841ccf0842e6",
@@ -248,8 +248,20 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "monde/philippines/": {
-    "empreinte": "55e68a2419a82ab7",
-    "modifie": "2026-12-30T08:32:32.222Z"
+    "empreinte": "291a0d950b61e6b6",
+    "modifie": "2026-12-30T14:48:23.456Z"
+  },
+  "monde/philippines/dumaguete-philippines-ma-technique-au-marche-je-deconnecte/": {
+    "empreinte": "5e4b4b4ff98ce465",
+    "modifie": "2026-12-30T14:48:23.456Z"
+  },
+  "monde/philippines/kawasan-falls-philippines-meme-les-mamies-peuvent-y-aller/": {
+    "empreinte": "9dd2b469ae1b246a",
+    "modifie": "2026-12-30T14:48:23.456Z"
+  },
+  "monde/philippines/siquijor-le-poisson-qui-sourit-la-grotte-et-moi/": {
+    "empreinte": "d02a3e8bd9b9ca9d",
+    "modifie": "2026-12-30T14:48:23.456Z"
   },
   "monde/philippines/un-mois-budget-galeres-et-pepites/": {
     "empreinte": "b168f38cfb3539d4",
@@ -584,7 +596,7 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "recherche/": {
-    "empreinte": "8234cc9e9d93dd1e",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "ca10c04616c6cc20",
+    "modifie": "2026-12-30T14:48:23.456Z"
   }
 }
