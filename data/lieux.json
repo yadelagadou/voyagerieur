@@ -67,7 +67,8 @@
   "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Tunisie", "La scène au [Café des Délices, à Sidi Bou Saïd](pPdOvjSciOI), celui de la chanson de Patrick Bruel. La plus rigolote du voyage !"],
-      ["Ma plus grosse galère : la drôle d’impression d’être suivi", "Ce n’est pas vraiment une galère, mais j’avais la drôle d’impression d’être suivi tout le temps par la police. Je me suis fait accoster plusieurs fois pendant que je filmais. Et à chaque fois, ça passait !"],
+      ["Un voyage en Tunisie, est-ce dangereux ?", "À aucun moment je ne me suis senti en insécurité. Au contraire : depuis la révolution, la police est omniprésente à Tunis, en civil comme en uniforme. Du coup, tout le monde se tient à carreau !"],
+      ["Ma plus grosse galère : la drôle d’impression d’être suivi", "Ce n’est pas vraiment une galère, mais j’avais la drôle d’impression d’être suivi tout le temps par la police. C’est certainement à cause de la caméra ! Je me suis fait accoster plusieurs fois pendant que je filmais. Et à chaque fois, ça passait !"],
       ["Mes conseils pour voyager en Tunisie", "N’écoutez pas les rabatteurs : avec eux, les bus sont toujours en grève et il n’y a que des taxis ! On me l’a fait dès [mon arrivée à Tunis](hrxoSebOjY0).", "Et une fois de plus, sortez des sentiers battus, comme [à Sousse](ThOuYo3ln3A) ou [à Nabeul](ou97enjlnwA), et allez au contact ! Les Tunisiens sont accueillants, souriants et généreux."]
     ] },
   "oman": { "nom": "Oman", "type": "pays", "a": "à Oman", "alias": ["Mascate"],

@@ -11,7 +11,7 @@ Aucune dépendance, il faut seulement Node 22.
 | `npm test` | Tests |
 
 ## Publication automatique
-Le workflow **Publier le site** tourne toutes les 3 h, à chaque modification de `main`, et à la demande :
+Le workflow **Publier le site** est prévu toutes les heures (GitHub saute souvent des passages : compter quelques heures), à chaque modification de `main`, et à la demande :
 onglet *Actions* > *Publier le site* > *Run workflow*. Le rapport SEO s'affiche dans le résumé de chaque passage.
 
 GitHub peut retarder un passage planifié. Un passage raté est rattrapé par le suivant.
