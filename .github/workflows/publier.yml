@@ -2,7 +2,7 @@ name: Publier le site
 
 on:
   schedule:
-    - cron: '41 * * * *' # toutes les heures : GitHub saute souvent des passages
+    - cron: '11,31,51 * * * *' # trois fois par heure : GitHub saute beaucoup de passages
   workflow_dispatch: # bouton « Run workflow »
   push:
     branches: [main]
