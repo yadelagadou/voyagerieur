@@ -58,6 +58,7 @@
   "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Albanie", "Les déconnades avec ma femme ! Tout est dans [ma vidéo d’Albanie](1gUoBan_J3A), et aussi dans [le piège à ours](TPC1eKQGEAo)."],
+      ["Un voyage en Albanie, est-ce dangereux ?", "Non ! Je ne me suis senti en danger à aucun moment. C’est un pays vraiment très sûr, je n’y ai eu absolument aucun problème de sécurité. Le seul bémol, ce sont les routes : j’y viens tout de suite."],
       ["Ma plus grosse galère : les routes", "Elles sont chaotiques, et pas toujours sécurisées…"],
       ["Mes conseils pour voyager en Albanie", "Louez une voiture. Sinon, c’est pas jouable : il y a très peu de transports en commun !", "Les paysages sont magnifiques, et [la gastronomie](rC18WceUikM) est incroyable !"]
     ] },
@@ -75,6 +76,7 @@
     "recit": [
       ["Ce qui m’a fait le plus rire aux Philippines", "Les scènes de [karaoké avec les locaux](t6krZQ10nLk), et aussi [le baseball virtuel](-IXT4zF_QT4). À découvrir !"],
       ["Ma plus grosse galère : la nourriture", "Quand on veut manger local, c’est exécrable. Enfin, pour ma part ! Je vous laisse juger avec [les pieds de cochon à poils durs](nyt_W2rF8aY)."],
+      ["Un voyage aux Philippines, est-ce dangereux ?", "Non, c’est un pays sûr, mais il faut toujours rester prudent. Le niveau de vie n’est pas le même que chez nous : exhiber des bijoux ou un téléphone dernier cri n’est jamais une bonne idée. Là-bas comme ailleurs dans le monde !", "Le piège, c’est que les gens ont un large sourire, et ça met tout de suite en confiance. Alors confiance, mais méfiance quand même !"],
       ["Mon conseil pour voyager aux Philippines", "Ce pays est immense, et on s’y déplace d’île en île, en bateau. Inutile d’essayer de tout voir… ou alors, partez au moins six mois ! Moi, j’y ai passé [un mois, avec ses galères et ses pépites](2rmCbzq_XcE)."]
     ] },
   "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"],
