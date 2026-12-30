@@ -43,7 +43,9 @@
     "recit": [
       ["Mon meilleur souvenir à Granville", "Le carnaval, filmé [à bord d’un char](y1aydwYT8yM) ! C’est une vraie chance d’avoir pu être embarqué pour filmer, tel un carnavalier."],
       ["Mon plus gros fou rire", "Mon reportage [derrière les chars](o3VoLbCrfcI), et le feu d’artifice tiré… en plein jour !"],
-      ["Mon conseil pour le carnaval de Granville", "Mettez une bonne paire de chaussures, parce que ça monte, et il y a des kilomètres !"]
+      ["Carnaval de Granville 2027 : quand y aller ?", "La 153e édition est annoncée du vendredi 5 au mardi 9 février 2027. Idéalement, allez-y le jour d’un grand défilé : la grande cavalcade du dimanche, ou celle de Mardi gras. Vérifiez quand même le programme officiel avant de partir !"],
+      ["Où dormir pendant le carnaval de Granville ?", "Réservez votre hébergement longtemps à l’avance : c’est une institution, et il y a énormément de monde.", "Moi, j’y suis allé en camping-car. Il faut arriver tôt le matin, car l’aire est petite : une quinzaine de places, peut-être. Elle est normalement payante. Je dis « normalement », car l’horodateur ne marchait pas pendant le carnaval… Voulu ou pas ?"],
+      ["Mon conseil pour le carnaval de Granville", "C’est assez bien organisé. Mettez une bonne paire de chaussures, parce que ça monte, et il y a des kilomètres !"]
     ] },
   "la-ferte-mace": { "nom": "La Ferté-Macé", "type": "commune" },
   "mondeville": { "nom": "Mondeville", "type": "commune" },
@@ -89,12 +91,13 @@
     "recit": [
       ["Ce qui m’a fait le plus rire en Égypte", "La balade dans les ruelles de Gizeh ! Elle est dans [ma vidéo du Caire](2fEr3tcUmgM), à partir de 5:51. Et si vous êtes pressé, il y a [la version courte](B8xabC9Yklc)."],
       ["Ma plus grosse galère : séquestré dans un taxi", "Le chauffeur nous réclamait un billet de 200 et ne voulait plus nous laisser partir. Je ne voyageais pas seul, on était fatigués du voyage… On a fini par payer."],
+      ["Peut-on visiter les pyramides de Gizeh sans guide ?", "Oui, et je le conseille même ! L’entrée dans la pyramide est payante, et à l’intérieur, il n’y a presque plus rien à voir. Ça reste une bonne expérience.", "Attention au dos : les passages sont étroits, et il faut rester courbé pendant toute la montée."],
       ["Mon conseil pour voyager en Égypte", "N’hésitez pas à laisser des pourboires : [la vie est tellement peu chère, là-bas](52j24gzYtJY) ! C’est peut-être un détail pour nous, mais pour eux, ça veut dire beaucoup. (Michel Berger… ou presque.)"]
     ] },
   "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
     "recit": [
       ["Ce qui m’a fait le plus rire au Cambodge", "À Phnom Penh, j’ai rencontré Philippe, un Français qui vend des crêpes sur sa mobylette. [Il m’a pris pour Marc Jolivet !](YjDt4gdUCtw) Du coup, il était tout content que je le filme, vous pensez bien !"],
-      ["Ma plus grosse galère : voyager entre deux vagues de Covid", "J’y suis allé entre deux périodes de Covid, et ça, c’était plutôt culotté ! À l’époque, si le test était positif, on vous gardait en quarantaine sur place, dans des lieux sordides. Heureusement pour moi, plus de stress que de mal. J’en ai quand même tiré une vidéo : [le Cambodge et ses défis bureaucratiques](sVvY33AVIns).", "L’autre galère, c’est la communication : là-bas, on ne parle pas beaucoup l’anglais. Ou alors très mal !"],
+      ["Ma plus grosse galère : voyager entre deux vagues de Covid", "J’y suis allé entre deux périodes de Covid, et ça, c’était plutôt culotté ! À l’époque, si le test était positif, on vous gardait en quarantaine sur place, dans des lieux sordides. Heureusement pour moi, plus de stress que de mal. J’en ai quand même tiré une vidéo : [le Cambodge et ses défis bureaucratiques](sVvY33AVIns).", "Je me suis aussi fait accoster par des individus qui prétendaient faire partie des autorités. Soi-disant, une personne contrôlée positive était assise à côté de moi dans l’avion ! J’ai continué mon chemin en les ignorant.", "L’autre galère, c’est la communication : là-bas, on ne parle pas beaucoup l’anglais. Ou alors très mal !"],
       ["Mon conseil pour voyager au Cambodge", "Comme partout, attention dans les bidonvilles : il faut avoir le cœur et la sensibilité bien accrochés."]
     ] },
   "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"],
@@ -118,6 +121,7 @@
     "recit": [
       ["Ce qui m’a fait le plus rire au Maroc", "Les lieux insolites ! [Un tabac-charcutier à Tanger](i2av6u9YQW8), un chanteur de rue à la ramasse, [un dentiste d’un autre temps à Fès](UvZJ-_8BPMI)… Non, vraiment, c’est à voir : ça fait partie de ce que j’ai pu tourner de plus drôle. Commencez par [le côté insolite de Fès](FMh5OcczAb4) ou par [mon aventure en solo à Tanger](Fl_W6bwVWS4)."],
       ["Ma plus grosse galère : les souks et les médinas", "On s’y perd, ce sont de vrais labyrinthes. Et si on demande sa route, c’est bakchich obligatoire !"],
+      ["Fès est-elle une ville dangereuse ?", "Dans certains quartiers de la médina, j’ai essuyé quelques crachats. Je ne comprends pas l’arabe, mais à l’intonation, je sentais bien que ce n’étaient pas des compliments !", "Dans ces cas-là, je coupe la caméra, je la range et je continue mon chemin d’un pas ferme et décidé. Il est important de montrer qu’on n’a pas peur… au moins dans un premier temps, le temps de s’éloigner du bourbier."],
       ["Mon conseil pour voyager au Maroc", "Marchez à pied et perdez-vous dans les médinas. Ça peut être stressant, mais c’est toujours une aventure !"]
     ] },
   "thailande": { "nom": "Thaïlande", "type": "pays", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"],

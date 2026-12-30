@@ -134,8 +134,10 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
   const histoire = `<div class="texte"><h2>Yadelagadou, ça vient d’où ?</h2>
 <p>Au départ, Yadelagadou, c’est une chanson humoristique que j’ai écrite sur la Normandie. Elle a remporté son petit succès, alors je m’en suis servi comme rampe de lancement pour créer Yadelagadou TV. Et comme je suis un grand voyageur, j’ai fini par évoluer vers l’international, avec Voyagerieur. Yadelagadou est resté le nom de la partie normande.</p>
 <p>C’est un peu l’histoire de ma vie de musicien, auteur et compositeur : j’ai commencé en Normandie.</p>
-<h2>Mon expression normande préférée</h2>
+<h2>Mes expressions normandes préférées</h2>
 <p>« Nom de dieu de bon dieu ! » Ça marche pour tout.</p>
+<p>« Oh la vache ! », qui veut dire « incroyable ! ». Je l’utilise dans ma chanson Yadelagadou. Je ne suis pas sûr que l’origine soit vraiment normande, mais on l’utilise beaucoup ici.</p>
+<p>Et le fameux proverbe sur le Mont-Saint-Michel : « Le Couesnon dans sa folie a mis le Mont en Normandie. » Je l’ai découvert quand j’étais pianiste chez la Mère Poulard, dans les années 2010.</p>
 <h2>Mes fêtes normandes préférées</h2>
 <p>Les carnavals, comme à ${versCommune('granville', 'Granville')} ou à ${versCommune('caen', 'Caen')}, et les courses de caisses à savon, comme à ${versCommune('saint-lo', 'Saint-Lô')}, à ${versCommune('clecy', 'Clécy')} ou à ${versCommune('aunay-sur-odon', 'Aunay-sur-Odon')}. Les gens sont déguisés, donc dans le délire. Et une fois costumés, ils sont moins réticents devant la caméra, voire carrément intéressés par un passage sur YouTube.</p>
 <p>Il y a aussi ceux qui refusent d’être filmés. Je le respecte et je le comprends, mais j’avoue que c’est frustrant !</p></div>`;
