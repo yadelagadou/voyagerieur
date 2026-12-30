@@ -16,6 +16,8 @@ onglet *Actions* > *Publier le site* > *Run workflow*. Le rapport SEO s'affiche 
 
 GitHub peut retarder un passage planifié. Un passage raté est rattrapé par le suivant.
 
+Après chaque publication, `scripts/indexnow.js` signale à Bing les pages nouvelles ou modifiées. En cas d'échec, simple avertissement : le site est publié quand même.
+
 ## Depuis le téléphone
 Sur github.com, ouvrir le fichier dans `data/`, crayon, modifier, *Commit changes*. Le site se republie seul.
 

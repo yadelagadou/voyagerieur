@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { generer, DOMAINE } from '../src/generer.js';
 import { auditer, lire } from '../src/auditer.js';
 import { construire } from '../src/construire.js';
+import { CLE } from '../src/indexnow.js';
 
 const data = n => JSON.parse(readFileSync(new URL(`./donnees/${n}.json`, import.meta.url)));
 const reelles = { videos: data('videos'), lieux: data('lieux'), overrides: data('overrides'), voyages: data('voyages'), themes: data('themes'), accueil: data('accueil'), adresses: {}, etat: {} };
@@ -26,6 +27,7 @@ for (const site of [DOMAINE, PROVISOIRE]) test(`vraies données sans blocage : $
   const plan = s.fichiers.get('sitemap.xml');
   assert.ok([...plan.matchAll(/<loc>(.*?)</g)].every(m => m[1].startsWith(site)));
   assert.equal(s.fichiers.get('robots.txt').includes('Sitemap:'), site === DOMAINE);
+  assert.equal(s.fichiers.get(`${CLE}.txt`), site === DOMAINE ? CLE : undefined);
 });
 test('Brésil : hors Google tant que vide, puis référencé et premier des pays', () => {
   const vide = generer(reelles);

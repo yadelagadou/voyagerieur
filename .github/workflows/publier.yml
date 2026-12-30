@@ -55,10 +55,16 @@ jobs:
             git pull --rebase origin main || { git rebase --abort; exit 1; }
           done
           exit 1
+      - name: Retenir le plan du site en ligne
+        continue-on-error: true
+        run: node scripts/indexnow.js --avant
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
       - id: deploiement
         uses: actions/deploy-pages@v5
+      - name: Prévenir Bing des pages modifiées
+        continue-on-error: true
+        run: node scripts/indexnow.js
       - name: Prévenir si YouTube ne répond plus depuis 24 h
         run: node scripts/synchroniser.js --alerte

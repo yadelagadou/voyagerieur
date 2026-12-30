@@ -3,6 +3,7 @@ import { gabarits, esc, lienYoutube, vignette, YOUTUBE, INSTAGRAM } from './gaba
 import { trouverLieu, trouverThemes } from './classer.js';
 import { lireDescription, nettoyerTitre, enTexte, couper, slug, cle, hashtags } from './texte.js';
 import { createHash } from 'node:crypto';
+import { CLE } from './indexnow.js';
 
 export const DOMAINE = 'https://voyagerieur.com/';
 export const SEUIL = 300;
@@ -258,6 +259,7 @@ ${[...pages.values()].filter(p => p.indexable).map(p => {
 </urlset>
 `);
   fichiers.set('robots.txt', provisoire ? 'User-agent: *\nAllow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
+  if (!provisoire) fichiers.set(`${CLE}.txt`, CLE); // preuve demandée par IndexNow (Bing)
   // Index de la recherche : t titre, l lieu, p pays, u adresse, i vidéo, x texte sans accents
   fichiers.set('recherche.json', JSON.stringify(videos.map(v => ({
     t: v.titre, ...(v.lieu ? { l: v.lieu.nom } : {}), ...(v.lieu?.type === 'pays' ? { p: 1 } : {}), u: v.url ? new URL(site).pathname + v.url : lienYoutube(v), i: v.id,
