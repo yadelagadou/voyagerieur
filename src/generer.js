@@ -249,6 +249,16 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
 
   // 4. Fichiers pour les moteurs et les lecteurs de flux
   const fichiers = new Map();
+  // Anciennes adresses imprimées et favoris LIVE. PHP reste hébergé chez LWS.
+  for (const nom of ['live.html', 'livechat.html', 'livebook.html', 'live-tv.html']) {
+    if (pages.has(nom)) throw new Error('Adresse LIVE déjà utilisée : ' + nom);
+    const url = 'https://live.voyagerieur.com/' + nom;
+    fichiers.set(nom, `<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="refresh" content="0;url=${url}"><title>Accéder à LIVE</title></head>
+<body><p><a href="${url}">Ouvrir LIVE</a></p></body></html>`);
+  }
   const xml = s => esc(s);
   fichiers.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
