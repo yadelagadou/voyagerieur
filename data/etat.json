@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "9d5f3d1126006e3a",
-    "modifie": "2026-12-31T08:40:15.470Z"
+    "empreinte": "f15ee6601790bfbe",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -20,8 +20,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/": {
-    "empreinte": "6e7882001dc72ecc",
-    "modifie": "2026-12-31T08:40:15.470Z"
+    "empreinte": "ef236cc3bf1d43a0",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/albanie/": {
     "empreinte": "49cf841ccf0842e6",
@@ -80,8 +80,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/egypte/": {
-    "empreinte": "c08ffd9517c3a948",
-    "modifie": "2026-12-30T08:58:32.766Z"
+    "empreinte": "9707a6b6124019c5",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/egypte/le-caire-pyramides-et-street-food/": {
     "empreinte": "e94da06682d43cf4",
@@ -192,8 +192,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/nicaragua/": {
-    "empreinte": "3d3fe0aada601370",
-    "modifie": "2026-12-29T22:17:12.100Z"
+    "empreinte": "48b73b80f160bd79",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/nicaragua/corn-island/": {
     "empreinte": "ff6ec0d41e1b20b2",
@@ -236,8 +236,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/oman/": {
-    "empreinte": "9760e6f20f391ce9",
-    "modifie": "2026-12-29T23:05:39.594Z"
+    "empreinte": "74095c2814133240",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/oman/escale-de-14-h-port-marche-et-cuisine/": {
     "empreinte": "103fcb7ced9b2269",
@@ -248,8 +248,8 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "monde/philippines/": {
-    "empreinte": "1a7cf62124c5e536",
-    "modifie": "2026-12-31T08:40:15.470Z"
+    "empreinte": "a2532cd72df2af10",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/philippines/dumaguete-philippines-ma-technique-au-marche-je-deconnecte/": {
     "empreinte": "60cabd3e847891be",
@@ -262,6 +262,10 @@
   "monde/philippines/moalboal-philippines-mon-conseil-gastronomique-mangez-des/": {
     "empreinte": "10a4ee450352bcdd",
     "modifie": "2026-12-31T08:40:15.470Z"
+  },
+  "monde/philippines/refugio-island-philippines-je-voulais-juste-une-bouteille-d/": {
+    "empreinte": "19097e7521408396",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "monde/philippines/siquijor-le-poisson-qui-sourit-la-grotte-et-moi/": {
     "empreinte": "28e3235fffb96a74",
@@ -328,8 +332,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/": {
-    "empreinte": "f3d4cd8b52e50756",
-    "modifie": "2026-12-30T09:15:15.996Z"
+    "empreinte": "97795a1b0bfd9a8d",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "normandie/aunay-sur-odon/": {
     "empreinte": "8cdf9dabf57fe0b9",
@@ -375,9 +379,13 @@
     "empreinte": "688405ab0b9ab522",
     "modifie": "2026-12-29T15:43:13.558Z"
   },
+  "normandie/breville-sur-mer/": {
+    "empreinte": "fe002c18e3a773b8",
+    "modifie": "2026-12-31T16:49:35.289Z"
+  },
   "normandie/caen/": {
-    "empreinte": "2a96b7ccb71fcdd6",
-    "modifie": "2026-12-29T23:19:11.607Z"
+    "empreinte": "f3223131e706f453",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "normandie/caen/animateurs-de-maneges-en-folie/": {
     "empreinte": "e6190bd02150a5f9",
@@ -464,8 +472,8 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "normandie/falaise/": {
-    "empreinte": "42ad3b19a8e566f4",
-    "modifie": "2026-12-29T21:51:20.031Z"
+    "empreinte": "1c82e3a1e2853b03",
+    "modifie": "2026-12-31T16:49:35.289Z"
   },
   "normandie/falaise/faltaisies-fete-de-quartier/": {
     "empreinte": "cbab45024822599b",
@@ -600,7 +608,7 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "recherche/": {
-    "empreinte": "0dd581b35648cad2",
-    "modifie": "2026-12-31T08:40:15.470Z"
+    "empreinte": "07f79ad3e74f14de",
+    "modifie": "2026-12-31T16:49:35.289Z"
   }
 }
