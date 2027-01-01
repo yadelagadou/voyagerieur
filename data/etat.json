@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "f15ee6601790bfbe",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "f9e664f0bcd6039f",
+    "modifie": "2027-01-01T10:58:42.617Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -20,8 +20,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/": {
-    "empreinte": "ef236cc3bf1d43a0",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "34be40dd99a9ec82",
+    "modifie": "2027-01-01T10:58:42.617Z"
   },
   "monde/albanie/": {
     "empreinte": "49cf841ccf0842e6",
@@ -192,8 +192,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/nicaragua/": {
-    "empreinte": "48b73b80f160bd79",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "b0ed89355702123d",
+    "modifie": "2027-01-01T10:58:42.617Z"
   },
   "monde/nicaragua/corn-island/": {
     "empreinte": "ff6ec0d41e1b20b2",
@@ -248,8 +248,12 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "monde/philippines/": {
-    "empreinte": "a2532cd72df2af10",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "e224be3b8fb6ede2",
+    "modifie": "2027-01-01T10:58:42.617Z"
+  },
+  "monde/philippines/bayawan-philippines-j-ai-teste-la-saucisse-rouge-ca-n-a-ni/": {
+    "empreinte": "e891b2e615a788dd",
+    "modifie": "2027-01-01T10:58:42.617Z"
   },
   "monde/philippines/dumaguete-philippines-ma-technique-au-marche-je-deconnecte/": {
     "empreinte": "60cabd3e847891be",
@@ -608,7 +612,7 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "recherche/": {
-    "empreinte": "07f79ad3e74f14de",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "91e65ca2e26f79a8",
+    "modifie": "2027-01-01T10:58:42.617Z"
   }
 }
