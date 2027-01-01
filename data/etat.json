@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "7f9d5906d137b89a",
-    "modifie": "2027-01-01T14:09:57.994Z"
+    "empreinte": "2ce249455e6bef98",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -336,8 +336,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/": {
-    "empreinte": "c4f8a0ab06b6ffa1",
-    "modifie": "2027-01-01T14:09:57.994Z"
+    "empreinte": "ac952e159cf2809c",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/aunay-sur-odon/": {
     "empreinte": "8cdf9dabf57fe0b9",
@@ -376,20 +376,24 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/brectouville/": {
-    "empreinte": "fe229e9280625185",
-    "modifie": "2026-12-29T21:51:20.031Z"
+    "empreinte": "7a4ad958e5ee3330",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/brectouville/concours-de-tracteurs/": {
-    "empreinte": "688405ab0b9ab522",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "bc30aa76dcc3b49e",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/breville-sur-mer/": {
-    "empreinte": "fe002c18e3a773b8",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "f383d10554c3e556",
+    "modifie": "2027-01-01T14:45:19.026Z"
+  },
+  "normandie/breville-sur-mer/saut-en-parachute/": {
+    "empreinte": "a57ea9b6d991a95e",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/caen/": {
-    "empreinte": "f3223131e706f453",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "1645d5a21521b925",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/caen/animateurs-de-maneges-en-folie/": {
     "empreinte": "e6190bd02150a5f9",
@@ -400,8 +404,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/caen/banquet-fantastique-abbaye-aux-dames/": {
-    "empreinte": "98f829c866d45f2d",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "6d954346f18a2bcb",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/caen/carnaval-etudiant-2025/": {
     "empreinte": "1ce8e15f77378dec",
@@ -416,8 +420,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/caen/foire-de-caen-les-secrets/": {
-    "empreinte": "a1a788617b2db4a5",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "528b74330c83da7a",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/caen/interview-de-yadelagadou-sur-france-bleu-normandie/": {
     "empreinte": "23649d3d0591d7c2",
@@ -544,12 +548,12 @@
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "normandie/plessis-grimoult/": {
-    "empreinte": "005ec5e5579aab58",
-    "modifie": "2026-12-29T21:51:20.031Z"
+    "empreinte": "c403aa4cfd4d0bbc",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/plessis-grimoult/les-pieds-dans-les-etoiles/": {
-    "empreinte": "f4cb78f4811dd534",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "ddf427759028c1d2",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/port-en-bessin/": {
     "empreinte": "a5cd064859998070",
@@ -592,16 +596,16 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/trouville-sur-mer/": {
-    "empreinte": "3c82979ace5b9679",
-    "modifie": "2027-01-01T13:26:12.313Z"
+    "empreinte": "3a1d4073f43f1b1b",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/trouville-sur-mer/fete-de-la-mer/": {
     "empreinte": "a1bd05292f4d1c12",
     "modifie": "2027-01-01T13:35:00.280Z"
   },
   "normandie/trouville-sur-mer/rallye-paris-trouville-2026/": {
-    "empreinte": "19f0640e7c548c19",
-    "modifie": "2026-12-29T20:58:07.258Z"
+    "empreinte": "af851fb8dc133df9",
+    "modifie": "2027-01-01T14:45:19.026Z"
   },
   "normandie/val-d-arry/": {
     "empreinte": "0d747c14e4338f8f",
@@ -620,7 +624,7 @@
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "recherche/": {
-    "empreinte": "18d77d5348ffb305",
-    "modifie": "2027-01-01T14:09:57.994Z"
+    "empreinte": "0f19e2fe5aa686be",
+    "modifie": "2027-01-01T14:45:19.026Z"
   }
 }
