@@ -26,6 +26,7 @@ Sur github.com, ouvrir le fichier dans `data/`, crayon, modifier, *Commit change
   ```json
   "abcdefghijk": { "titre": "Mon titre", "lieu": "bresil", "texte": ["Un paragraphe."], "infos": ["Entrée libre"], "masquer": false }
   ```
+  Même film publié deux fois sur YouTube : `"memeQue": "ID de la vidéo à garder"` sur l'autre. Son ancienne adresse renvoie alors vers la bonne page.
 - **`lieux.json`** : ajouter une commune ou un pays.
 
 Une virgule oubliée ? La publication s'arrête, GitHub envoie un e-mail et le site en ligne ne change pas.

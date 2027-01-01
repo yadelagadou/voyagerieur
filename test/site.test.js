@@ -136,3 +136,19 @@ test('page Normandie : les plus récentes d’abord, même sans commune précise
   const debut = h.indexOf('Les dernières vidéos');
   assert.ok(debut > 0 && h.indexOf('Un grand jour', debut) < h.indexOf('Rallye Paris-Trouville', debut));
 });
+test('même film publié deux fois : une seule fiche, l’ancienne adresse y renvoie', () => {
+  const videos = { [id(1)]: video({ titre: 'CAEN: le film' }), [id(2)]: video({ titre: 'CAEN: le film encore' }) };
+  const adresses = { [id(1)]: 'normandie/caen/le-film/', [id(2)]: 'normandie/caen/le-film-encore/' };
+  const overrides = { ...reelles.overrides, [id(2)]: { memeQue: id(1) } };
+  const s = generer(avec(videos, { overrides, adresses }));
+  assert.ok(s.pages.has('normandie/caen/le-film/'));
+  assert.ok(!s.pages.has('normandie/caen/le-film-encore/'));
+  assert.ok(s.fichiers.get('normandie/caen/le-film-encore/index.html').includes(`url=${DOMAINE}normandie/caen/le-film/"`));
+  assert.ok(!s.fichiers.get('sitemap.xml').includes('le-film-encore'));
+  assert.ok(!s.fichiers.get('recherche.json').includes(id(2)));
+  assert.equal(s.adresses[id(2)], adresses[id(2)]);
+  assert.deepEqual(auditer(s, ressources).blocages, []);
+  // vidéo principale disparue : la deuxième garde sa page
+  const seule = generer(avec({ [id(2)]: videos[id(2)] }, { overrides, adresses }));
+  assert.ok(seule.pages.has('normandie/caen/le-film-encore/'));
+});

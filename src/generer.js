@@ -18,13 +18,15 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   const g = gabarits({ site, noindexPartout: provisoire, son });
   const adresses = { ...d.adresses };
   const prises = new Set(Object.values(adresses));
-  const ecartees = [], signalements = [], videos = [];
+  const ecartees = [], signalements = [], videos = [], regroupees = [];
 
   // 1. Fiches : une vidéo inutilisable est écartée, jamais bloquante
   for (const [id, x] of Object.entries(d.videos)) {
     const o = d.overrides[id] || {};
     const ecarter = raison => ecartees.push({ id, titre: x?.titre || '', raison });
     if (o.masquer) continue;
+    // Même film publié deux fois sur YouTube : une seule fiche, l'ancienne adresse y renvoie
+    if (o.memeQue && o.memeQue !== id && d.videos[o.memeQue] && !d.overrides[o.memeQue]?.masquer && !d.overrides[o.memeQue]?.memeQue && !exclues.has(o.memeQue)) { regroupees.push([id, o.memeQue]); continue; }
     if (exclues.has(id)) { ecarter(exclues.get(id)); continue; }
     if (!ID.test(id)) { ecarter('identifiant YouTube invalide'); continue; }
     if (!x || Number.isNaN(Date.parse(x.publie))) { ecarter('date de publication absente ou invalide'); continue; }
@@ -258,6 +260,15 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta http-equiv="refresh" content="0;url=${url}"><title>Accéder à LIVE</title></head>
 <body><p><a href="${url}">Ouvrir LIVE</a></p></body></html>`);
+  }
+  for (const [id, autre] of regroupees) {
+    const v = videos.find(x => x.id === autre);
+    if (!adresses[id] || !v?.lieu) continue;
+    const url = esc(site + (v.url || `${v.lieu.type === 'pays' ? 'monde' : 'normandie'}/${v.lieu.id}/`));
+    fichiers.set(adresses[id] + 'index.html', `<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">${provisoire ? '<meta name="robots" content="noindex">' : ''}
+<link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0;url=${url}"><title>${esc(v.titre)}</title></head>
+<body><p><a href="${url}">${esc(v.titre)}</a></p></body></html>`);
   }
   const xml = s => esc(s);
   fichiers.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
