@@ -302,7 +302,20 @@
   },
   "xiSVN0Gh19o": {
     "titre": "La Ferté-Macé : musée du jouet et sculptures bizarres",
-    "adresse": "musee-de-jouets-et-sculptures-bizarres"
+    "adresse": "musee-de-jouets-et-sculptures-bizarres",
+    "resume": "Une voiture à une seule pédale, un tableau qui me suit du regard et une plage sans la mer : La Ferté-Macé, et son musée du Jouet où j’ai frappé au culot.",
+    "texte": [
+      "Que faire à La Ferté-Macé, dans l’Orne ? Commencer par le musée du Jouet. Je suis tombé dessus par hasard. Enfin, par hasard… Je me déplace à pied, et ça laisse le temps de découvrir les choses. Il faut juste de bonnes cuisses et de bonnes baskets.",
+      "Le musée était fermé, mais il y avait de la lumière. J’ai frappé à la porte, au culot, et une charmante personne m’a ouvert. On n’a rien sans rien !",
+      "Dedans, il y a une voiture à pédales qui s’appelle Jeudi. Pourquoi Jeudi ? Parce que ce n’est pas mercredi. Sous le capot, surprise : un moteur à essence, et une seule pédale. Il y a aussi un des tout premiers tricycles, une machine à vapeur et un jouet qui marche à la bougie. Et le Père Magloire, sur son tableau, me suit du regard partout où je vais.",
+      "En ville, des sculptures sans queue ni tête, et une église romano-byzantine dont l’architecte a complètement déliré. Et puis la plage. Oui, la plage : du sable, un lac, des pédalos. Je ne me suis pas baigné. Je n’avais pas de maillot, et ce n’est pas un camp naturiste."
+    ],
+    "infos": [
+      "Où : La Ferté-Macé, Orne",
+      "Durée : environ 2 heures pour le musée du Jouet",
+      "Horaires du musée : à vérifier auprès de la mairie avant de venir",
+      "À voir aussi : la plage du lac, l’église et les sculptures en ville"
+    ]
   },
   "XTBFVPXb-Gw": {
     "titre": "Mondeville : pétanque, parc nature et mini spectacle",
@@ -310,11 +323,37 @@
   },
   "8eDGLJF6GgY": {
     "titre": "Escapade WTF à Bagnoles-de-l’Orne",
-    "adresse": "escapade-wtf"
+    "adresse": "escapade-wtf",
+    "resume": "Un lac au milieu de la forêt, une fée qui danse dans l’herbe et Jean-Pierre, guide bénévole à la langue bien pendue : ma journée à Bagnoles-de-l’Orne.",
+    "texte": [
+      "Que faire à Bagnoles-de-l’Orne ? C’est une petite station balnéaire au milieu de la forêt. Ne cherchez pas la mer, il y a un lac. J’y ai passé toute une journée, et comme d’habitude, j’ai gardé les meilleurs moments.",
+      "Ma plus belle rencontre, c’est Jean-Pierre. Je l’avais repéré de loin, en train d’expliquer plein de choses à deux personnes. En m’approchant, j’ai compris qu’il était « greeter » : un bénévole qui fait visiter gratuitement. Il est amusant, passionné, et surtout il a la langue bien pendue. J’adore ! Pour un curieux comme moi, c’est une pépite. Avec lui, on découvre un séquoia géant, et un autre foudroyé en 2016.",
+      "Il y a aussi une dame qui danse dans l’herbe, comme une fée du lac. Pourquoi ? Pourquoi pas ! Et en forêt, de drôles d’objets en bois. Renseignement pris, c’est un parcours santé. Voilà pourquoi je ne l’avais pas reconnu.",
+      "Vous n’avez qu’une heure ? Faites le tour du lac, ou une balade dans la forêt. Pour tout découvrir, comptez la journée. Côté difficulté, je dirais 2 sur 5 : ça grimpe un peu sous les arbres."
+    ],
+    "infos": [
+      "Où : Bagnoles-de-l’Orne, Orne",
+      "Durée : une heure pour le lac ou la forêt, une journée pour tout voir",
+      "Difficulté : 2 sur 5, ça grimpe un peu en forêt",
+      "Visite avec un habitant : gratuite, avec les greeters de l’Orne (greeters.fr)"
+    ]
   },
   "IOhUTgFBDyo": {
-    "titre": "Bayeux : accrobranche, sauts et zorbing",
-    "adresse": "accrobranche-sauts-et-zorbing"
+    "titre": "Bayeux Aventure : accrobranche, sauts et zorbing",
+    "adresse": "accrobranche-sauts-et-zorbing",
+    "resume": "Décollage vertical, parcours noir et boule géante : ma journée cascade à Bayeux Aventure, où l’on vous lâche avant la fin du compte à rebours.",
+    "texte": [
+      "Que faire à Bayeux quand on a déjà vu la tapisserie ? Moi, j’ai fait la grande journée cascade à Bayeux Aventure, un parc de loisirs familial, à Cussy, tout près de la ville.",
+      "Ce qui m’a fait le plus peur ? L’éjection : un élastique qui vous fait décoller à la verticale. Celui qui dirige l’attraction m’a vu venir. Normalement, on n’a pas le droit de filmer avec son téléphone depuis la nacelle. Je lui ai montré ma dragonne, il m’a dit que c’était bon. On a échangé quelques blagues, et là, pendant le compte à rebours… il a déclenché sur le 3 !",
+      "J’ai aussi testé le zorbing, attaché dans une boule géante avec un partenaire, le grand saut, et le parcours noir en accrobranche. C’est pire que Fort Boyard. Et à la mini-ferme, un pensionnaire ronfle comme un porc. Normal.",
+      "Faut-il être sportif ? Non, il y en a pour tout le monde, et on peut y passer la journée. C’est une affaire de famille, à un tarif familial, et c’est un super endroit. Vraiment."
+    ],
+    "infos": [
+      "Où : Bayeux Aventure, à Cussy, près de Bayeux, Calvados",
+      "Durée : la journée",
+      "Niveau : sportif ou pas, il y en a pour tout le monde",
+      "Saison, tarifs et tailles minimales : à vérifier auprès du parc avant de venir"
+    ]
   },
   "b0M892R40Vs": {
     "titre": "La Fête de la mer à Trouville-sur-Mer",
@@ -336,10 +375,36 @@
   },
   "6rT8B6qdqxY": {
     "titre": "Vire : porte horloge, théâtre, andouilles et acrobates",
-    "adresse": "theatre-andouilles-et-acrobates"
+    "adresse": "theatre-andouilles-et-acrobates",
+    "resume": "La Porte Horloge, les coulisses du théâtre ouvertes en exclusivité et l’andouille de père en fils : Vire racontée par un ancien Virois.",
+    "texte": [
+      "Vire, je connais bien : je suis un ancien Virois, et cette ville, je l’adore. À l’été 2024, j’y suis retourné avec mon téléphone pour visiter une porte avec une horloge, un théâtre par le plafond et une boutique d’andouille. Dans cet ordre-là, ça se digère mieux.",
+      "Le théâtre, c’est une faveur. Je me promenais à pied, et à pied, on fait des rencontres. Avec Laurent, on a sympathisé, et il m’a ouvert les coulisses en exclusivité : les passerelles, les porteuses et les traditions. On y apprend que les premiers techniciens de théâtre étaient des marins, et que le vert porte malheur, parce qu’à une époque on teignait des costumes à l’arsenic.",
+      "L’andouille de Vire, maintenant. Ici, on la fait de père en fils. Mon conseil d’ancien Virois : prenez la Asselot. Pour moi, c’est la meilleure !",
+      "Et si vous venez en juillet, regardez les dates des Virevoltés, le festival des arts de la rue. J’y ai vu des spectacles de qualité, et gratuits. C’est vachement bien."
+    ],
+    "infos": [
+      "Où : Vire Normandie, Calvados",
+      "À voir : la Porte Horloge, l’église et son orgue",
+      "À goûter : l’andouille de Vire. Ma préférée : Asselot",
+      "Festival : Les Virevoltés, en juillet",
+      "Coulisses du théâtre : une faveur, pas une visite ouverte à tous"
+    ]
   },
   "pfXKGI-iuv4": {
-    "titre": "Percy : les chars les plus fous de la Saint-Jean"
+    "titre": "Percy : les chars les plus fous de la Saint-Jean",
+    "resume": "Des chars de confettis, des majorettes et la fanfare où je jouais du tambour à 10 ans : la Saint-Jean de Percy, mon village natal.",
+    "texte": [
+      "Percy, dans la Manche, c’est mon village natal. Et la fanfare de la Saint-Jean, je la connais très bien : j’y jouais du tambour à 10 ans, aux premières loges.",
+      "J’en garde de doux souvenirs, et surtout celui de mon professeur de tambour. Au bout du compte, c’est grâce à lui que je suis devenu musicien professionnel. Alors, si vous voulez commencer la musique, mon conseil est simple : commencez par le rythme, avec un tambour ou une batterie. Et surtout, chantez !",
+      "Les chars de confettis, ce sont les villageois qui les fabriquent, quartier par quartier. Et les plateaux motorisés sont toujours les mêmes que dans mon enfance. Une tradition reste une tradition.",
+      "En 2024, j’ai retrouvé tout ça : les majorettes, les tambours, le char des Gaulois et un Ken qui a essayé. Il y avait aussi un poisson pas très frais, et un lieutenant que j’ai dû filmer deux fois. Je suis content de vous montrer cette petite fête de chez moi."
+    ],
+    "infos": [
+      "Où : Percy-en-Normandie, Manche",
+      "Quand : la Saint-Jean, autour du 21 juin",
+      "Défilé de chars : tous les deux ans, à vérifier auprès de la commune"
+    ]
   },
   "2fEr3tcUmgM": {
     "titre": "Le Caire : pyramides et street food",
