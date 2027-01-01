@@ -892,16 +892,42 @@
     "adresse": "san-juan-del-sur"
   },
   "hR9ZFF7b5TU": {
-    "titre": "L’enfer du décor sur Little Corn Island",
-    "adresse": "little-corn-island"
+    "titre": "Little Corn Island : la panga, la cabane et le scorpion",
+    "adresse": "little-corn-island",
+    "resume": "Une traversée qui fait crier tout le bateau, un scorpion au réveil et un serpent sous le pied : Little Corn Island, au Nicaragua, façon Robinson.",
+    "texte": [
+      "Pour aller à Little Corn Island, on prend la panga, un petit bateau à moteur. C’est ça ou à la nage. À l’aller, il y avait des trous incroyables entre les vagues. C’était vraiment impressionnant, et les gens criaient !",
+      "Tout dépend de l’état de la mer : au retour, c’était beaucoup plus calme. Mais c’est très tape-cul, et pas très rassurant. J’avais quand même mangé avant de partir. Il faut bien avoir quelque chose à vomir.",
+      "Sur place, c’est Robinson Crusoé : une cabane en bois, la lumière au solaire, la lessive à la main et pas de wifi. Un matin, au réveil, j’ai trouvé un scorpion. Le serpent, lui, c’était en forêt. J’ai failli lui marcher sur la queue !",
+      "Comment on dort, après ça ? Je défaisais mon drap tous les soirs avant de me coucher, et je regardais dans mes chaussures au lever. De toute façon, il faut faire avec. Je n’ai jamais été ni mordu ni piqué, jusque-là. À part les moustiques, mais eux, ils ne se cachent même pas. Et franchement, j’ai pris mon pied. Après avoir vérifié la chaussure."
+    ],
+    "infos": [
+      "Où : Little Corn Island, côté Caraïbes, au Nicaragua",
+      "Y aller : en bateau seulement, depuis Big Corn Island. Horaires à vérifier sur place",
+      "Conseil : protégez vos affaires de l’eau pendant la traversée",
+      "Le soir et le matin : secouez les draps et les chaussures"
+    ]
   },
   "A_67R6VZPMs": {
     "titre": "Perdu dans la jungle de Corn Island",
     "adresse": "corn-island"
   },
   "LB6M55IlDA0": {
-    "titre": "Découvertes insolites sur l’île d’Ometepe",
-    "adresse": "ometepe"
+    "titre": "Ometepe : deux volcans, un scooter et des fusées la nuit",
+    "adresse": "ometepe",
+    "resume": "Un oiseau qui parle, des nids-de-poule gros comme des trous d’obus et des mortiers tous les soirs : mon séjour sur l’île d’Ometepe, au Nicaragua.",
+    "texte": [
+      "Ometepe est une île paradisiaque, posée sur le lac Nicaragua, avec deux volcans. Si vous allez au Nicaragua, il faut y passer ! On est en pleine nature, avec des oiseaux qui parlent. Bon, des serpents et des scorpions aussi, mais eux, ils ne préviennent pas.",
+      "J’ai fait l’île en scooter, pendant trois jours. C’est facile à conduire. Attention juste à l’état des routes : il y a des nids-de-poule qui ressemblent plus à des trous d’obus !",
+      "D’ailleurs, côté obus… En voyage, je me couche assez tôt. Et tous les soirs, j’entendais des pétards. Je me disais : c’est quand même pas possible qu’il y ait un feu d’artifice chaque soir sur cette île ! Eh bien si, ou presque. Les gens y sont très croyants, et ils tirent des mortiers pour accompagner les célébrations.",
+      "Renseignements pris, c’est une tradition dans tout le Nicaragua : on fait parler la poudre pour honorer les saints et la Vierge. J’ai fini par trouver les coupables, au milieu d’une procession, avec de la musique et des danses. Ils étaient très sympathiques. Et très réveillés, eux."
+    ],
+    "infos": [
+      "Où : l’île d’Ometepe, sur le lac Nicaragua",
+      "Pour circuler : un scooter, en surveillant les trous sur la route",
+      "À voir : la cascade, après une bonne heure de montée",
+      "Conseil : des bouchons d’oreilles, les mortiers ne préviennent pas"
+    ]
   },
   "ZX9PZZEqFrQ": {
     "titre": "Granada comme vous ne l’avez jamais vue",
@@ -919,8 +945,21 @@
     "titre": "Des trésors de voyage cachés en 60 secondes"
   },
   "UWRIbV-MhTM": {
-    "titre": "La face cachée de Managua",
-    "adresse": "managua-la-face-cachee"
+    "titre": "Managua : la face cachée, entre trottoirs et marchés",
+    "adresse": "managua-la-face-cachee",
+    "resume": "Des trous dans les trottoirs, un gâteau dur comme du bois et un marché où l’on parlait de ma caméra : Managua, au Nicaragua, sans carte postale.",
+    "texte": [
+      "Managua est-elle dangereuse ? De tous les pays que j’ai faits, le Nicaragua est celui qui m’a paru le plus dangereux. Surtout les marchés de Managua, avec une caméra. Mais ça, je ne l’ai pas su tout de suite.",
+      "Je me baladais tranquillement au milieu du marché. Ça grouille, là-dedans ! Quelques jours plus tard, je montre mes films à quelqu’un du pays. Il écoute les voix derrière moi et m’explique : les gens du marché disaient que j’avais une caméra, et qu’il fallait faire attention. Je ne parle pas espagnol. Je croyais qu’on me souhaitait la bienvenue.",
+      "Côté gastronomie, ce n’est pas top, enfin, pour celui qui veut manger local, comme moi, pour l’immersion. J’ai testé un petit gâteau sec. Très sec, et très dur ! Il faut avoir de bonnes dents. Devant la caméra, j’ai dit que c’était très bon. Je suis poli, et j’avais la bouche occupée pour un moment.",
+      "Et puis il y a les trottoirs. Des trous, encore des trous, jusqu’au triple trou géant. À Managua, on surveille son sac, sa caméra et ses pieds. Ça fait beaucoup pour deux yeux."
+    ],
+    "infos": [
+      "Où : Managua, capitale du Nicaragua",
+      "Mercado Oriental : le Canada y signale de nombreux vols et agressions",
+      "Conseil : rangez caméra et téléphone sur les marchés",
+      "Avant de partir : lisez les conseils aux voyageurs de France Diplomatie"
+    ]
   },
   "FMh5OcczAb4": {
     "titre": "Fès insolite : un dentiste d’un autre temps dans la médina",
@@ -940,20 +979,59 @@
     ]
   },
   "Fl_W6bwVWS4": {
-    "titre": "Mon aventure en solo à Tanger",
-    "adresse": "tanger-en-solo"
+    "titre": "Que faire à Tanger en solo ? Retrouver le plombier",
+    "adresse": "tanger-en-solo",
+    "resume": "Un plombier magnifique, un charcutier qui fait bureau de tabac et des spectacles gratuits le soir : Tanger, au Maroc, en solo et sac au dos.",
+    "texte": [
+      "Pourquoi partir seul à Tanger ? Parce que je voyage le plus souvent comme ça, en sac à dos. J’aime me retrouver face à moi-même. Et mes petits voyages se décident souvent au dernier moment. Plus tard, j’aimerais bien accueillir des invités dans mes voyages. Affaire à suivre !",
+      "Seul, on ne le reste pas longtemps. À Tanger, j’ai retrouvé le plombier, et il est magnifique. « C’est quoi, votre profession, monsieur ? » C’est le plombier. Je n’ai pas eu de fuite à lui montrer, c’est mon seul regret.",
+      "Les commerces ont aussi de quoi étonner. Un charcutier qui fait bureau de tabac, au Maroc, du jamais vu ! Pour manger, mon truc est simple : un restaurant un peu à l’écart, avec plein de locaux à l’intérieur. Brochettes et légumes : 5,40 €.",
+      "Mais la vraie star, c’est la ville. Franchement, c’est magnifique ! Tous les soirs, il y avait des petits spectacles gratuits sur la place. Certains diront que Tanger a mauvaise réputation pour la sécurité. Moi, je n’y ai rencontré aucun problème. J’ai adoré cette ville."
+    ],
+    "infos": [
+      "Où : Tanger, dans le nord du Maroc",
+      "À voir : la médina, les grands cafés et les spectacles de rue, le soir",
+      "Prix à mon passage : petit déjeuner à 3,10 €, repas à 5,40 €",
+      "Conseil : choisissez un restaurant rempli de gens du coin"
+    ]
   },
   "tjnT0CeaWDI": {
-    "titre": "La face cachée du Mékong",
-    "adresse": "mekong-la-face-cachee"
+    "titre": "La face cachée du Mékong, avec Puk et sans croisière",
+    "adresse": "mekong-la-face-cachee",
+    "resume": "Un guide qui ne voulait pas y aller, une épouse qui dirige tout et un plastique dans l’hélice : le Mékong, au Vietnam, loin des grandes croisières.",
+    "texte": [
+      "Je cherchais un moyen de traverser le Mékong quand une dame m’a alpagué. C’était la femme de Puk. Apparemment, elle le dirige d’une main de fer ! Me voilà donc avec un bateau, et un guide qui n’avait pas vraiment eu le choix. Moi non plus, remarquez.",
+      "J’ai voulu sortir du circuit des croisières. Puk n’était pas très chaud, et j’ai vite compris pourquoi : des déchets partout. C’était le premier voyage de Voyagerieur, et franchement, je ne m’attendais pas à ça.",
+      "Depuis, j’ai vu d’autres pays, et c’est un peu partout la même chose. L’homme pollue, et pas qu’un peu. C’est bien triste. Petite parenthèse : à Bangkok, j’ai vu qu’on commençait à nettoyer les cours d’eau. Ils font ça à la pelleteuse ! Ce n’est pas beau à voir, mais il y a de l’espoir.",
+      "Au retour, le moteur s’arrête. Panne d’essence ? Antivol oublié ? Non : un plastique pris dans l’hélice. Puk a tout réparé, les mains dans l’eau. MacGyver. Il fallait faire vite : sa femme l’attendait."
+    ],
+    "infos": [
+      "Où : sur le Mékong, au Vietnam",
+      "Avec qui : Puk, guide local, et son bateau",
+      "À voir : les villages et les maisons en tôle, loin des grandes croisières",
+      "À savoir : la pollution est bien visible dans la vidéo"
+    ]
   },
   "Db-mVOFzmjQ": {
     "titre": "L’explosion de saveurs du Vietnam",
     "adresse": "saveurs-du-vietnam"
   },
   "10v1kak3dyM": {
-    "titre": "Expériences folles à Đà Nẵng",
-    "adresse": "da-nang"
+    "titre": "Que faire à Da Nang ? Se méfier des singes",
+    "adresse": "da-nang",
+    "resume": "Des singes qui lancent des pierres, des bulots géants et de grands bouddhas blancs : que faire à Da Nang, au Vietnam, avec un scooter à 4 euros.",
+    "texte": [
+      "À Đà Nẵng, j’ai loué un scooter pour 4 euros, et je suis parti voir les singes. À moi, ils n’ont rien volé. Par contre, ils m’ont lancé des pierres ! Il faut toujours se méfier. Ils sont tellement mignons que… ben, c’est pas des chats, quoi !",
+      "Une dame, elle, s’est fait voler sa glace. Le singe l’a mangée devant elle, en faisant son crâneur. Finalement, avec mes cailloux, je m’en sors bien.",
+      "Au marché de la mer, c’est la taille qui impressionne : des crabes immenses, des bulots géants. Est-ce que j’en ai mangé ? Non. Ou alors, sans le savoir ! Il faut voir le film pour le croire. Avec un seul bulot, on nourrit une famille, et il faut prévoir la mayonnaise au seau.",
+      "J’ai aussi vu le travail dans la rizière, à l’ancienne, un travail de titan. Et de grands bouddhas blancs qui ont l’air de bien rigoler. Pour finir, un café frappé au sky bar : d’un côté la ville, de l’autre la mer. Et pas un singe à l’horizon."
+    ],
+    "infos": [
+      "Où : Đà Nẵng (Da Nang), au Vietnam",
+      "Scooter : 4 € à mon passage. Vérifiez votre permis et votre assurance",
+      "Les singes : gardez vos distances, ne les nourrissez pas, tenez bien votre glace",
+      "À voir : les bouddhas, le marché aux fruits de mer, la vue du sky bar"
+    ]
   },
   "HODGEmL7CcE": {
     "titre": "Le Nouvel An au Vietnam en 5 raisons",
