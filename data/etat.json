@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "0502ec234bbb7e4c",
-    "modifie": "2027-01-01T12:54:30.933Z"
+    "empreinte": "7f9d5906d137b89a",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -20,8 +20,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/": {
-    "empreinte": "c7b5ebb0358a3da4",
-    "modifie": "2027-01-01T12:54:30.933Z"
+    "empreinte": "80dd4f359f6bad0c",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "monde/albanie/": {
     "empreinte": "49cf841ccf0842e6",
@@ -192,8 +192,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/nicaragua/": {
-    "empreinte": "7c046d7b5674a494",
-    "modifie": "2027-01-01T12:54:30.933Z"
+    "empreinte": "7aba63c754cfad60",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "monde/nicaragua/corn-island/": {
     "empreinte": "ff6ec0d41e1b20b2",
@@ -336,8 +336,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/": {
-    "empreinte": "97795a1b0bfd9a8d",
-    "modifie": "2026-12-31T16:49:35.289Z"
+    "empreinte": "c4f8a0ab06b6ffa1",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/aunay-sur-odon/": {
     "empreinte": "8cdf9dabf57fe0b9",
@@ -360,16 +360,16 @@
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "normandie/bayeux/": {
-    "empreinte": "f961826d45d347fc",
-    "modifie": "2027-01-01T12:54:30.933Z"
+    "empreinte": "83e712ca52065f1f",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/bayeux/accrobranche-sauts-et-zorbing/": {
     "empreinte": "5daca3959f3fc3a5",
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "normandie/bayeux/feno-breakdance-et-cochon-de-bayeux/": {
-    "empreinte": "ec2490f61ea6a0bf",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "9ffe3117f34fa6aa",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/bayeux/medievales-deguisements-et-troubadours/": {
     "empreinte": "748f012eac41ce0a",
@@ -432,12 +432,12 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "normandie/chalandrey/": {
-    "empreinte": "69ab7b2e8f4f9a6a",
-    "modifie": "2026-12-29T21:51:20.031Z"
+    "empreinte": "2c2c8c8d3022e386",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/chalandrey/mechoui/": {
-    "empreinte": "8e217c35c5f6d08d",
-    "modifie": "2026-12-29T15:43:13.558Z"
+    "empreinte": "b091f3d0eafb3d75",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/clecy/": {
     "empreinte": "4f5d207807eca918",
@@ -460,8 +460,12 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "normandie/dives-sur-mer/": {
-    "empreinte": "88a7fa4075ebf223",
-    "modifie": "2026-12-29T21:51:20.031Z"
+    "empreinte": "7e9496f65ce63971",
+    "modifie": "2027-01-01T14:09:57.994Z"
+  },
+  "normandie/dives-sur-mer/festival-de-marionnettes-recidives/": {
+    "empreinte": "55aa081785e21e65",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/epinay-sur-odon/": {
     "empreinte": "52a6514944165171",
@@ -488,20 +492,20 @@
     "modifie": "2027-01-01T13:26:12.313Z"
   },
   "normandie/granville/": {
-    "empreinte": "2ce661ff25a30e51",
-    "modifie": "2026-12-30T08:58:32.766Z"
+    "empreinte": "204b5ecac4a6f4dc",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/granville/carnaval-2026-coulisses-et-confettis/": {
-    "empreinte": "8630d9645d9f5005",
-    "modifie": "2026-12-30T00:59:47.947Z"
+    "empreinte": "6410b47d3be8fbe4",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/granville/carnaval-j-embarque-sur-un-char/": {
-    "empreinte": "97a245d964e34e53",
-    "modifie": "2026-12-30T08:32:32.222Z"
+    "empreinte": "139b5af758f9c7fe",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/granville/carnaval-le-bal-a-maman/": {
-    "empreinte": "7c3c7cfff9194300",
-    "modifie": "2026-12-30T08:32:32.222Z"
+    "empreinte": "22031730f196ad00",
+    "modifie": "2027-01-01T14:09:57.994Z"
   },
   "normandie/granville/carnaval-rencontres-insolites/": {
     "empreinte": "61dc28e01d9eb025",
@@ -616,7 +620,7 @@
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "recherche/": {
-    "empreinte": "28be9bc0f51415ac",
-    "modifie": "2027-01-01T12:54:30.933Z"
+    "empreinte": "18d77d5348ffb305",
+    "modifie": "2027-01-01T14:09:57.994Z"
   }
 }
