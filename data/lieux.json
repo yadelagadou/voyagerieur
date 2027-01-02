@@ -105,7 +105,7 @@
   "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"],
     "recit": [
       ["Mes meilleurs moments au Vietnam", "C’était mon premier voyage, et il est inoubliable ! Mon meilleur souvenir : [un karaoké improvisé chez l’habitant](zLUz5tJNEDo). [Ça chante partout, là-bas](_aXg2uV2W00) ! On y retrouve même des chansons françaises en vietnamien, comme « T’as le look, coco ». Oui, je l’ai chantée ! J’ai aussi vu [le Têt, le Nouvel An vietnamien](HODGEmL7CcE), avec ses lions sur des poteaux. Et puis il y a les rencontres improbables, avec des personnages hors du commun."],
-      ["Ma plus grosse galère : traverser la rue", "Au Vietnam, même à pied, il y a du sport : [la rue à traverser](G7xBLr8EO_k). Ça s’apprend."],
+      ["Ma plus grosse galère : traverser la rue", "Au Vietnam, même à pied, il y a du sport : [la rue à traverser](G7xBLr8EO_k). Ça s’apprend.", "On m’y a aussi volé mon portable, à l’arraché, depuis une moto. Mon conseil : ne téléphonez pas au bord de la route. Depuis, quand une moto passe près de moi, je serre mon téléphone."],
       ["Mon conseil pour voyager au Vietnam", "La cuisine est délicieuse, mais essayez aussi les restaurants végétariens : ce sont des as dans ce domaine, vraiment ! Pour vous mettre en appétit : [ce que j’ai mangé dans la rue](Db-mVOFzmjQ), durian compris."]
     ] },
   "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"],
