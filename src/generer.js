@@ -312,10 +312,12 @@ ${[...pages.values()].filter(p => p.indexable).map(p => {
   fichiers.set('robots.txt', provisoire ? 'User-agent: *\nAllow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
   if (!provisoire) fichiers.set(`${CLE}.txt`, CLE); // preuve demandée par IndexNow (Bing)
   // Index de la recherche : t titre, l lieu, p pays, u adresse, i vidéo, x texte sans accents
-  fichiers.set('recherche.json', JSON.stringify(videos.map(v => ({
+  fichiers.set('recherche.json', JSON.stringify([...dossiers.map(x => ({
+    t: `Dossier : ${x.nom}`, ...(x.rubrique === 'monde' ? { p: 1 } : {}), u: new URL(site).pathname + x.chemin, i: x.videos[0].id, x: cle([x.nom, x.titre, x.plaque, x.description].join(' ')),
+  })), ...videos.map(v => ({
     t: v.titre, ...(v.lieu ? { l: v.lieu.nom } : {}), ...(v.lieu?.type === 'pays' ? { p: 1 } : {}), u: v.url ? new URL(site).pathname + v.url : lienYoutube(v), i: v.id,
     x: cle([v.titre, v.lieu?.nom, v.lieu && v.lieu.type !== 'pays' ? 'normandie' : '', v.themes.join(' '), v.short ? 'short' : '', v.resume, enTexte(v.blocs)].filter(Boolean).join(' ')).slice(0, 1200),
-  }))));
+  }))]));
   fichiers.set('flux.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Voyagerieur</title><link>${xml(site)}</link><description>Les dernières vidéos de Voyagerieur, en Normandie et ailleurs.</description><language>fr</language><atom:link href="${xml(site)}flux.xml" rel="self" type="application/rss+xml"/>
 ${videos.slice(0, 20).map(v => `<item><title>${xml(v.titre)}</title><link>${xml(v.url ? site + v.url : lienYoutube(v))}</link><guid isPermaLink="false">youtube:${v.id}</guid><pubDate>${new Date(v.publie).toUTCString()}</pubDate>${v.resume ? `<description>${xml(v.resume)}</description>` : ''}</item>`).join('\n')}

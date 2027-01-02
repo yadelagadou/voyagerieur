@@ -47,7 +47,7 @@ if (formulaire) {
       if (q !== champ.value.trim()) return;
       const l = chercher(fiches, q);
       liste.replaceChildren(...l.slice(0, 60).map(carte));
-      bilan.textContent = !q ? '' : l.length ? `${l.length} vidéo${l.length > 1 ? 's' : ''} pour « ${q} »` : `Rien pour « ${q} ». Même la vache a cherché. Essayez une commune, un pays ou « caisses à savon ».`;
+      bilan.textContent = !q ? '' : l.length ? `${l.length} résultat${l.length > 1 ? 's' : ''} pour « ${q} »` : `Rien pour « ${q} ». Même la vache a cherché. Essayez une commune, un pays ou « caisses à savon ».`;
     } catch {
       liste.replaceChildren();
       bilan.textContent = 'La recherche ne répond pas. Vérifiez votre connexion, ou choisissez un panneau plus bas.';

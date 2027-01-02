@@ -272,22 +272,26 @@
     "lieu": "trouville-sur-mer"
   },
   "oExVXOyAI7s": {
-    "lieu": "trouville-sur-mer"
+    "lieu": "trouville-sur-mer",
+    "titre": "Aveugle, il conduit une Bentley !"
   },
   "coJHHQIOef4": {
     "lieu": "trouville-sur-mer"
   },
   "5VXMnQPHvhQ": {
-    "lieu": "trouville-sur-mer"
+    "lieu": "trouville-sur-mer",
+    "titre": "On se connaît ?"
   },
   "egBX2F9uIzM": {
     "lieu": "trouville-sur-mer"
   },
   "DYJAa3F1yr4": {
-    "lieu": "albanie"
+    "lieu": "albanie",
+    "titre": "Le défi"
   },
   "rC18WceUikM": {
-    "lieu": "albanie"
+    "lieu": "albanie",
+    "titre": "Que manger en Albanie ?"
   },
   "BH83ezZ0RDI": {
     "lieu": "albanie"
@@ -296,7 +300,8 @@
     "lieu": "albanie"
   },
   "V1AYgJguFXg": {
-    "lieu": "albanie"
+    "lieu": "albanie",
+    "titre": "Rue déserte"
   },
   "ysOTWeMClto": {
     "lieu": "albanie"
@@ -1699,16 +1704,20 @@
     "resume": "Un figurant déguisé en grenouille danse au milieu du manège, en Thaïlande."
   },
   "gdhzVEVOFx8": {
-    "resume": "Daniel raconte la vie difficile des agriculteurs."
+    "resume": "Daniel raconte la vie difficile des agriculteurs.",
+    "titre": "Agriculteur en détresse : solidarité !"
   },
   "Vaty9UxPuhs": {
-    "resume": "Au marché d’Évrecy, je démarche les passants et je dévoile mes techniques pour gagner des abonnés."
+    "resume": "Au marché d’Évrecy, je démarche les passants et je dévoile mes techniques pour gagner des abonnés.",
+    "titre": "Comment gagner des abonnés : ma botte secrète"
   },
   "DHf7XPlp8Oc": {
-    "resume": "La Turlotte, au banquet médiéval de Caen."
+    "resume": "La Turlotte, au banquet médiéval de Caen.",
+    "titre": "Rien de tel qu’une bonne turlotte"
   },
   "RVsCoZv4WSM": {
-    "resume": "Au Caire, le chameau s’appelle Michael Jackson."
+    "resume": "Au Caire, le chameau s’appelle Michael Jackson.",
+    "titre": "Vous ne rêvez pas : le chameau Michael Jackson"
   },
   "oNyVbit5GEQ": {
     "resume": "Du pâté en tube, trouvé à Budapest."
@@ -1722,14 +1731,16 @@
     "resume": "À la foire de printemps de Caen."
   },
   "KXR5tbhnd-k": {
-    "resume": "Sonner les cloches de chaque ville du Nicaragua : le défi du voyage."
+    "resume": "Sonner les cloches de chaque ville du Nicaragua : le défi du voyage.",
+    "titre": "Mon défi : sonner toutes les cloches de Granada"
   },
   "utit4HY1NlA": {
     "titre": "CatMan, le taxi qui imite le chat",
     "resume": "Un chauffeur de taxi du Nicaragua imite un chat."
   },
   "eFPbf6okC1s": {
-    "resume": "Au Cambodge, un guide entièrement masqué."
+    "resume": "Au Cambodge, un guide entièrement masqué.",
+    "titre": "Voyager seul : la rencontre inquiétante"
   },
   "pgJLfpA1s00": {
     "titre": "Hébergement en pleine jungle, façon Koh-Lanta"
@@ -1747,7 +1758,8 @@
     "titre": "La vendeuse de gâteaux"
   },
   "RkJ2A9JRJaQ": {
-    "resume": "Une coupe de cheveux au Nicaragua."
+    "resume": "Une coupe de cheveux au Nicaragua.",
+    "titre": "Comment faire taire son coiffeur"
   },
   "IJbYgaooylw": {
     "titre": "On me pose le tilak"
@@ -1767,31 +1779,39 @@
     "titre": "Top 5 des animateurs de marché"
   },
   "A_Iup9e_EPA": {
-    "resume": "Une vendeuse de pommes endormie, la tête dans ses fruits."
+    "resume": "Une vendeuse de pommes endormie, la tête dans ses fruits.",
+    "titre": "Tomber dans les pommes, au sens propre"
   },
   "SH9Aq2qQIVU": {
-    "resume": "Une chanson paillarde, piano et voix, dans l’aéroport de Roissy."
+    "resume": "Une chanson paillarde, piano et voix, dans l’aéroport de Roissy.",
+    "titre": "Une chanson inattendue à l’aéroport"
   },
   "_OPeKe4Aiow": {
-    "resume": "En Inde, des gens dorment sur le sol d’un hall de gare."
+    "resume": "En Inde, des gens dorment sur le sol d’un hall de gare.",
+    "titre": "Le discours politique qui endort"
   },
   "pobBEi9YJug": {
-    "resume": "Un orchestre et une trompette géante, au Maroc."
+    "resume": "Un orchestre et une trompette géante, au Maroc.",
+    "titre": "La trompette géante du Maroc"
   },
   "nugoZSl72IQ": {
     "titre": "Les écureuils, version Love on the Beat"
   },
   "e6NWaDtTIxs": {
-    "resume": "Un vendeur ambulant malin, à Fès."
+    "resume": "Un vendeur ambulant malin, à Fès.",
+    "titre": "Mohamed et l’aiguille magique, à Fès"
   },
   "PNdbwGjWFfQ": {
-    "resume": "Drôle d’ambiance dans ce café de Tanger."
+    "resume": "Drôle d’ambiance dans ce café de Tanger.",
+    "titre": "Le café des zombies, à Tanger"
   },
   "-4zMwNETfWY": {
-    "resume": "Un musicien des rues pas très doué, à Tanger."
+    "resume": "Un musicien des rues pas très doué, à Tanger.",
+    "titre": "Devinez la chanson, avec un musicien de Tanger"
   },
   "CCTtefNRi8Q": {
-    "resume": "Une séance de gym improbable, au Vietnam."
+    "resume": "Une séance de gym improbable, au Vietnam.",
+    "titre": "Séance de gym dans la rue, au Vietnam"
   },
   "uygWDoeWImQ": {
     "titre": "Nez coincé et chapeau coco",
@@ -1898,5 +1918,763 @@
   },
   "pSFRmi_nDoc": {
     "titre": "Bacolod, Philippines : le beurre à 7 euros et la licorne"
+  },
+  "_EQkb3blr2A": {
+    "titre": "Macron reconnu en Albanie !"
+  },
+  "cMdava6W-kc": {
+    "titre": "Crêpe saucisse"
+  },
+  "cBRji9LKdmc": {
+    "titre": "Saucisse à poil !"
+  },
+  "QeYd27pNbeM": {
+    "titre": "DJ mystère"
+  },
+  "sFVOakqN0KA": {
+    "titre": "Et que ça saute !"
+  },
+  "wbHZLubgmMY": {
+    "titre": "Révolution"
+  },
+  "WXxZ3oTpNQs": {
+    "titre": "Claude François"
+  },
+  "DkSdeZi_yvQ": {
+    "titre": "Escargots à grande vitesse"
+  },
+  "oxz1-JlRF_A": {
+    "titre": "Paradis et danger en Tunisie"
+  },
+  "GRpfQSDuI-Q": {
+    "titre": "Révélations sur Patrick Bruel au Café des Délices"
+  },
+  "v40QSV9XlGI": {
+    "titre": "Maxime Le Forestier au carnaval étudiant de Caen"
+  },
+  "N_KUuOHNbVg": {
+    "titre": "Lover boy au carnaval étudiant de Caen"
+  },
+  "ZTpONbZYWYQ": {
+    "titre": "Air Travel au carnaval étudiant de Caen"
+  },
+  "SexHPfufO9s": {
+    "titre": "Sondage au carnaval étudiant de Caen"
+  },
+  "a9_myrY6obw": {
+    "titre": "Rencontre improbable au carnaval"
+  },
+  "ZBzqd8QRh0Y": {
+    "titre": "Le grand méchant loup, complètement perdu"
+  },
+  "g0aHEc7zQ1M": {
+    "titre": "Le carnaval assume tout, même la panthère"
+  },
+  "SiAqe4rizf0": {
+    "titre": "Recrutement catholique au carnaval de Granville"
+  },
+  "sQLpKKXC24s": {
+    "titre": "La fondue normande"
+  },
+  "PyLgVbzSL1c": {
+    "titre": "Manège à sensations"
+  },
+  "nyt_W2rF8aY": {
+    "titre": "Pieds de cochon à poils durs, aux Philippines"
+  },
+  "TUyFdZ_U5SY": {
+    "titre": "Défi glace aux Philippines"
+  },
+  "-Z0JaF6Pk2s": {
+    "titre": "Perdu dans la nature aux Philippines"
+  },
+  "tizo3iSGgzQ": {
+    "titre": "Carnaval étudiant de Caen 2025 : costumes, chars et délire"
+  },
+  "cyhluiNHBJk": {
+    "titre": "Bangkok la nuit"
+  },
+  "-cjJrDnwLPY": {
+    "titre": "Bêtes de foire en Thaïlande"
+  },
+  "hF3-g4Lmdlo": {
+    "titre": "Une voiture pour disc-jockey"
+  },
+  "aJijaJABpw4": {
+    "titre": "La chasse au trésor"
+  },
+  "mbWP3Lvk4TU": {
+    "titre": "Dreadlocks : sacrée tignasse !"
+  },
+  "0s7spT0m8aI": {
+    "titre": "La Birmanie, vue imprenable"
+  },
+  "4chzRT6toPA": {
+    "titre": "Un orchestre symphonique en Thaïlande"
+  },
+  "b0TuQr7wW-4": {
+    "titre": "La frontière entre la Thaïlande et la Birmanie"
+  },
+  "D1iyFTQOVqw": {
+    "titre": "L’homme-orchestre de Bangkok"
+  },
+  "Qo5_glskZWE": {
+    "titre": "Khaosan Road, la nuit à Bangkok en mode WTF"
+  },
+  "mqfZXLCOoZw": {
+    "titre": "Escale de 14 h à Oman, en express"
+  },
+  "q1lrlv8uHbs": {
+    "titre": "Électricité gratuite au FêNo, à condition de pédaler",
+    "lieu": "caen"
+  },
+  "wOz-XI7Frak": {
+    "titre": "DJ Tanguy m’apprend le scratch au FêNo de Caen"
+  },
+  "qeXmnoLbRIo": {
+    "titre": "Les Fissa Papa au FêNo de Caen"
+  },
+  "cah6S2bVb1E": {
+    "titre": "De magnifiques créatures prêtes à marier, au FêNo"
+  },
+  "XAyZyfvR8fs": {
+    "titre": "Les breakdancers envahissent le FêNo de Caen"
+  },
+  "C63tZNtGPCY": {
+    "titre": "Marie-Chantal juge un cochon de Bayeux"
+  },
+  "pHSO5gX7M5Y": {
+    "titre": "Deauville la nuit : le furet"
+  },
+  "8V_3_sXsfNY": {
+    "titre": "Deauville la nuit : le furet du bois joli en balade"
+  },
+  "mv4JXqXytk0": {
+    "titre": "Deauville la nuit : l’oiseau de nuit"
+  },
+  "C_jyfwD-hSw": {
+    "titre": "Deauville la nuit : un furet et un drôle d’oiseau"
+  },
+  "O7Sqy81TzPs": {
+    "titre": "Le commissaire de course se gèle les noix",
+    "lieu": "saint-lo"
+  },
+  "Lj7h4SnoYkc": {
+    "titre": "Caisse à savon : le bolide du technicien de surface",
+    "lieu": "saint-lo"
+  },
+  "kt8tfff6c4Y": {
+    "titre": "Caisse à savon à Saint-Lô : le motard à tête de cochon"
+  },
+  "rP2HpeTD9GQ": {
+    "titre": "Caisse à savon à Saint-Lô : les sardines en décapotable"
+  },
+  "rkSYxzdWWLE": {
+    "titre": "Caisse à savon à Saint-Lô : la carotte et le lapin rose"
+  },
+  "miTp9q1KecM": {
+    "titre": "Frédérique Longbois veut faire un truc avec moi",
+    "lieu": "trouville-sur-mer"
+  },
+  "Uldhglaaef0": {
+    "titre": "Frédérique Longbois : pourquoi The Voice ?",
+    "lieu": "trouville-sur-mer"
+  },
+  "arfN5S-rBBo": {
+    "titre": "Il veut réparer mon pare-brise… alors que je suis à moto",
+    "lieu": "caen"
+  },
+  "jBA9zJq7fMI": {
+    "titre": "La pierre d’Alain ? Pas sous les bras !"
+  },
+  "161oBYKZ4LY": {
+    "titre": "Pschitt pschitt vapeur à la Foire de Caen"
+  },
+  "p_if2iAYAGo": {
+    "titre": "Un militaire lâche une caisse à la Foire de Caen"
+  },
+  "I-GiZ46cZTw": {
+    "titre": "Je chamboule rien au chamboule-tout de Chalandrey"
+  },
+  "YPy0vWz4ZcU": {
+    "titre": "Emilio s’emmêle avec le pied de micro"
+  },
+  "CFfblcRV50Q": {
+    "titre": "Les canards virtuels, à la fête de Chalandrey"
+  },
+  "fHmSfe23870": {
+    "titre": "Grimaces et accordéon à la fête de Chalandrey"
+  },
+  "HXwGwG_slFk": {
+    "titre": "Deux tracteurs empilés à Brectouville",
+    "lieu": "brectouville"
+  },
+  "In-Ui7w6ukI": {
+    "titre": "Cette vache de Brectouville a un drôle de numéro"
+  },
+  "8n_S4V50pBA": {
+    "titre": "Un vélo à smoothies à la foire de Lessay"
+  },
+  "BeOukIY4-YU": {
+    "titre": "Une poule au bal masqué, à la foire de Lessay"
+  },
+  "KBISW2fehCY": {
+    "titre": "Caisse à savon à Clécy : la basket géante"
+  },
+  "nS6TTDyg56I": {
+    "titre": "Caisse à savon à Clécy : la bouteille la plus rapide"
+  },
+  "Vn35WQHykLs": {
+    "titre": "Caisse à savon à Clécy : le batteur de rock"
+  },
+  "hc9LW6UGiN0": {
+    "titre": "Caisse à savon à Clécy : le mécano-cascadeur"
+  },
+  "QHUSlt4rxAc": {
+    "titre": "Yadelagadou prend son envol en Normandie"
+  },
+  "YNEhqqlW4Tw": {
+    "titre": "Comment labourer son champ gratuitement et sans effort",
+    "lieu": "brectouville"
+  },
+  "OLlPHVwNDPE": {
+    "titre": "Feu à volonté ! Le ball-trap des Motards de l’Odon",
+    "lieu": "val-d-arry"
+  },
+  "PER1bHapK0I": {
+    "titre": "Nathalie au ball-trap pour la première fois",
+    "lieu": "val-d-arry"
+  },
+  "sxjKwT0GZ64": {
+    "titre": "Saut en parachute : attention aux bijoux de famille",
+    "lieu": "breville-sur-mer"
+  },
+  "pVukY3KRZ7I": {
+    "titre": "Les moniteurs de parachutisme en mode relax",
+    "lieu": "breville-sur-mer"
+  },
+  "-R8RuG4lrp0": {
+    "titre": "Piloter un avion à 16 ans, en Normandie",
+    "lieu": "breville-sur-mer"
+  },
+  "0gp-j-mBnb0": {
+    "titre": "Mystère à l’église de La Ferté-Macé"
+  },
+  "JOilyfZbNB8": {
+    "titre": "Message dans une fusée en papier",
+    "lieu": "la-ferte-mace"
+  },
+  "tT2DkzY7o6Y": {
+    "titre": "Le tableau du Père Magloire vous suit des yeux",
+    "lieu": "la-ferte-mace"
+  },
+  "1MACQKf_3WI": {
+    "titre": "La pâte magique pour pêcher la truite",
+    "lieu": "caumont-l-evente"
+  },
+  "ijjhbumUDA4": {
+    "titre": "Les secrets de la pêche à la truite en Normandie",
+    "lieu": "caumont-l-evente"
+  },
+  "uyc8CH3xJm8": {
+    "titre": "Le dégorgeoir, l’outil inattendu du pêcheur",
+    "lieu": "caumont-l-evente"
+  },
+  "kC1__30Ruq8": {
+    "titre": "Un couple normand impossible à photographier",
+    "lieu": "seulline"
+  },
+  "xlWqFSh1eag": {
+    "titre": "Daniel a la patate !",
+    "lieu": "seulline"
+  },
+  "EgSJ8pgV6oE": {
+    "titre": "Des tracteurs à tête de robot en Normandie",
+    "lieu": "seulline"
+  },
+  "FhQZgOAhmQs": {
+    "titre": "Ambiance au club de pétanque de Mondeville"
+  },
+  "pQ6Uoi15Z-c": {
+    "titre": "Le mystérieux jeu de la bezette, en Normandie"
+  },
+  "bJcW6ciYNjI": {
+    "titre": "Pétanque : la règle sacrée de la buvette"
+  },
+  "ZuTgQgeA0dA": {
+    "titre": "Déclaration d’amour en graff à Mondeville"
+  },
+  "ffp2TDDSpeQ": {
+    "titre": "Médiévales de Falaise : café et semelles en bois"
+  },
+  "q0mMjD8j5oU": {
+    "titre": "Médiévales de Falaise : la rote, un instrument hypnotique"
+  },
+  "J4lGeC7eSPI": {
+    "titre": "Médiévales de Falaise : l’écriture à la plume de dinde"
+  },
+  "t9lX4aCOMeY": {
+    "titre": "Médiévales de Falaise : les tortures d’époque"
+  },
+  "wlLVCDWPQPA": {
+    "titre": "Rencontre inattendue à Bagnoles-de-l’Orne"
+  },
+  "-lcVBG5VG84": {
+    "titre": "Drôle de balade à Bagnoles-de-l’Orne"
+  },
+  "n7-lfZsL5AA": {
+    "titre": "Le greeter de Bagnoles-de-l’Orne bat des records"
+  },
+  "qdlZgmWlo6M": {
+    "titre": "Comment transformer un terre-neuve en hors-bord"
+  },
+  "HzWOcHQzZGA": {
+    "titre": "Que cache le kilt du joueur de cornemuse ?"
+  },
+  "9Sk4U8uZiGM": {
+    "titre": "Obélix le chien n’en fait qu’à sa tête"
+  },
+  "adp8AvnXpt4": {
+    "titre": "Régis le malin, à la tombola de Courseulles"
+  },
+  "I-xIaqNeGtI": {
+    "titre": "Mamie attaquée par des bulles géantes à Bayeux"
+  },
+  "ADdWDiuimqE": {
+    "titre": "Éjection élastique à Bayeux Aventure"
+  },
+  "cSZeIXXVhYg": {
+    "titre": "Il ronfle comme un cochon, à la mini-ferme"
+  },
+  "Iy4im_fnWDs": {
+    "titre": "Tangui galère en zorbing à Bayeux Aventure"
+  },
+  "w1ZU1fhcVJE": {
+    "titre": "Les nœuds marins de Patrick, à la Fête de la mer",
+    "lieu": "trouville-sur-mer"
+  },
+  "Uj19S88F4AY": {
+    "titre": "La recette de maquereaux volée à Trouville"
+  },
+  "NQFuzgv-yds": {
+    "titre": "Un gros toutou bien baveux, à la Fête de la mer",
+    "lieu": "trouville-sur-mer"
+  },
+  "KfrGZOSamhs": {
+    "titre": "Prise d’otage au maquillage pour enfants"
+  },
+  "FBkBZ7oSUx8": {
+    "titre": "Combat médiéval à Caen"
+  },
+  "y4Bzh4R3w2E": {
+    "titre": "Dur de la feuille, au banquet médiéval de Caen"
+  },
+  "zlpHuODumuk": {
+    "titre": "Médiévales de Bayeux : la drôle de guitare du troubadour"
+  },
+  "6nMWwJB9lco": {
+    "titre": "L’animateur devient rappeur, dans un quartier de Falaise"
+  },
+  "a5l_iX4WooE": {
+    "titre": "Je m’incruste dans une fête de quartier à Falaise"
+  },
+  "sRgemHfvCJo": {
+    "titre": "La Color Party de Trouville, sur la plage"
+  },
+  "Mm0U1MxfzhY": {
+    "titre": "Une femme dans un distributeur de boissons",
+    "lieu": "dives-sur-mer"
+  },
+  "Qtvxa9Uji6Q": {
+    "titre": "Danse et gaine de VMC au Plessis-Grimoult"
+  },
+  "VfOVtD5l4_4": {
+    "titre": "Massage sonore au Plessis-Grimoult"
+  },
+  "gx3dnPlm6kk": {
+    "titre": "Comment gagner aux machines à sous ?",
+    "lieu": "caen"
+  },
+  "_-kmtRhmqk0": {
+    "titre": "Médiévales de Bayeux : le boulanger dans le doute"
+  },
+  "O0hXEgAl0uc": {
+    "titre": "Médiévales de Bayeux : Anthonin sonne la soupe",
+    "lieu": "bayeux"
+  },
+  "WD86BRFXTL8": {
+    "titre": "Médiévales de Bayeux : le guerrier à la corne molle"
+  },
+  "BnQZfCE3n0g": {
+    "titre": "Médiévales de Bayeux : rires et frissons"
+  },
+  "8pQiWG4IvWA": {
+    "titre": "Médiévales de Bayeux : l’homme masqué en cotte de mailles"
+  },
+  "1qrRZdGwQ68": {
+    "titre": "Le piano-bar le plus pourri du souk, au Caire"
+  },
+  "V3gsNs3JODI": {
+    "titre": "Dans les coulisses du théâtre de Vire"
+  },
+  "iMDRvVPMgoA": {
+    "titre": "Les Virevoltés de Vire : des spectacles gratuits"
+  },
+  "V-LKutekp-I": {
+    "titre": "La Porte Horloge de Vire, c’est gratuit"
+  },
+  "WqMOWb1qYW8": {
+    "titre": "Noël au Vietnam : sapins et gousses d’ail"
+  },
+  "2KUHU0CJjjc": {
+    "titre": "Vue sur les toits de Tanger"
+  },
+  "MbnQeNxa5UI": {
+    "titre": "La meilleure pâtisserie de Tanger"
+  },
+  "ZSZrL1DgOTw": {
+    "titre": "Fès : je galère pour expliquer ma crêpe idéale"
+  },
+  "4lbyGCs8ksw": {
+    "titre": "Une famille d’acrobates à Tanger"
+  },
+  "sxXt7FZ-gZc": {
+    "titre": "La grotte secrète de Tanger"
+  },
+  "Q0bQHfnlJcc": {
+    "titre": "Caisse à savon à Aunay-sur-Odon : les frères Gourdin"
+  },
+  "4fhFrOcPNzA": {
+    "titre": "Caisse à savon à Aunay : la vache et le terre-neuve"
+  },
+  "6lN2RXuFbxE": {
+    "titre": "Caisse à savon à Aunay : qui est le plus loufoque ?"
+  },
+  "THFbta0rIP0": {
+    "titre": "Caisse à savon à Aunay : l’apéro avant tout"
+  },
+  "lkAT58tQuFY": {
+    "titre": "Mort ou vivant, dans le Vieux Caire ?"
+  },
+  "5uxoTjElgK8": {
+    "titre": "Le Vieux Caire : souk et bar à narguilé"
+  },
+  "cveOA4AXwFA": {
+    "titre": "Drôle de décor au souk du Vieux Caire"
+  },
+  "B8xabC9Yklc": {
+    "titre": "Ma visite décalée de Gizeh"
+  },
+  "KZMlX92aUBU": {
+    "titre": "Jeux de rythme avec les Égyptiens du Vieux Caire"
+  },
+  "rD1LCkQcNMk": {
+    "titre": "Une drôle d’habitation au Caire"
+  },
+  "yBeVqrInKDk": {
+    "titre": "New Delhi : le chaos électrique"
+  },
+  "52j24gzYtJY": {
+    "titre": "Le Caire la nuit : le coût de la vie en Égypte"
+  },
+  "S_SRpxUn4m0": {
+    "titre": "Les pyramides de Gizeh, en Égypte"
+  },
+  "yaUwoFwyDFg": {
+    "titre": "80 ans du D-Day : en auto-stop à Port-en-Bessin"
+  },
+  "EiEPMh6YWMI": {
+    "titre": "Le 80e anniversaire du D-Day à Port-en-Bessin"
+  },
+  "BLri6twoqa0": {
+    "titre": "En jeep à Port-en-Bessin pour les 80 ans du D-Day"
+  },
+  "YjDt4gdUCtw": {
+    "titre": "Philippe vend des crêpes sur sa mobylette à Phnom Penh"
+  },
+  "8DRr1dHR5Ks": {
+    "titre": "Traverser la rue au Vietnam, c’est dangereux"
+  },
+  "nMsJ0zgy_As": {
+    "titre": "Les coulisses de Gérard : le cinéma associatif"
+  },
+  "wRtfR5cWwEg": {
+    "titre": "Le village miniature au-dessus des nuages, à Da Nang"
+  },
+  "oqG5lr9mIfE": {
+    "titre": "Quelqu’un me fait de l’œil au marché de Phnom Penh"
+  },
+  "oVlt4PP8u-c": {
+    "titre": "Les bulots géants du Vietnam"
+  },
+  "B9N8Ia6Wtjo": {
+    "titre": "Mac Dédé, la restauration rapide version Caen"
+  },
+  "hZDUwW6na8E": {
+    "titre": "Papy s’éclate sur un manège pour enfants à Caen"
+  },
+  "BIgg7BpZ9TA": {
+    "titre": "Le véritable Love Computer, à la Foire de Caen"
+  },
+  "Mi55Fo6jugM": {
+    "titre": "Course de tortues : la victoire au bout du rouleau"
+  },
+  "m7NkLwbEfoE": {
+    "titre": "Électricité en Inde : à ne pas toucher"
+  },
+  "dwGYvLFKxjk": {
+    "titre": "Ma nuit d’enfer à Chicago"
+  },
+  "4RdVOm6DMeI": {
+    "titre": "Le corbeau du marché aux poissons, en Inde"
+  },
+  "lQzlBJHUA7U": {
+    "titre": "Ometepe : escalade et baignade à la cascade de San Ramon"
+  },
+  "9Uqa_UC1Hiw": {
+    "titre": "Plats hongrois : Jean-Pierre Coffe aurait hurlé !"
+  },
+  "4JJqvuOkE5Q": {
+    "titre": "Les plus adorables vendeuses de Las Peñitas"
+  },
+  "dqtf-8KWPYQ": {
+    "titre": "En panga vers Little Corn Island : sensations fortes"
+  },
+  "fpwHh73peWM": {
+    "titre": "Perdu à VTT à Corn Island"
+  },
+  "bYl3j8X0X5c": {
+    "titre": "La langouste à prix cassé de Corn Island"
+  },
+  "k1IQ4YukKG4": {
+    "titre": "La douche électrique de Granada"
+  },
+  "JQyCrbmadm0": {
+    "titre": "Sur le toit de la cathédrale de Granada"
+  },
+  "nllHQA6HMws": {
+    "titre": "Électricité gratuite au Nicaragua (ne pas reproduire)"
+  },
+  "UuYAUV5_mfw": {
+    "titre": "Chez l’habitant à Ometepe : l’épicière m’ouvre ses portes"
+  },
+  "QHrzqI-4Wns": {
+    "titre": "Corn Island et les requins"
+  },
+  "H2hsyNGlplc": {
+    "titre": "La moto-pizzeria"
+  },
+  "ST2rI6fjREI": {
+    "titre": "Coincé dans un chicken bus au Nicaragua"
+  },
+  "V1lzjCzXytQ": {
+    "titre": "Conseils d’hygiène en voyage"
+  },
+  "5lC05V-jEmA": {
+    "titre": "Little Corn Island : Robinson Crusoé tout compris"
+  },
+  "GqH8aOdGG8c": {
+    "titre": "Bienvenue au paradis, à Little Corn Island"
+  },
+  "4wUbhxo3ipA": {
+    "titre": "Cuisiner du riz dans la jungle, à Little Corn Island"
+  },
+  "aeaNFEuiCOU": {
+    "titre": "Ometepe : la procession mal traduite"
+  },
+  "kKA1ldBrU6M": {
+    "titre": "Crocs et langoustes : la mangrove de Las Peñitas"
+  },
+  "vuKKNjbEQ7U": {
+    "titre": "Ometepe : le mystère des fusées la nuit"
+  },
+  "uhBS2XhOqnU": {
+    "titre": "Les noix de coco géantes d’Ometepe"
+  },
+  "KW3Pbom4biA": {
+    "titre": "Pêcher dans la mangrove, au Nicaragua"
+  },
+  "p61kUtKGG8o": {
+    "titre": "Quel goût a le manioc ?"
+  },
+  "RFXqv1kkzw4": {
+    "titre": "Top 5 des techniques de vente au Nicaragua"
+  },
+  "l6OZNG7keCw": {
+    "titre": "Coupe à l’indienne : le coiffeur de rue"
+  },
+  "zwwU4AjWoLE": {
+    "titre": "Mon nouveau chapeau de Meknès"
+  },
+  "pvPDCjJOHqg": {
+    "titre": "Tanger et ses panoramas"
+  },
+  "i2av6u9YQW8": {
+    "titre": "Charcuterie ou tabac ? Les deux, à Tanger"
+  },
+  "LEVYQ7dngdY": {
+    "titre": "L’astuce marocaine pour votre voiture"
+  },
+  "2nVEd4x0lvM": {
+    "titre": "Le couscous qui change la vie"
+  },
+  "1qRhwo-UGsI": {
+    "titre": "Le Picasso des tuyaux : un plombier à Tanger"
+  },
+  "UvZJ-_8BPMI": {
+    "titre": "Le dentiste d’un autre temps, à Fès"
+  },
+  "c7f_fdCIybg": {
+    "titre": "Des enfants joyeux sur une embarcation de fortune"
+  },
+  "FWDP7-8E4hU": {
+    "titre": "Quand le zen rencontre le capitalisme"
+  },
+  "3gWhbPQKH6g": {
+    "titre": "Ma première tarentule frite, au Cambodge"
+  },
+  "N9OPH1wg7vY": {
+    "titre": "Le chien prend le guidon"
+  },
+  "uYrz3dcQbc8": {
+    "titre": "Dans les pharmacies de Phnom Penh"
+  },
+  "dLTYP6cM0TM": {
+    "titre": "La 5e de Beethoven, version indienne"
+  },
+  "l4ZcmPxghag": {
+    "titre": "Moi contre une vache cambodgienne, la nuit"
+  },
+  "v3nr08j9jWg": {
+    "titre": "Flash mob en combinaison au Cambodge"
+  },
+  "B7QJpXdsgNc": {
+    "titre": "Un bingo au Vietnam, et des dames qui chantent en français"
+  },
+  "IyCVdxO3nYM": {
+    "titre": "Karaoké chez un bijoutier vietnamien"
+  },
+  "zLUz5tJNEDo": {
+    "titre": "Karaoké et boisson mystère au Vietnam"
+  },
+  "enLFQyAeTFI": {
+    "titre": "Une nuit de karaoké au Vietnam"
+  },
+  "qk5pHFOkfG8": {
+    "titre": "Un poisson chanteur et des chips goût sushi"
+  },
+  "1tk2USBk1sY": {
+    "titre": "Drôle de marquage au sol et poisson rocker"
+  },
+  "yJKizfpV2Ko": {
+    "titre": "Un chauffeur de salle indien, et un bindi en prime"
+  },
+  "sw7Dfm4Oon8": {
+    "titre": "La danseuse-chanteuse mystère, en Inde"
+  },
+  "mPhOJ3LEhXE": {
+    "titre": "Elle balaie la poussière sous les vagues"
+  },
+  "HWR5C4XIfeU": {
+    "titre": "Le laveur de vitres sans vertige, en Inde"
+  },
+  "fF9JXFrwdXI": {
+    "titre": "Le vendeur de cacahuètes et sa louche, à Bombay"
+  },
+  "oe2LfJURk6U": {
+    "titre": "Le maître-nageur endormi"
+  },
+  "5tq65hrqnl8": {
+    "titre": "Un drôle de capitaine à la barre"
+  },
+  "Ffnk8UNvSZY": {
+    "titre": "Cache-cache avec la femme de ménage, en Inde"
+  },
+  "ZsbLI0WgDPM": {
+    "titre": "Les musiciens du Cambodge"
+  },
+  "TPxnpPdBxqE": {
+    "titre": "La pêche à la grenouille au Cambodge"
+  },
+  "VSYh97ZoPWM": {
+    "titre": "Mon bus de nuit terrifiant"
+  },
+  "0PX526KVuRc": {
+    "titre": "Le boucher qui fait dodo dans la viande"
+  },
+  "gl917tn8HTs": {
+    "titre": "Le grand ménage d’Angkor"
+  },
+  "mHO5m3NfMik": {
+    "titre": "La nature au Cambodge"
+  },
+  "1IUJaYXlvsA": {
+    "titre": "La cuisine de rue au Cambodge"
+  },
+  "_zZ3M5aQ4jE": {
+    "titre": "Le kébab de minuit, en Grèce"
+  },
+  "vRy390Mjklk": {
+    "titre": "Mmmmoussaka !"
+  },
+  "Zg4MAt4WrTA": {
+    "titre": "Deux pêcheurs à Mykonos"
+  },
+  "lpbH2Ifgi94": {
+    "titre": "Les secrets d’Angkor"
+  },
+  "4EpNotiao8k": {
+    "titre": "Aunay-sur-Odon : un extrait du film"
+  },
+  "nS21EHyiwiA": {
+    "titre": "Aunay-sur-Odon : un autre extrait du film"
+  },
+  "EK7EjoatcWs": {
+    "titre": "Tunisie : un extrait du film"
+  },
+  "OthJdyt29w4": {
+    "titre": "Tunisie : un autre extrait du film"
+  },
+  "DVY4UYaocnM": {
+    "titre": "Épinay-sur-Odon : un extrait du film"
+  },
+  "jy_a3ULV9qs": {
+    "titre": "Épinay-sur-Odon : un autre extrait du film"
+  },
+  "_GlG4_neQpg": {
+    "titre": "Épinay-sur-Odon : la fête au village, en extrait"
+  },
+  "folsOIvu0sY": {
+    "titre": "Caen : un extrait du film"
+  },
+  "4_3Lz1-pnmk": {
+    "titre": "Caen : un autre extrait du film"
+  },
+  "brSrXpH1Awk": {
+    "titre": "Caen : encore un extrait du film"
+  },
+  "MExGGlekReI": {
+    "lieu": "trouville-sur-mer"
+  },
+  "IgTLRXCccHs": {
+    "lieu": "caen"
+  },
+  "15tqUTks4w4": {
+    "lieu": "chalandrey"
+  },
+  "yY3XdJ7wPEk": {
+    "lieu": "val-d-arry",
+    "titre": "Ball-trap des motards : il y a eu des victimes"
+  },
+  "DAb4aBrmePE": {
+    "lieu": "val-d-arry",
+    "titre": "Ball-trap : 3 € la cartouche"
+  },
+  "R02XFE_7r6A": {
+    "lieu": "val-d-arry",
+    "titre": "Ball-trap des motards : poudre et balles de paille"
+  },
+  "Jz2PGLogslw": {
+    "lieu": "bayeux"
   }
 }
