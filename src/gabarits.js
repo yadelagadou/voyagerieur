@@ -92,7 +92,7 @@ ${shorts.length ? `<section class="shorts" id="shorts"><div class="cadre"><h2>Sh
 
     normandie: ({ communes, dernieres, vedettes, courtes, histoire = '', ...p }) => page({
       ...p, sortie: 'Normandie', vue: dernieres[0] || vedettes[0],
-      corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], ['Normandie']])}<div class="mat"><div class="brun"><h1 class="titre">Yadelagadou, la Normandie en vidéo</h1><p>Fêtes de village, foires et caisses à savon. Prévoir des bottes.</p></div></div></div>${herbe}</section>
+      corps: `<section class="scene"><div class="cadre">${fil([['Accueil', ''], ['Normandie']])}<div class="mat"><div class="brun"><h1 class="titre">Yadelagadou, l’humour normand en vidéo</h1><p>Fêtes de village, foires et caisses à savon. Prévoir des bottes.</p></div></div></div>${herbe}</section>
 <section class="suite"><div class="cadre"><h2>Commune par commune</h2><ul class="communes">${communes.map(({ lieu, videos }) => `<li><a class="entree" href="${base}normandie/${lieu.id}/">${esc(lieu.nom)}</a> <span>${nombre(videos.length)}</span></li>`).join('')}</ul>
 <h2>Les dernières vidéos</h2>${grille(dernieres)}
 ${histoire}

@@ -134,10 +134,12 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
   const vedettes = sansCommune.filter(v => !v.short), courtes = sansCommune.filter(v => v.short);
   // Paroles de David (29/12/2026). Une commune sans page reste en texte simple
   const versCommune = (id, nom) => parLieu.has(id) ? `<a href="${esc(new URL(site).pathname)}normandie/${id}/">${nom}</a>` : nom;
-  const histoire = `<div class="texte"><h2>Yadelagadou, ça vient d’où ?</h2>
+  const histoire = `<div class="texte"><h2>L’humour normand, version Yadelagadou</h2>
+<p>Ici, l’humour normand, ce sont des vidéos drôles et rigolotes, filmées dans les fêtes, les foires et les villages de Normandie.</p>
+<h2>Yadelagadou, ça vient d’où ?</h2>
 <p>Au départ, Yadelagadou, c’est une chanson humoristique que j’ai écrite sur la Normandie. Elle a remporté son petit succès, alors je m’en suis servi comme rampe de lancement pour créer Yadelagadou TV. Et comme je suis un grand voyageur, j’ai fini par évoluer vers l’international, avec Voyagerieur. Yadelagadou est resté le nom de la partie normande.</p>
 <p>C’est un peu l’histoire de ma vie de musicien, auteur et compositeur : j’ai commencé en Normandie.</p>
-<h2>Mes expressions normandes préférées</h2>
+<h2>Mes expressions normandes préférées, et les plus drôles</h2>
 <p>« Nom de dieu de bon dieu ! » Ça marche pour tout.</p>
 <p>« Oh la vache ! », qui veut dire « incroyable ! ». Je l’utilise dans ma chanson Yadelagadou. Je ne suis pas sûr que l’origine soit vraiment normande, mais on l’utilise beaucoup ici.</p>
 <p>« Il pleut comme vache qui pisse ! » Je suppose que vous comprenez la signification.</p>
@@ -146,8 +148,8 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
 <p>Les carnavals, comme à ${versCommune('granville', 'Granville')} ou à ${versCommune('caen', 'Caen')}, et les courses de caisses à savon, comme à ${versCommune('saint-lo', 'Saint-Lô')}, à ${versCommune('clecy', 'Clécy')} ou à ${versCommune('aunay-sur-odon', 'Aunay-sur-Odon')}. Les gens sont déguisés, donc dans le délire. Et une fois costumés, ils sont moins réticents devant la caméra, voire carrément intéressés par un passage sur YouTube.</p>
 <p>Il y a aussi ceux qui refusent d’être filmés. Je le respecte et je le comprends, mais j’avoue que c’est frustrant !</p></div>`;
   ajouter('normandie/', 'normandie', {
-    titre: 'Normandie en vidéo : Yadelagadou, l’humour normand',
-    description: `Yadelagadou, c’est la Normandie de Voyagerieur : ${communes.length} communes filmées au smartphone, leurs fêtes, leurs foires et leurs habitants.`,
+    titre: 'Humour normand : vidéos drôles de Normandie | Yadelagadou',
+    description: `L’humour normand en vidéo : ${communes.length} communes filmées au smartphone, des fêtes, des foires, des rencontres drôles et des expressions bien de chez nous.`,
     fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune), histoire],
     donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes, histoire,
   });
@@ -159,12 +161,18 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
 <p>Au début, je filmais pour garder des souvenirs, et pour faire marrer mes copains et ma famille. Les retours étaient bons, alors j’ai continué. Je filme le monde tel qu’il est, vu d’un smartphone, avec ses galères et ses beautés.</p>
 <h2>Le pays qui m’a le plus surpris</h2>
 <p>C’est l’${versMonde('inde', 'Inde')}. En mode local et sans chichis, la vie y est dix fois moins chère qu’en France. Et quel choc de culture : les gens, les odeurs, les couleurs ! Un pays absolument stupéfiant.</p></div>`;
+  // Une ligne par pays, tirée des titres « Ma plus grosse galère : … » de data/lieux.json
+  const galeres = pays.flatMap(({ lieu }) => (lieu.recit || []).map(r => [].concat(r)[0].match(/^Ma plus grosse galère : (.+)$/)).filter(Boolean).slice(0, 1)
+    .map(m => `<li><a href="${esc(chemin0)}monde/${lieu.id}/">${esc(lieu.nom)}</a> : ${esc(m[1])}</li>`));
+  const blocGaleres = galeres.length > 1 ? `<div class="texte"><h2>Mes galères de voyage, pays par pays</h2>
+<p>Les anecdotes de voyage les plus drôles sont souvent des galères… une fois rentré à la maison. Voici ma plus grosse dans chaque pays.</p>
+<ul>${galeres.join('')}</ul></div>` : '';
   const longuesMondiales = mondiales.filter(v => !v.short).slice(0, 12);
   ajouter('monde/', 'monde', {
     titre: 'Vidéos de voyage drôles : le monde avec humour | Voyagerieur',
     description: `Des vidéos de voyage drôles${nbPays > 1 ? ` dans ${nbPays} pays` : ''}, filmées au smartphone : galères, rencontres et fous rires, pays par pays, avec Voyagerieur.`,
-    fond: [pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(longuesMondiales), recit],
-    donnees: [ariane([['Accueil', ''], ['Monde', 'monde/']])], pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), dernieres: longuesMondiales, recit,
+    fond: [pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(longuesMondiales), recit, blocGaleres],
+    donnees: [ariane([['Accueil', ''], ['Monde', 'monde/']])], pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), dernieres: longuesMondiales, recit: recit + blocGaleres,
   });
   // Des titres entiers seulement, tant qu'ils tiennent dans la description
   const avecTitres = (debut, l) => {
