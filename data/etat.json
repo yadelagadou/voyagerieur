@@ -1,7 +1,7 @@
 {
   "": {
-    "empreinte": "7ca8b9c8bd79b2cf",
-    "modifie": "2027-01-01T16:17:39.623Z"
+    "empreinte": "f0f972bde5afa027",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "404.html": {
     "empreinte": "35c67783e1de7a96",
@@ -20,8 +20,8 @@
     "modifie": "2026-12-29T15:43:13.558Z"
   },
   "monde/": {
-    "empreinte": "5fcfdf447a7886da",
-    "modifie": "2027-01-01T23:45:07.816Z"
+    "empreinte": "cc143d8a657a8c09",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/albanie/": {
     "empreinte": "d87b5f06791e417b",
@@ -36,20 +36,20 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "monde/cambodge/": {
-    "empreinte": "3a03e0422149f902",
-    "modifie": "2027-01-01T23:40:40.533Z"
+    "empreinte": "f1c5370c118d03c3",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/cambodge/angkor/": {
     "empreinte": "3f1d152e342dab59",
     "modifie": "2027-01-01T23:40:40.533Z"
   },
   "monde/cambodge/defis-bureaucratiques/": {
-    "empreinte": "0504b524e33b9761",
-    "modifie": "2027-01-01T23:40:40.533Z"
+    "empreinte": "788ef886076aed67",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/cambodge/kampot/": {
-    "empreinte": "34e2ccca2d7769df",
-    "modifie": "2027-01-01T23:12:25.730Z"
+    "empreinte": "013bd6664c4f525a",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/cambodge/kep/": {
     "empreinte": "a22d7a6dcd1b4b87",
@@ -68,8 +68,8 @@
     "modifie": "2027-01-01T23:12:25.730Z"
   },
   "monde/cambodge/singes-voleurs-et-droles-d-oiseaux/": {
-    "empreinte": "0e8fb34703721ccd",
-    "modifie": "2027-01-01T23:40:40.533Z"
+    "empreinte": "2389453ecffb6014",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/cambodge/street-food-tarentules/": {
     "empreinte": "c03b79e2f84a0be1",
@@ -252,16 +252,20 @@
     "modifie": "2026-12-29T21:51:20.031Z"
   },
   "monde/philippines/": {
-    "empreinte": "cbfa77c267e77393",
-    "modifie": "2027-01-01T23:45:07.816Z"
+    "empreinte": "5221f74e618f39ef",
+    "modifie": "2027-01-02T08:42:54.053Z"
+  },
+  "monde/philippines/bacolod-philippines-la-plaquette-de-beurre-a-7-euros-et-moi/": {
+    "empreinte": "391fcadb04c3310c",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/philippines/bayawan-philippines-j-ai-teste-la-saucisse-rouge-ca-n-a-ni/": {
     "empreinte": "6ddbeeb2dc9e3cf7",
     "modifie": "2027-01-01T23:45:07.816Z"
   },
   "monde/philippines/dumaguete-philippines-ma-technique-au-marche-je-deconnecte/": {
-    "empreinte": "435a9cdd7daadb31",
-    "modifie": "2027-01-01T23:45:07.816Z"
+    "empreinte": "98f2babf138846c9",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/philippines/kawasan-falls-philippines-meme-les-mamies-peuvent-y-aller/": {
     "empreinte": "2cea5571e3fb893b",
@@ -308,8 +312,8 @@
     "modifie": "2027-01-01T15:50:14.586Z"
   },
   "monde/vietnam/": {
-    "empreinte": "7ddd7545503427dd",
-    "modifie": "2027-01-01T23:24:25.645Z"
+    "empreinte": "c7cfd04d5eaf1d39",
+    "modifie": "2027-01-02T08:42:54.053Z"
   },
   "monde/vietnam/da-nang/": {
     "empreinte": "feb8c85dd2a93358",
@@ -632,7 +636,7 @@
     "modifie": "2027-01-01T12:54:30.933Z"
   },
   "recherche/": {
-    "empreinte": "135869b40b3dd911",
-    "modifie": "2027-01-01T15:50:14.586Z"
+    "empreinte": "eab2a138f5487786",
+    "modifie": "2027-01-02T08:42:54.053Z"
   }
 }
