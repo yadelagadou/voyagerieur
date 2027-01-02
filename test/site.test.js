@@ -152,3 +152,14 @@ test('même film publié deux fois : une seule fiche, l’ancienne adresse y ren
   const seule = generer(avec({ [id(2)]: videos[id(2)] }, { overrides, adresses }));
   assert.ok(seule.pages.has('normandie/caen/le-film-encore/'));
 });
+
+test('dossier : page référencée, liens sûrs, thème suivi et vidéos absentes ignorées', () => {
+  const dossiers = { essai: { nom: 'Essai', rubrique: 'normandie', theme: 'carnaval', titre: 'Un dossier', plaque: 'Une plaque', description: 'Un dossier d’essai.', videos: [id(1), 'absente0000'],
+    recit: [['Titre', `Voir [le film](${id(1)}), [Caen](/normandie/caen/) et [nulle part](/normandie/inconnue/).`, ['<b>un</b>', '[dehors](https://example.org/)']]] }, vide: { nom: 'Vide', videos: [] } };
+  const s = generer(avec({ [id(1)]: video(), [id(2)]: video({ titre: 'CAEN: le carnaval' }) }, { dossiers }));
+  assert.deepEqual(auditer(s, ressources).blocages, []);
+  const h = s.pages.get('essai/').html;
+  assert.ok(h.includes('href="/normandie/caen/">Caen</a>') && h.includes('et nulle part.') && h.includes('&lt;b&gt;un') && h.includes('href="https://example.org/"'));
+  assert.ok(h.includes(id(2)) && !h.includes('absente0000') && !s.pages.has('vide/'));
+  assert.ok(s.fichiers.get('sitemap.xml').includes('/essai/') && s.pages.get('').html.includes('href="/essai/"'));
+});

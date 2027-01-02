@@ -17,7 +17,7 @@
     ]
   },
   "ye8V9fLimxs": {
-    "titre": "Tracteurs d’époque et panneaux fous",
+    "titre": "Seulline : tracteurs d’époque et panneaux à l’envers",
     "resume": "À Seulline, fin août, les vieux tracteurs sont de sortie et les panneaux des villages sont à l’envers. Il y a une bonne raison.",
     "texte": [
       "Fin août, à Seulline, dans le Calvados, les vieux tracteurs sont de sortie. J’y ai découvert des machines incroyables, dont une machine à planter les patates d’avant-guerre, et des passionnés, jeunes et moins jeunes.",
@@ -65,7 +65,7 @@
     ]
   },
   "BDwMuEL907Q": {
-    "titre": "Kermesse malicieuse et chien sauveteur",
+    "titre": "Fête de la Mer à Courseulles : kermesse et chien sauveteur",
     "resume": "Une kermesse tenue par le club des personnes âgées, des chiens sauveteurs et un champion des nœuds marins : la Fête de la Mer à Courseulles.",
     "texte": [
       "À Courseulles-sur-Mer, la Fête de la Mer ne se résume pas aux bateaux. Le club des personnes âgées y organise une kermesse, et c’est hilarant.",
@@ -79,7 +79,7 @@
     ]
   },
   "cSTvTv67Z08": {
-    "titre": "Les caisses à savon, le best of",
+    "titre": "Caisses à savon de Saint-Lô : le best of",
     "resume": "Une carotte et son lapin, des enfants casse-cou et des parents qui retiennent leur souffle : les caisses à savon descendent le centre de Saint-Lô.",
     "texte": [
       "Fin septembre, le centre-ville de Saint-Lô devient une piste de course. Pas de moteur : des caisses à savon, du bricolage improvisé et une bonne dose d’inconscience.",
@@ -93,7 +93,7 @@
     ]
   },
   "bZJnTv5vQJM": {
-    "titre": "La foire et ses animaux bizarres",
+    "titre": "Foire de Lessay : la poule à lunettes et les animaux",
     "resume": "Une poule à lunettes rouges, un lapin à l’œil au beurre noir, une masseuse et un vélo à smoothies : la Foire Sainte-Croix de Lessay.",
     "texte": [
       "À la Foire Sainte-Croix de Lessay, attendez-vous à tout, et surtout à l’improbable. À commencer par une poule avec des lunettes rouges.",
@@ -108,7 +108,7 @@
     ]
   },
   "99KLrXb2VS0": {
-    "titre": "Ball-trap avec les Motards de l’Odon",
+    "titre": "Ball-trap au Val d’Arry avec les Motards de l’Odon",
     "lieu": "val-d-arry",
     "resume": "Ça sent la poudre au Val d’Arry : le ball-trap des Motards de l’Odon, avec Stéphane, champion de Normandie et vrai passionné.",
     "texte": [
@@ -123,7 +123,7 @@
     ]
   },
   "lzGDb0MXXkg": {
-    "titre": "Caisses à savon, 2e édition",
+    "titre": "Caisses à savon de Clécy : des caddies et des frayeurs",
     "resume": "Des caddies, du papier mâché, des virages casse-gueule et 65 km/h : à Clécy, une caisse à savon a bien failli me rouler dessus.",
     "texte": [
       "Me voici à Clécy, la capitale de la Suisse normande, pour la 2e édition de la course de caisses à savon, en 2024. Au programme : des bolides fous, des pilotes déjantés, des virages casse-gueule et des pointes à 65 km/h.",
@@ -138,7 +138,7 @@
     ]
   },
   "TgmiDuN9gVg": {
-    "titre": "Médiévales, déguisements et troubadours",
+    "titre": "Médiévales de Bayeux : déguisements et troubadours",
     "resume": "Costumes extravagants, métiers anciens, troubadours et une trompette foireuse : les Médiévales de Bayeux, début juillet.",
     "texte": [
       "Début juillet, Bayeux retourne au Moyen Âge. Aux Médiévales, on croise des costumes extravagants, des métiers anciens et des troubadours en pleine action.",
@@ -152,7 +152,7 @@
     ]
   },
   "B7CcsHAD0BM": {
-    "titre": "La course la plus dingue de Normandie ?",
+    "titre": "Caisses à savon à Aunay-sur-Odon : la course la plus dingue",
     "resume": "Des véhicules hilarants, des pilotes improbables et les frères Gourdins : la première, et pour l’instant la seule, course d’Aunay-sur-Odon.",
     "texte": [
       "Des caisses à savon, des véhicules hilarants et des personnages improbables : voici la toute première édition de la course d’Aunay-sur-Odon. Il faut le voir pour le croire.",
@@ -166,7 +166,7 @@
     ]
   },
   "xa5b5n71dzQ": {
-    "titre": "Pêche à la truite aux étangs du Val d’Aure",
+    "titre": "Pêche à la truite à Caumont-l’Éventé, au Val d’Aure",
     "lieu": "caumont-l-evente",
     "resume": "Maxence, jeune pêcheur passionné, des appâts de toutes sortes et des truites : une partie de pêche aux étangs du Val d’Aure, à Caumont-l’Éventé.",
     "texte": [
@@ -246,7 +246,7 @@
     ]
   },
   "2rmCbzq_XcE": {
-    "titre": "Un mois : budget, galères et pépites"
+    "titre": "Un mois aux Philippines : budget, galères et pépites"
   },
   "gkT22CDCk_U": {
     "titre": "Nez à nez avec la poupée géante de Léon",
@@ -1895,5 +1895,8 @@
   },
   "XM6ppUVh7-0": {
     "titre": "Dumaguete, Philippines : je déconnecte le cerveau"
+  },
+  "pSFRmi_nDoc": {
+    "titre": "Bacolod, Philippines : le beurre à 7 euros et la licorne"
   }
 }

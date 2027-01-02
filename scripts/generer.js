@@ -16,7 +16,7 @@ const lire = (nom, defaut) => {
 };
 const donnees = {
   videos: lire('videos'), lieux: lire('lieux'), overrides: lire('overrides', {}), voyages: lire('voyages', []), themes: lire('themes', {}),
-  accueil: lire('accueil', {}), adresses: lire('adresses', {}), etat: lire('etat', {}),
+  accueil: lire('accueil', {}), dossiers: lire('dossiers', {}), adresses: lire('adresses', {}), etat: lire('etat', {}),
 };
 if (!Object.keys(donnees.videos).length) { console.error('data/videos.json est vide : publication refusée.'); process.exit(1); }
 const assets = join(racine, 'src', 'assets');

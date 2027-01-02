@@ -99,6 +99,14 @@ export function generer(d, { site = DOMAINE, maintenant = new Date().toISOString
   const fondVideo = v => ({ id: v.id, titre: v.titre, publie: v.publie, blocs: v.blocs, infos: v.infos, chapitres: v.chapitres });
   const resumeListe = l => l.map(v => [v.id, v.titre, v.resume]);
 
+  // Dossiers par thème (data/dossiers.json) : vidéos choisies, puis celles du même thème
+  const dossiers = Object.entries(d.dossiers || {}).map(([id, x]) => {
+    const choisies = (x.videos || []).map(i => videos.find(v => v.id === i && v.lieu)).filter(Boolean);
+    const suite = x.theme ? (x.rubrique === 'normandie' ? normandes : mondiales).filter(v => v.themes.includes(x.theme) && !choisies.includes(v)) : [];
+    return { ...x, id, chemin: `${id}/`, videos: [...choisies, ...suite] };
+  }).filter(x => x.videos.length);
+  const dossiersDe = l => dossiers.filter(x => x.videos.some(v => l.includes(v)));
+
   // Accueil
   const longuesNormandes = normandes.filter(v => !v.short);
   const une = longuesNormandes[0];
@@ -123,7 +131,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
       { '@type': 'WebSite', '@id': `${site}#site`, name: 'Voyagerieur', url: site, inLanguage: 'fr', publisher: { '@id': `${site}#david` } },
       { '@type': 'Person', '@id': `${site}#david`, name: 'David', alternateName: 'Voyagerieur', url: site, sameAs: [YOUTUBE, INSTAGRAM] },
     ],
-    une, normandie: cartes, pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), shorts, enVrac: enVrac.length, presentation,
+    dossiers, une, normandie: cartes, pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), shorts, enVrac: enVrac.length, presentation,
   });
 
   // Normandie, communes et pays
@@ -151,7 +159,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     titre: 'Humour normand : vidéos drôles de Normandie | Yadelagadou',
     description: `L’humour normand en vidéo : ${communes.length} communes filmées au smartphone, des fêtes, des foires, des rencontres drôles et des expressions bien de chez nous.`,
     fond: [communes.map(c => [c.lieu.id, c.videos.length]), resumeListe(dernieres), resumeListe(sansCommune), histoire],
-    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], communes, dernieres, vedettes, courtes, histoire,
+    donnees: [ariane([['Accueil', ''], ['Normandie', 'normandie/']])], dossiers: dossiers.filter(x => x.rubrique === 'normandie'), communes, dernieres, vedettes, courtes, histoire,
   });
   // Monde : toujours présente, même sans vidéo, car son adresse est publiée. Paroles de David (29/12/2026)
   const versMonde = (id, nom) => parLieu.has(id) ? `<a href="${esc(chemin0)}monde/${id}/">${nom}</a>` : nom;
@@ -172,7 +180,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     titre: 'Vidéos de voyage drôles : le monde avec humour | Voyagerieur',
     description: `Des vidéos de voyage drôles${nbPays > 1 ? ` dans ${nbPays} pays` : ''}, filmées au smartphone : galères, rencontres et fous rires, pays par pays, avec Voyagerieur.`,
     fond: [pays.map(p => [p.lieu.id, p.derniere.id, p.total]), resumeListe(longuesMondiales), recit, blocGaleres],
-    donnees: [ariane([['Accueil', ''], ['Monde', 'monde/']])], pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), dernieres: longuesMondiales, recit: recit + blocGaleres,
+    donnees: [ariane([['Accueil', ''], ['Monde', 'monde/']])], dossiers: dossiers.filter(x => x.rubrique === 'monde'), pays, bresilVide: lieux.bresil && !parLieu.has('bresil'), dernieres: longuesMondiales, recit: recit + blocGaleres,
   });
   // Des titres entiers seulement, tant qu'ils tiennent dans la description
   const avecTitres = (debut, l) => {
@@ -181,25 +189,39 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     return couper(s);
   };
   // « recit » dans data/lieux.json : [titre, paragraphe, …], avec des liens [texte](ID de la vidéo) : sa page, sinon YouTube
-  const raconter = recit => !recit?.length ? '' : `<div class="texte">${recit.map(([titre, ...p]) => `<h2>${esc(titre)}</h2>${p.map(t => `<p>${esc(t).replace(/ (?=[:;!?»])/g, '\u00a0').replace(/\[([^\]]+)\]\(([\w-]{11})\)/g, (_, nom, id) => {
+  // Un paragraphe peut aussi être une liste : ["…", "…"]
+  const raconter = recit => !recit?.length ? '' : `<div class="texte">${recit.map(([titre, ...p]) => `<h2>${esc(titre)}</h2>${p.map(t => Array.isArray(t) ? `<ul>${t.map(x => `<li>${lier(x)}</li>`).join('')}</ul>` : `<p>${lier(t)}</p>`).join('')}`).join('')}</div>`;
+  const lier = t => esc(t).replace(/« /g, '«\u00a0').replace(/ (?=[:;!?»])/g, '\u00a0').replace(/\[([^\]]+)\]\((\/[\w/-]+\/|https:\/\/[^\s)]+|[\w-]{11})\)/g, (_, nom, id) => {
+    if (id.startsWith('https://')) return `<a href="${id}" target="_blank" rel="noopener">${nom}</a>`;
+    // Une page du site : lien seulement si elle existe, pour ne jamais bloquer la publication
+    if (id.startsWith('/')) { const fin = id.split('/').at(-2); return parLieu.has(fin) || dossiers.some(x => x.id === fin) ? `<a href="${esc(chemin0 + id.slice(1))}">${nom}</a>` : nom; }
     const v = videos.find(x => x.id === id);
     return !v ? nom : v.url ? `<a href="${esc(chemin0 + v.url)}">${nom}</a>` : `<a href="${esc(lienYoutube(v))}" target="_blank" rel="noopener">${nom}</a>`;
-  })}</p>`).join('')}`).join('')}</div>`;
+  });
   const pageLieu = (lieu, l) => {
     const enPays = lieu.type === 'pays', chemin = `${enPays ? 'monde' : 'normandie'}/${lieu.id}/`;
     const principales = longues(l), petits = l.filter(v => !principales.includes(v));
     const intro = !l.length ? `Ouverture de la route en janvier 2027. Les vidéos tournées ${lieu.a} arriveront ici.`
       : lieu.intro || `${l.length > 1 ? `${l.length} vidéos tournées` : 'Une vidéo tournée'} ${lieu.a} par Voyagerieur, au smartphone et avec humour.`;
     ajouter(chemin, 'lieu', {
-      titre: [enPays ? `Voyage ${lieu.a} en vidéo, avec humour | Voyagerieur` : `${lieu.nom} en vidéo : l’humour normand avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
+      titre: lieu.titre || [enPays ? `Voyage ${lieu.a} en vidéo, avec humour | Voyagerieur` : `${lieu.nom} en vidéo : l’humour normand avec Voyagerieur`, `${lieu.nom} en vidéo avec Voyagerieur`].find((t, i) => i || t.length <= 60),
       description: l.length ? avecTitres(intro, principales.length ? principales : petits) : intro,
       fond: [intro, resumeListe(l), ...(lieu.recit ? [lieu.recit] : [])], indexable: l.length > 0,
       donnees: [ariane([['Accueil', ''], enPays ? ['Monde', 'monde/'] : ['Normandie', 'normandie/'], [lieu.nom, chemin]])],
-      lieu, intro, recit: l.length ? raconter(lieu.recit) : '', videos: principales, shorts: petits, voisines: proches({ lieu, themes: [...new Set(l.flatMap(v => v.themes))] }, 4),
+      dossiers: dossiersDe(l), lieu, intro, recit: l.length ? raconter(lieu.recit) : '', videos: principales, shorts: petits, voisines: proches({ lieu, themes: [...new Set(l.flatMap(v => v.themes))] }, 4),
     });
   };
   for (const [id, l] of parLieu) if (lieux[id].type !== 'region') pageLieu(lieux[id], l);
   if (lieux.bresil && !parLieu.has('bresil')) pageLieu(lieux.bresil, []);
+
+  for (const x of dossiers) {
+    const rubrique = x.rubrique === 'monde' ? ['Monde', 'monde/'] : ['Normandie', 'normandie/'];
+    ajouter(x.chemin, 'dossier', {
+      titre: x.titre, description: x.description, fond: [x.nom, x.plaque, x.recit, resumeListe(x.videos)],
+      donnees: [ariane([['Accueil', ''], rubrique, [x.nom, x.chemin]])],
+      dossier: x, rubrique, recit: raconter(x.recit), videos: longues(x.videos), shorts: x.videos.filter(v => v.short && !v.url).slice(0, 12), dossiers: dossiers.filter(y => y !== x),
+    });
+  }
 
   // Vidéos
   for (const v of classees.filter(v => v.url)) {
@@ -208,7 +230,7 @@ ${pourRire.length ? `<h3>Pour commencer</h3><ul>${pourRire.map(v => `<li><a href
     const urlLieu = l.type === 'region' ? 'normandie/' : `${enPays ? 'monde' : 'normandie'}/${l.id}/`;
     const [thumb] = vignette(v, true);
     ajouter(v.url, 'video', {
-      id: v.id, titre: complet, description: v.resume || `${v.titre}, une vidéo de Voyagerieur tournée ${l.a}.`, fond: fondVideo(v), v,
+      dossiers: dossiersDe([v]), id: v.id, titre: complet, description: v.resume || `${v.titre}, une vidéo de Voyagerieur tournée ${l.a}.`, fond: fondVideo(v), v,
       donnees: [
         { '@type': 'VideoObject', name: v.titre, description: v.resume || v.titre, thumbnailUrl: [thumb], uploadDate: v.publie, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: site + v.url, inLanguage: 'fr', ...(v.duree ? { duration: duree(v.duree) } : {}) },
         ariane([['Accueil', ''], ...(l.type === 'region' ? [] : [enPays ? ['Monde', 'monde/'] : ['Normandie', 'normandie/']]), [l.nom, urlLieu], [v.titre, v.url]]),

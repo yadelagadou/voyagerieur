@@ -52,3 +52,10 @@ La variable de dépôt `SITE_URL` (*Settings* > *Secrets and variables* > *Actio
   Pour un lien vers une vidéo : `[texte du lien](ID de la vidéo)`. Il mène à la page de la vidéo, sinon à YouTube.
 - **Vidéos conseillées à l'accueil** : liste `pourRire` dans `data/accueil.json` (des ID de vidéos qui ont une page).
 - **Titre d'une vidéo sur le site** : champ `titre` dans `data/overrides.json`. L'adresse de la page ne change pas.
+
+## Dossiers par thème
+
+`data/dossiers.json` : une page par thème (galères de voyage, caisses à savon…). La clé est l’adresse : elle ne change plus.
+Champs : `nom`, `rubrique` (`normandie` ou `monde`), `titre`, `plaque`, `description`, `recit`, `videos` (ID YouTube) et `theme`
+(facultatif : ajoute toutes les vidéos de ce thème de `data/themes.json`).
+Liens dans les textes : `[nom](ID de la vidéo)`, `[nom](/monde/egypte/)` ou `[nom](https://…)`.

@@ -1,27 +1,27 @@
 {
   "normandie": { "nom": "Normandie", "type": "region", "a": "en Normandie" },
   "seulline": { "nom": "Seulline", "type": "commune" },
-  "falaise": { "nom": "Falaise", "type": "commune", "intro": "Une fête de quartier et des Médiévales : Falaise vue par Voyagerieur." },
+  "falaise": { "nom": "Falaise", "type": "commune", "titre": "Falaise en vidéo : Médiévales et Faltaisies avec humour", "intro": "Une fête de quartier et des Médiévales : Falaise vue par Voyagerieur." },
   "courseulles-sur-mer": { "nom": "Courseulles-sur-Mer", "type": "commune", "alias": ["Courseulles"] },
   "sainte-mere-eglise": { "nom": "Sainte-Mère-Église", "type": "commune" },
-  "saint-lo": { "nom": "Saint-Lô", "type": "commune" },
-  "lessay": { "nom": "Lessay", "type": "commune" },
+  "saint-lo": { "nom": "Saint-Lô", "type": "commune", "titre": "Saint-Lô en vidéo : caisses à savon et humour normand" },
+  "lessay": { "nom": "Lessay", "type": "commune", "titre": "Lessay en vidéo : la foire et l’humour normand" },
   "val-d-arry": { "nom": "Val d’Arry", "type": "commune", "a": "au Val d’Arry" },
-  "aunay-sur-odon": { "nom": "Aunay-sur-Odon", "type": "commune",
+  "aunay-sur-odon": { "nom": "Aunay-sur-Odon", "type": "commune", "titre": "Aunay-sur-Odon en vidéo : course folle et humour normand",
     "recit": [
       ["Mon meilleur souvenir à Aunay-sur-Odon", "[La course de caisses à savon](B7CcsHAD0BM) !"],
       ["Mon plus gros fou rire", "[Les frères Gourdin](Q0bQHfnlJcc) ! Et pour la suite, il y a eu [la saucisse sans pain](ipsGgJiaCRE), à la fête de la musique."],
       ["Mon conseil pour la course de caisses à savon", "Renseignez-vous auprès du comité des fêtes d’Aunay-sur-Odon pour les prochaines années : je ne sais pas si elle sera reconduite."]
     ] },
-  "clecy": { "nom": "Clécy", "type": "commune" },
+  "clecy": { "nom": "Clécy", "type": "commune", "titre": "Clécy en vidéo : caisses à savon et humour normand" },
   "caumont-l-evente": { "nom": "Caumont-l’Éventé", "type": "commune" },
-  "bayeux": { "nom": "Bayeux", "type": "commune",
+  "bayeux": { "nom": "Bayeux", "type": "commune", "titre": "Bayeux en vidéo : Médiévales et humour normand",
     "recit": [
       ["Mon meilleur souvenir à Bayeux", "[Les Médiévales](TgmiDuN9gVg) !"],
       ["Mon plus gros fou rire", "[La trompette bouchée](WD86BRFXTL8) d’un guerrier à la corne molle !"],
       ["Mon conseil pour les Médiévales de Bayeux", "Laissez-vous transporter dans ce moment intemporel, tout simplement. Les gens jouent le jeu à fond !"]
     ] },
-  "trouville-sur-mer": { "nom": "Trouville-sur-Mer", "type": "commune", "alias": ["Trouville"],
+  "trouville-sur-mer": { "nom": "Trouville-sur-Mer", "type": "commune", "titre": "Trouville-sur-Mer en vidéo : fêtes, rallye et humour", "alias": ["Trouville"],
     "recit": [
       ["Mon meilleur souvenir à Trouville", "Les voitures anciennes du [rallye Paris-Trouville](21pTGjqQ_Qo)."],
       ["Mon plus gros fou rire", "Ma rencontre avec Gaëlle, dite [Monique](coJHHQIOef4) pour les intimes."],
@@ -30,7 +30,7 @@
   "bagnoles-de-l-orne": { "nom": "Bagnoles-de-l’Orne", "type": "commune" },
   "brectouville": { "nom": "Brectouville", "type": "commune" },
   "breville-sur-mer": { "nom": "Bréville-sur-Mer", "type": "commune" },
-  "caen": { "nom": "Caen", "type": "commune",
+  "caen": { "nom": "Caen", "type": "commune", "titre": "Caen en vidéo : carnaval étudiant, foire et humour normand",
     "recit": [
       ["Mon meilleur souvenir de tournage à Caen", "Ma rencontre avec Monsieur Micro-ondes, au [carnaval étudiant de Caen 2026](a9rqw3nkY7w). Il se promenait avec un micro-ondes sur la tête. Des carnavals, j’en ai couvert, mais ça, je n’avais jamais vu !"],
       ["Mon plus gros fou rire", "Toujours au carnaval, je vais voir le stand des secours et je demande de l’alcool et de la drogue. Réponse : « Non, c’est que de l’eau. » Et heureusement qu’ils sont là !"],
@@ -39,7 +39,7 @@
   "chalandrey": { "nom": "Chalandrey", "type": "commune" },
   "dives-sur-mer": { "nom": "Dives-sur-Mer", "type": "commune" },
   "epinay-sur-odon": { "nom": "Épinay-sur-Odon", "type": "commune" },
-  "granville": { "nom": "Granville", "type": "commune",
+  "granville": { "nom": "Granville", "type": "commune", "titre": "Carnaval de Granville 2027 : dates, conseils et vidéos",
     "recit": [
       ["Mon meilleur souvenir à Granville", "Le carnaval, filmé [à bord d’un char](y1aydwYT8yM) ! C’est une vraie chance d’avoir pu être embarqué pour filmer, tel un carnavalier."],
       ["Mon plus gros fou rire", "Mon reportage [derrière les chars](o3VoLbCrfcI), et le feu d’artifice tiré… en plein jour !"],
@@ -57,14 +57,14 @@
   "evrecy": { "nom": "Évrecy", "type": "commune", "a": "à Évrecy" },
   "deauville": { "nom": "Deauville", "type": "commune" },
   "bresil": { "nom": "Brésil", "type": "pays", "a": "au Brésil", "alias": ["Brasil", "Brazil", "Rio de Janeiro", "Salvador de Bahia", "São Paulo"] },
-  "albanie": { "nom": "Albanie", "type": "pays", "a": "en Albanie", "alias": ["Tirana"],
+  "albanie": { "nom": "Albanie", "type": "pays", "titre": "Voyage en Albanie : dangereux ou pas ? Avis et humour", "a": "en Albanie", "alias": ["Tirana"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Albanie", "Les déconnades avec ma femme ! Tout est dans [ma vidéo d’Albanie](1gUoBan_J3A), et aussi dans [le piège à ours](TPC1eKQGEAo)."],
       ["Un voyage en Albanie, est-ce dangereux ?", "Non ! Je ne me suis senti en danger à aucun moment. C’est un pays vraiment très sûr, je n’y ai eu absolument aucun problème de sécurité. Le seul bémol, ce sont les routes : j’y viens tout de suite."],
       ["Ma plus grosse galère : les routes", "Elles sont chaotiques, et pas toujours sécurisées…"],
       ["Mes conseils pour voyager en Albanie", "Louez une voiture. Sinon, c’est pas jouable : il y a très peu de transports en commun !", "Les paysages sont magnifiques, et [la gastronomie](rC18WceUikM) est incroyable !"]
     ] },
-  "tunisie": { "nom": "Tunisie", "type": "pays", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"],
+  "tunisie": { "nom": "Tunisie", "type": "pays", "titre": "Voyage en Tunisie : avis, sécurité et vidéos drôles", "a": "en Tunisie", "alias": ["Tunis", "Sousse", "Sidi Bou Saïd", "Nabeul"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Tunisie", "La scène au [Café des Délices, à Sidi Bou Saïd](pPdOvjSciOI), celui de la chanson de Patrick Bruel. La plus rigolote du voyage !"],
       ["Un voyage en Tunisie, est-ce dangereux ?", "À aucun moment je ne me suis senti en insécurité. Au contraire : depuis la révolution, la police est omniprésente à Tunis, en civil comme en uniforme. Du coup, tout le monde se tient à carreau !"],
@@ -75,71 +75,72 @@
     "recit": [
       ["Oman, juste un petit passage", "C’était une escale, donc je n’ai pas eu le temps d’y faire grand-chose. Quand même : le port de Mascate, le marché, la cuisine et des toilettes surprenantes. Tout est dans [mon escale de 14 h](NbvnOpzypkM)."]
     ] },
-  "philippines": { "nom": "Philippines", "type": "pays", "a": "aux Philippines", "alias": ["Cebu"],
+  "philippines": { "nom": "Philippines", "type": "pays", "titre": "Voyage aux Philippines : conseils et vidéos drôles", "a": "aux Philippines", "alias": ["Cebu"],
     "recit": [
       ["Ce qui m’a fait le plus rire aux Philippines", "Les scènes de [karaoké avec les locaux](t6krZQ10nLk), et aussi [le baseball virtuel](-IXT4zF_QT4). À découvrir !"],
       ["Ma plus grosse galère : la nourriture", "Quand on veut manger local, c’est exécrable. Enfin, pour ma part ! Je vous laisse juger avec [les pieds de cochon à poils durs](nyt_W2rF8aY)."],
       ["Un voyage aux Philippines, est-ce dangereux ?", "Non, c’est un pays sûr, mais il faut toujours rester prudent. Le niveau de vie n’est pas le même que chez nous : exhiber des bijoux ou un téléphone dernier cri n’est jamais une bonne idée. Là-bas comme ailleurs dans le monde !", "Le piège, c’est que les gens ont un large sourire, et ça met tout de suite en confiance. Alors confiance, mais méfiance quand même !"],
       ["Mon conseil pour voyager aux Philippines", "Ce pays est immense, et on s’y déplace d’île en île, en bateau. Inutile d’essayer de tout voir… ou alors, partez au moins six mois ! Moi, j’y ai passé [un mois, avec ses galères et ses pépites](2rmCbzq_XcE)."]
     ] },
-  "nicaragua": { "nom": "Nicaragua", "type": "pays", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"],
+  "nicaragua": { "nom": "Nicaragua", "type": "pays", "titre": "Voyage au Nicaragua : dangereux ? Mon avis en vidéo", "a": "au Nicaragua", "alias": ["Managua", "Ometepe", "Corn Island", "Little Corn Island", "Las Peñitas", "San Juan del Sur", "Masaya"],
     "recit": [
       ["Ce qui m’a fait le plus rire au Nicaragua", "Le défi que je m’étais imposé dans chaque ville : aller sonner la cloche des églises ! Là-bas, les curés vous ouvrent les portes, et même [les toits des cathédrales](BDFUREwB7Qo), pour arrondir les fins de mois. À Granada, [j’ai voulu sonner toutes les cloches](KXR5tbhnd-k). [Au guichet, on m’avait dit non](ZX9PZZEqFrQ)…"],
+      ["Un voyage au Nicaragua, est-ce dangereux ?", "De tous les pays que j’ai faits, c’est celui qui m’a paru le plus dangereux, surtout les marchés de la capitale, avec une caméra. Avant de partir, lisez [les conseils aux voyageurs](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/) de France Diplomatie."],
       ["Ma plus grosse galère : la sécurité", "Il faut faire attention, surtout dans la capitale, [Managua](UWRIbV-MhTM). Je suis tombé plusieurs fois sur des types, disons… ivres. Et dangereux, du coup.", "J’ai aussi sympathisé avec deux frangins anglais, des molosses ! Ils m’ont raconté s’être fait braquer au pistolet dans un bar, pour une addition qu’ils ont été forcés de payer deux fois. Et [à Rivas, une médecin m’a mis en garde](cfbRwfAdt4o). Donc oui, prudence !", "L’autre galère, c’est la santé : j’ai fini le voyage [cloué au lit, à Masaya](tdnM9Dy3cb8)."],
       ["Mon conseil pour voyager au Nicaragua", "Sortez des villes ! Allez surtout voir les deux îles, [Corn Island](A_67R6VZPMs) et [Little Corn Island](hR9ZFF7b5TU), et puis [l’île d’Ometepe](LB6M55IlDA0). Inoubliable.", "Et mon coup de cœur, c’est [Las Peñitas](pabIqhWV8xY), pour le calme et les plages désertes."]
     ] },
-  "egypte": { "nom": "Égypte", "type": "pays", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"],
+  "egypte": { "nom": "Égypte", "type": "pays", "titre": "Voyage en Égypte : pyramides, galères et vidéos drôles", "a": "en Égypte", "alias": ["Gizeh", "Le Caire", "Caire", "Vieux Caire"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Égypte", "La balade dans les ruelles de Gizeh ! Elle est dans [ma vidéo du Caire](2fEr3tcUmgM), à partir de 5:51. Et si vous êtes pressé, il y a [la version courte](B8xabC9Yklc)."],
       ["Ma plus grosse galère : séquestré dans un taxi", "Le chauffeur nous réclamait un billet de 200 et ne voulait plus nous laisser partir. Je ne voyageais pas seul, on était fatigués du voyage… On a fini par payer."],
       ["Peut-on visiter les pyramides de Gizeh sans guide ?", "Oui, et je le conseille même ! L’entrée dans la pyramide est payante, et à l’intérieur, il n’y a presque plus rien à voir. Ça reste une bonne expérience.", "Attention au dos : les passages sont étroits, et il faut rester courbé pendant toute la montée."],
       ["Mon conseil pour voyager en Égypte", "N’hésitez pas à laisser des pourboires : [la vie est tellement peu chère, là-bas](52j24gzYtJY) ! C’est peut-être un détail pour nous, mais pour eux, ça veut dire beaucoup. (Michel Berger… ou presque.)"]
     ] },
-  "cambodge": { "nom": "Cambodge", "type": "pays", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
+  "cambodge": { "nom": "Cambodge", "type": "pays", "titre": "Voyage au Cambodge : conseils, galères et vidéos drôles", "a": "au Cambodge", "alias": ["Phnom Penh", "Cambodia", "Angkor", "Angkor Wat", "Siem Reap"],
     "recit": [
       ["Ce qui m’a fait le plus rire au Cambodge", "À Phnom Penh, j’ai rencontré Philippe, un Français qui vend des crêpes sur sa mobylette. [Il m’a pris pour Marc Jolivet !](YjDt4gdUCtw) Du coup, il était tout content que je le filme, vous pensez bien !", "Juste derrière : [la pêche à la grenouille](c2Q0vFEMMNc), un sport si dangereux que le pêcheur avait gardé son casque."],
       ["Ma plus grosse galère : voyager entre deux vagues de Covid", "J’y suis allé entre deux périodes de Covid, et ça, c’était plutôt culotté ! À l’époque, si le test était positif, on vous gardait en quarantaine sur place, dans des lieux sordides. Heureusement pour moi, plus de stress que de mal. Mes résultats n’arrivaient pas : il m’a fallu aller les récupérer moi-même à l’Institut Pasteur, sur place. Ce n’était pas simple, mais avec de la volonté et du poing sur la table, tout a fini par s’arranger. J’en ai quand même tiré une vidéo : [le Cambodge et ses défis bureaucratiques](sVvY33AVIns).", "Je me suis aussi fait accoster par des individus qui prétendaient faire partie des autorités. Soi-disant, une personne contrôlée positive était assise à côté de moi dans l’avion ! J’ai continué mon chemin en les ignorant.", "L’autre galère, c’est la communication : là-bas, on ne parle pas beaucoup l’anglais. Ou alors très mal ! Ça commence [dès l’arrivée, avec la carte SIM](D5_dYn-_ii0)."],
       ["Ma chance : Angkor presque sans touristes", "Le bon côté du Covid, c’est qu’il y avait très peu de monde. J’ai pu visiter [les temples d’Angkor](NH7GFjGB0ZI) presque au calme. Une chance !"],
       ["Mon conseil pour voyager au Cambodge", "Méfiez-vous des singes : ils volent [les clés sur les motos](OeWjrjJooTo). Gardez les vôtres sur vous !", "Comme partout, attention dans les bidonvilles : il faut avoir le cœur et la sensibilité bien accrochés."]
     ] },
-  "vietnam": { "nom": "Vietnam", "type": "pays", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"],
+  "vietnam": { "nom": "Vietnam", "type": "pays", "titre": "Voyage au Vietnam : conseils, galères et vidéos drôles", "a": "au Vietnam", "alias": ["Ho Chi Minh", "Da Nang", "Hanoï"],
     "recit": [
       ["Mes meilleurs moments au Vietnam", "C’était mon premier voyage, et il est inoubliable ! Mon meilleur souvenir : [un karaoké improvisé chez l’habitant](zLUz5tJNEDo). [Ça chante partout, là-bas](_aXg2uV2W00) ! On y retrouve même des chansons françaises en vietnamien, comme « T’as le look, coco ». Oui, je l’ai chantée ! J’ai aussi vu [le Têt, le Nouvel An vietnamien](HODGEmL7CcE), avec ses lions sur des poteaux. Et puis il y a les rencontres improbables, avec des personnages hors du commun."],
       ["Ma plus grosse galère : traverser la rue", "Au Vietnam, même à pied, il y a du sport : [la rue à traverser](G7xBLr8EO_k). Ça s’apprend.", "On m’y a aussi volé mon portable, à l’arraché, depuis une moto. Mon conseil : ne téléphonez pas au bord de la route. Depuis, quand une moto passe près de moi, je serre mon téléphone."],
       ["Mon conseil pour voyager au Vietnam", "La cuisine est délicieuse, mais essayez aussi les restaurants végétariens : ce sont des as dans ce domaine, vraiment ! Pour vous mettre en appétit : [ce que j’ai mangé dans la rue](Db-mVOFzmjQ), durian compris."]
     ] },
-  "hongrie": { "nom": "Hongrie", "type": "pays", "a": "en Hongrie", "alias": ["Budapest"],
+  "hongrie": { "nom": "Hongrie", "type": "pays", "titre": "Voyage en Hongrie : Budapest en vidéos drôles", "a": "en Hongrie", "alias": ["Budapest"],
     "recit": [
       ["Mon souvenir de Hongrie", "Un pays riche par son architecture, mais où la vie a l’air dure et où les gens n’ont pas l’air de rouler sur l’or. Comme dans beaucoup de pays de l’Est, j’ai trouvé ça un peu triste."],
       ["Ma plus grosse galère : la gastronomie", "Pas très ragoûtante ! [Jean-Pierre Coffe aurait hurlé](9Uqa_UC1Hiw). Et je ne vous parle pas [du pâté en tube](oNyVbit5GEQ)."]
     ] },
-  "inde": { "nom": "Inde", "type": "pays", "a": "en Inde", "alias": ["India", "Mumbai", "Goa", "New Delhi", "Delhi", "Chennai", "Cochin"],
+  "inde": { "nom": "Inde", "type": "pays", "titre": "Voyage en Inde : conseils, galères et vidéos drôles", "a": "en Inde", "alias": ["India", "Mumbai", "Goa", "New Delhi", "Delhi", "Chennai", "Cochin"],
     "recit": [
       ["Ce qui m’a fait le plus rire en Inde", "Les vaches sacrées au milieu de la circulation, en plein centre-ville ! C’est dingue : elles ont tous les droits, là-bas. J’ai même croisé [une vache fumeuse](BB_Q_6FwDN4).", "Et mon moment inoubliable : [chanter du Johnny à la guitare, à Cochin](in4Tyz76S3A), entouré de vaches et d’une bande de jeunes."],
       ["Ma plus grosse galère : la carte bancaire", "Impossible de réserver en ligne avec ma carte. Le code de vérification arrivait sur mon 06 français, et moi, comme toujours en voyage, j’avais pris une carte SIM locale. Le code partait donc d’un côté, et moi j’étais de l’autre. C’est [l’office du tourisme qui m’a sauvé](FUqvkl89Tjo)."],
       ["Mes conseils pour voyager en Inde", "Installez Google Pay : là-bas, c’est instauré partout. Vérifiez quand même avant le départ que cela marche avec votre carte, car en Inde l’application repose surtout sur des comptes bancaires indiens.", "Et n’hésitez pas à prendre l’avion. C’est un pays immense, et sinon, c’est parti pour 48 heures de bus. Cela dit, j’ai aussi testé [l’avion en panne et la baston dans le bus](FUqvkl89Tjo), et [les bus sans portes ni vitres](qd5UH0JtsvQ).", "Côté cuisine, on mange bien et très épicé, mais [méfiez-vous de la tourista](m9m9SgF4Zug).", "Pour un premier voyage, commencez par [Goa](A7qj58xb9FY) : c’est le Portugal au prix de l’Inde. Et à [Bombay](0p0e2dDFxI0), emportez des bouchons d’oreilles.", "Enfin, préparez-vous : on ne revient pas indemne d’un voyage en Inde. Moi, [j’ai terminé à Delhi](nULmRoHhCmg), et je suis rentré chamboulé."]
     ] },
-  "maroc": { "nom": "Maroc", "type": "pays", "a": "au Maroc", "alias": ["Morocco", "Tanger", "Tangier", "Fès", "Meknès"],
+  "maroc": { "nom": "Maroc", "type": "pays", "titre": "Voyage au Maroc : Fès, Tanger et vidéos drôles", "a": "au Maroc", "alias": ["Morocco", "Tanger", "Tangier", "Fès", "Meknès"],
     "recit": [
       ["Ce qui m’a fait le plus rire au Maroc", "Les lieux insolites ! [Un tabac-charcutier à Tanger](i2av6u9YQW8), un chanteur de rue à la ramasse, [un dentiste d’un autre temps à Fès](UvZJ-_8BPMI)… Non, vraiment, c’est à voir : ça fait partie de ce que j’ai pu tourner de plus drôle. Commencez par [le côté insolite de Fès](FMh5OcczAb4) ou par [mon aventure en solo à Tanger](Fl_W6bwVWS4)."],
       ["Ma plus grosse galère : les souks et les médinas", "On s’y perd, ce sont de vrais labyrinthes. Et si on demande sa route, c’est bakchich obligatoire !"],
       ["Fès est-elle une ville dangereuse ?", "Dans certains quartiers de la médina, j’ai essuyé quelques crachats. Je ne comprends pas l’arabe, mais à l’intonation, je sentais bien que ce n’étaient pas des compliments !", "Dans ces cas-là, je coupe la caméra, je la range et je continue mon chemin d’un pas ferme et décidé. Il est important de montrer qu’on n’a pas peur… au moins dans un premier temps, le temps de s’éloigner du bourbier."],
       ["Mon conseil pour voyager au Maroc", "Marchez à pied et perdez-vous dans les médinas. Ça peut être stressant, mais c’est toujours une aventure !"]
     ] },
-  "thailande": { "nom": "Thaïlande", "type": "pays", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"],
+  "thailande": { "nom": "Thaïlande", "type": "pays", "titre": "Voyage en Thaïlande : conseils et vidéos drôles", "a": "en Thaïlande", "alias": ["Thailand", "Bangkok", "Chiang Rai"],
     "recit": [
       ["Mes meilleurs moments en Thaïlande", "Les échanges avec les locaux. Ils sont vraiment, mais vraiment chaleureux, généreux et accueillants ! À voir en vidéo : [chez l’habitant](DZA7xsptnF8) et [l’auto-stop en Thaïlande](BXQ6uyA2p-Q)."],
       ["Ma plus grosse galère : le petit déjeuner", "La Thaïlande est un pays facile, idéal pour débuter en mode baroudeur, sac à dos. Par contre, j’ai eu affaire à un petit déjeuner explosif ! Ils n’y vont pas mollo sur les épices."],
       ["Mon conseil pour voyager en Thaïlande", "Attention aux chiens ! Autant les Thaïlandais sont sympas et souriants, autant les chiens sont cons, en grande majorité."],
       ["Et la nuit, à Bangkok ?", "C’est une autre ambiance : [Khaosan Road en mode WTF](Qo5_glskZWE), avec un crocodile, un crapaud, un cadavre et une folle."]
     ] },
-  "grece": { "nom": "Grèce", "type": "pays", "a": "en Grèce", "alias": ["Mykonos"],
+  "grece": { "nom": "Grèce", "type": "pays", "titre": "Voyage en Grèce : Mykonos en vidéos drôles", "a": "en Grèce", "alias": ["Mykonos"],
     "recit": [
       ["Mon souvenir de Grèce", "Des paysages de carte postale : du bleu, du blanc, avec des nuances de… de… ben, bleu et blanc !", "Côté ambiance, en revanche, j’ai trouvé que ça faisait un peu la gueule. Il faut dire que la vie a l’air dure, là-bas : j’ai eu l’impression que le pays ne s’était toujours pas remis de sa crise."],
       ["Ce qu’il en reste en vidéo", "Un compagnon qui m’entraîne au bout de la nuit pour [le kébab de minuit](_zZ3M5aQ4jE), [une moussaka](vRy390Mjklk) et [deux pêcheurs à Mykonos](Zg4MAt4WrTA)."]
     ] },
   "paris": { "nom": "Paris", "type": "pays", "a": "à Paris", "alias": ["Foire du Trône"] },
-  "etats-unis": { "nom": "États-Unis", "type": "pays", "a": "aux États-Unis", "alias": ["Chicago"],
+  "etats-unis": { "nom": "États-Unis", "type": "pays", "titre": "Voyage aux États-Unis : ma nuit d’enfer à Chicago", "a": "aux États-Unis", "alias": ["Chicago"],
     "recit": [
       ["Ma plus grosse galère de voyage, tous pays confondus", "Je me suis retrouvé à Chicago sans hôtel et sans téléphone. J’ai passé la nuit sur un banc, dans un couloir d’immeuble, à dormir d’un seul œil, tel un squatteur. C’est [ma nuit d’enfer à Chicago](dwGYvLFKxjk)."]
     ] }

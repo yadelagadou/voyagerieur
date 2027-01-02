@@ -1,0 +1,112 @@
+{
+  "galeres-de-voyage": {
+    "nom": "Galères de voyage",
+    "rubrique": "monde",
+    "titre": "Anecdotes de voyage drôles : mes pires galères en vidéo",
+    "plaque": "Mes anecdotes de voyage les plus drôles. Enfin, drôles après.",
+    "description": "Séquestré dans un taxi au Caire, perdu sans hôtel à Chicago, un scorpion au réveil : mes galères et anecdotes de voyage les plus drôles, en vidéo.",
+    "recit": [
+      ["Une galère de voyage, c’est une anecdote qui ne fait pas encore rire", "Je filme mes voyages au smartphone, avec leurs beautés et leurs galères. Toutes celles qui suivent me sont arrivées. Sur le moment, je riais moins."],
+      ["Les transports : « Attention au départ »", "En Inde, [mon avion était en panne](FUqvkl89Tjo). J’ai attendu six heures à bord, pendant qu’un technicien soudait les fils devant tout le monde. Ensuite, j’ai pris le bus : il y a eu une baston.", "À Tunis, [mon train pour Sousse](hrxoSebOjY0) avait deux heures de retard, puis deux de plus. Il n’est jamais parti. Pour réclamer, il faut un pantalon long et pas de casquette.", "Au Nicaragua, on rejoint [Little Corn Island](hR9ZFF7b5TU) en panga, un petit bateau à moteur. Les vagues étaient si creuses que tout le bateau criait."],
+      ["Les taxis et le stop, version égyptienne", "Au Caire, un chauffeur de taxi réclamait un billet de 200 et ne voulait plus nous laisser sortir. On était fatigués, on a payé. Je raconte tout sur [la page Égypte](/monde/egypte/).", "Au retour, on a tenté [l’auto-stop jusqu’à l’aéroport](2fEr3tcUmgM). Notre chauffeur s’est fait arrêter au barrage, et il a pris une amende. On était persuadés d’être en retard : l’avion l’était encore plus."],
+      ["Les nuits : avec ou sans hôtel", "Ma plus grosse galère, tous pays confondus, c’est [Chicago](dwGYvLFKxjk) : ni hôtel, ni téléphone. J’ai dormi sur un banc, dans un couloir d’immeuble, et d’un seul œil.", "À [Corn Island](A_67R6VZPMs), l’hôtel existait, mais il restait introuvable. Et à Little Corn Island, j’ai trouvé un scorpion au réveil. Depuis, je regarde dans mes chaussures."],
+      ["La santé : on rigole moins", "À [Masaya, au Nicaragua](tdnM9Dy3cb8), je suis resté cloué au lit. Au total : cinq jours et 7 kilos en moins. C’est un régime que je ne recommande à personne.", "Et pour [quitter le Cambodge en plein Covid](sVvY33AVIns), il fallait un test. « Ils m’ont tué le nez ! »"],
+      ["Mes conseils pour éviter les galères de voyage", ["Entre deux vols, prévoyez une grosse marge.", "Avec un taxi, mettez-vous d’accord sur le prix avant de monter.", "Arrivez de jour dans les endroits perdus, surtout sans connexion internet.", "Gardez votre téléphone loin du bord de la route : au Vietnam, on m’a volé le mien depuis une moto.", "Avant de partir, lisez [les conseils aux voyageurs de France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/)."], "Et si la galère arrive quand même, filmez. Ça ne règle rien, mais ça fait une vidéo."]
+    ],
+    "videos": ["FUqvkl89Tjo", "hrxoSebOjY0", "2fEr3tcUmgM", "hR9ZFF7b5TU", "A_67R6VZPMs", "tdnM9Dy3cb8", "sVvY33AVIns", "dwGYvLFKxjk", "S5Nf2oNzrKo"]
+  },
+  "plats-bizarres": {
+    "nom": "Plats bizarres",
+    "rubrique": "monde",
+    "titre": "Plats bizarres du monde : tarentule, durian et pâté en tube",
+    "plaque": "La nourriture bizarre, goûtée pour vous. Ne me remerciez pas.",
+    "description": "Quel goût a une tarentule ? Et le durian ? Les plats les plus bizarres que j’ai goûtés en voyage, du Cambodge à la Hongrie, avec mon avis et mes vidéos.",
+    "recit": [
+      ["Quel goût a une tarentule ?", "Au Cambodge, on mange de la mygale frite. [J’ai goûté](bkKiFHMDcOI), et personne ne m’avait forcé. Ça craque comme une chips, en plus farineux, avec un goût plutôt acide. Dans le film, je dis que ce n’est pas si mauvais. Avec le recul, ce n’est pas terrible.", "Si vous êtes pressé, il y a [la version courte](3gWhbPQKH6g). La tarentule, elle, ne l’était plus."],
+      ["Quel goût a le durian ?", "Je l’ai goûté en glace, [au Vietnam](Db-mVOFzmjQ). Ça a le goût de ce que sent l’œuf pourri. Je vous le déconseille. Pour le reste, la cuisine de rue au Vietnam ne m’a presque jamais déçu."],
+      ["Les pieds de cochon à poils durs des Philippines", "Manger local aux Philippines, c’était ma plus grosse galère là-bas. Je vous laisse juger avec [les pieds de cochon à poils durs](nyt_W2rF8aY). J’ai aussi testé [la saucisse rouge](qcjvJn86j7g), et cherché du beurre : [7 euros la plaquette](pSFRmi_nDoc)."],
+      ["Le pâté en tube de Budapest", "En Hongrie, le pâté se vend [en tube](oNyVbit5GEQ). Pensez à bien lire l’étiquette avant de vous brosser les dents. Pour le reste, [Jean-Pierre Coffe aurait hurlé](9Uqa_UC1Hiw)."],
+      ["Ce que je n’ai pas osé goûter", "Au Vietnam, j’ai vu des œufs de cent ans, des œufs avec le poussin dedans et des pattes de poule. Je les ai bien regardés, et c’est tout. Au Cambodge, il y avait aussi des serpents sur le marché. Je n’en ai pas mangé. Ou alors, je l’ignore encore."],
+      ["Mes conseils pour goûter sans finir au lit", ["Choisissez un stand où ça tourne, avec des plats cuits devant vous et servis très chauds.", "Méfiez-vous du piment, surtout des petits : j’ai croqué dedans, au Vietnam.", "En Inde, buvez de l’eau en bouteille bien fermée, et évitez les glaçons.", "Gardez du riz ou du pain à portée de main."], "Pour la fameuse tourista, tout est dans [ma street food en Inde](m9m9SgF4Zug)."]
+    ],
+    "videos": ["bkKiFHMDcOI", "Db-mVOFzmjQ", "m9m9SgF4Zug", "qcjvJn86j7g", "pSFRmi_nDoc", "3gWhbPQKH6g", "nyt_W2rF8aY", "oNyVbit5GEQ", "9Uqa_UC1Hiw", "rC18WceUikM", "p61kUtKGG8o"]
+  },
+  "singes-voleurs": {
+    "nom": "Singes voleurs",
+    "rubrique": "monde",
+    "titre": "Singes voleurs et animaux drôles filmés en voyage",
+    "plaque": "Singes voleurs, vache fumeuse et chameau tatoué.",
+    "description": "Un singe qui fouille les motos, un autre qui vole une glace, une vache qui a l’air de fumer : mes vidéos d’animaux drôles en voyage, et mes conseils.",
+    "recit": [
+      ["Le singe voleur du Cambodge", "J’en ai filmé un [en plein travail](OeWjrjJooTo). Il se servait dans le porte-bagages d’une moto, et il est reparti avec un peigne. Ces singes-là prennent aussi les clés. Les miennes étaient dans ma poche."],
+      ["Des singes qui lancent des pierres", "Ça m’est arrivé deux fois. À [Kep, au Cambodge](EC0pIARIRDc), ils étaient sur les hauteurs et moi en contrebas. J’ai mis mon casque de moto, puis j’ai battu en retraite.", "À [Da Nang, au Vietnam](10v1kak3dyM), même accueil. Une dame, elle, s’est fait voler sa glace. Le singe l’a mangée devant elle, en faisant son crâneur."],
+      ["Les singes électriciens de Delhi", "À [Chawri Bazar](nULmRoHhCmg), ils sont énormes, et ils se promènent sur les fils électriques. Vu l’état des câbles, ce sont peut-être eux qui font les branchements."],
+      ["La vache qui fume, et les autres", "En Inde, j’ai croisé [une vache avec une tige au coin de la bouche](BB_Q_6FwDN4). On aurait dit une cigarette qui fait rire. En Égypte, le chameau était [tatoué](Dv5DBy4pX-I). Et au Nicaragua, [un taxi imite le chat](utit4HY1NlA) : ce n’est pas vraiment un animal, mais il fait des efforts.", "En Normandie aussi, on a du niveau : [une poule à lunettes rouges](bZJnTv5vQJM), à la foire de Lessay."],
+      ["Que faire face à un singe voleur ?", ["Gardez vos clés, vos lunettes et votre téléphone sur vous, bien rangés.", "Ne mangez pas devant lui, et ne le nourrissez pas.", "Gardez vos distances, même s’il est mignon.", "Ne laissez rien dans le porte-bagages de la moto.", "En cas de morsure ou de griffure, lavez à l’eau et au savon, et voyez vite un médecin."], "Et si vous avez un casque, mettez-le. Je parle d’expérience."]
+    ],
+    "videos": ["OeWjrjJooTo", "EC0pIARIRDc", "10v1kak3dyM", "nULmRoHhCmg", "BB_Q_6FwDN4", "bZJnTv5vQJM", "Dv5DBy4pX-I", "utit4HY1NlA", "eG72no74rGg", "GVLnVct27b8"]
+  },
+  "expressions-normandes": {
+    "nom": "Expressions normandes",
+    "rubrique": "normandie",
+    "titre": "Expressions normandes drôles : pluie, heula et jurons",
+    "plaque": "Parler normand, même quand il pleut. Surtout quand il pleut.",
+    "description": "« Heula », « boujou », « il pleut comme vache qui pisse » : des expressions normandes drôles, avec leur signification, et l’humour normand en vidéo.",
+    "recit": [
+      ["Mes expressions normandes préférées", ["« Nom de dieu de bon dieu ! » : ça marche pour tout.", "« Noudoudiou ! » : la même chose, en plus pressé.", "« Oh la vache ! » : « incroyable ! ». Je ne suis pas sûr que l’origine soit vraiment normande, mais on l’utilise beaucoup ici."], "« Oh la vache ! », je la chante dans [Yadelagadou](qdWUDwJrI-g), ma chanson sur la Normandie. Elle se termine tout nu dans la gadoue."],
+      ["Les expressions normandes sur la pluie", "La mienne : « Il pleut comme vache qui pisse ! » Je suppose que vous comprenez la signification. Mais les spécialistes vont beaucoup plus loin. L’association Magène recense [une quarantaine de termes](https://magene.fr/vocabulaire-des-pluies-normandes/) pour parler de la pluie. En voici quelques-uns :", ["« Dracher » : pleuvoir.", "« Y’r’pleut » : il pleut encore.", "« Eune pissie de cat » : une petite averse sans conséquence. Mot à mot, un pipi de chat.", "« Eune chilaée » : une sacrée averse.", "« La riplleure » : il pleut et il fait soleil en même temps.", "« I tumbe des pyiches dé chent sous » : il tombe des pièces de cent sous. C’est la pluie qui fait du bien après la sécheresse."]],
+      ["Que veut dire « heula » ?", "« Heula », ou « heulô », exprime la surprise. C’est le « oh là là » normand. Il sert quand on est étonné, et quand on voit le ciel."],
+      ["« Boujou » et les mots de tous les jours", ["« Boujou » : bonjour, et aussi au revoir.", "« À tantôt » : à cet après-midi, ou à bientôt.", "« Passer la toile » : passer la serpillière.", "« La clenche » : la poignée de porte.", "« Dans la quart » : dans l’angle.", "« Avoir de la goule » : être une grande gueule.", "« Bouiner » : bricoler, s’occuper à des petites choses.", "« Bacouetter » : bavarder.", "« Muler » : bouder."], "Ces mots viennent des lexiques des offices de tourisme [du Pays de Vire](https://www.paysdevire-normandie-tourisme.fr/les-bases-du-patois-normand/) et [de Coutances](https://www.tourisme-coutances.fr/vivez-lexperience/du-patrimoine/vous-parlez-normand-on-vous-apprend-un-peu-de-patois-local/). L’orthographe et la prononciation changent d’un coin à l’autre."],
+      ["Le Mont-Saint-Michel est-il normand ou breton ?", "Il est en Normandie, dans la Manche. Le proverbe dit : « Le Couesnon dans sa folie a mis le Mont en Normandie. » Je l’ai découvert quand j’étais pianiste chez la Mère Poulard, au Mont-Saint-Michel, dans les années 2010."],
+      ["Où rencontrer des Normands, des vrais ?", "Dans les fêtes de village et les foires. À [Épinay-sur-Odon](xfYBXb8zoXM), Guste m’a présenté ses outils à manivelle. À [Brectouville](wsCKrQGchpQ), Daniel m’a montré ses tracteurs de 1935 et 1937. Souriez le premier, ça marche partout."]
+    ],
+    "videos": ["qdWUDwJrI-g", "xfYBXb8zoXM", "wsCKrQGchpQ", "ye8V9fLimxs", "-SH5jdXKuXo", "6rT8B6qdqxY"]
+  },
+  "caisses-a-savon-normandie": {
+    "nom": "Caisses à savon",
+    "rubrique": "normandie",
+    "theme": "caisses à savon",
+    "titre": "Caisses à savon en Normandie : les courses les plus drôles",
+    "plaque": "Pas de moteur, mais beaucoup de rires.",
+    "description": "Une carotte pilotée par un lapin, des sardines en décapotable, des caddies à 65 km/h : les courses de caisses à savon en Normandie, filmées avec humour.",
+    "recit": [
+      ["Trois courses de caisses à savon filmées en Normandie", ["[Saint-Lô](cSTvTv67Z08), dans la Manche : fin septembre, en plein centre-ville. L’entrée est gratuite.", "[Clécy](lzGDb0MXXkg), en Suisse normande : en septembre. L’édition 2026 s’est courue de nuit.", "[Aunay-sur-Odon](B7CcsHAD0BM), dans le Calvados : une seule édition, en 2024. Pour la prochaine, mystère."], "Les dates changent d’une année à l’autre. Vérifiez auprès de la mairie ou du comité des fêtes avant de prendre la route."],
+      ["Les caisses à savon les plus folles", ["La carotte et [son lapin rose](rkSYxzdWWLE), à Saint-Lô.", "[Les sardines en décapotable](rP2HpeTD9GQ), bien serrées, à Saint-Lô aussi.", "[La basket géante](KBISW2fehCY) de Clécy.", "[La vache et le terre-neuve](4fhFrOcPNzA) d’Aunay-sur-Odon.", "[Les frères Gourdin](Q0bQHfnlJcc), toujours à Aunay : mon plus gros fou rire là-bas."]],
+      ["Est-ce que ça va vite ?", "Oui ! À Clécy, il y a eu des pointes à 65 km/h. Les engins sont faits maison, avec des caddies et du papier mâché. C’est très rassurant quand on est au bord de la piste. Une voiture est d’ailleurs arrivée droit sur moi."],
+      ["Mes conseils pour regarder une course", ["Arrivez tôt, pour admirer les engins à l’arrêt.", "Gardez toujours un œil sur la piste. J’ai failli apprendre à voler.", "Restez derrière les barrières, surtout avec des enfants."], "Et si vous voulez rire encore, les gens déguisés sont aussi [au carnaval de Granville](/normandie/granville/) et [au carnaval étudiant de Caen](/normandie/caen/)."]
+    ],
+    "videos": ["cSTvTv67Z08", "lzGDb0MXXkg", "B7CcsHAD0BM", "rkSYxzdWWLE", "rP2HpeTD9GQ", "KBISW2fehCY", "4fhFrOcPNzA", "Q0bQHfnlJcc", "Lj7h4SnoYkc"]
+  },
+  "fetes-medievales-normandie": {
+    "nom": "Fêtes médiévales",
+    "rubrique": "normandie",
+    "theme": "médiévales",
+    "titre": "Fêtes médiévales en Normandie : Bayeux, Falaise et Caen",
+    "plaque": "Cottes de mailles, troubadours et trompette foireuse.",
+    "description": "Médiévales de Bayeux, de Falaise et Banquet fantastique de Caen : dates 2027, tarifs, conseils et vidéos drôles des fêtes médiévales en Normandie.",
+    "recit": [
+      ["Quelles fêtes médiévales voir en Normandie en 2027 ?", ["[Les Médiévales de Bayeux](TgmiDuN9gVg) : annoncées du 2 au 4 juillet 2027, pour la 40e édition. L’entrée était gratuite quand j’y suis allé.", "[Les Médiévales de Falaise](EN0yPnV6lfU) : annoncées les 14 et 15 août 2027, au pied du château. Le marché médiéval et la parade étaient gratuits en 2026, une autre zone était payante.", "[Le Banquet fantastique de Caen](qf5NCoRmOys) : l’été, gratuit. Les dates et le lieu sont à vérifier auprès de la ville."], "Regardez le programme officiel avant de partir. Un chevalier, ça peut changer d’avis."],
+      ["Ce qui m’a fait le plus rire", "À Bayeux, la trompette foireuse d’[un guerrier à la corne molle](WD86BRFXTL8). Il y a des sons qu’on n’oublie pas.", "À Falaise, messire m’a proposé [du café et des semelles en bois](ffp2TDDSpeQ). Ne cherchez pas, il n’y a aucun rapport. Il y avait aussi l’écriture à la plume, mais [à la plume de dinde](J4lGeC7eSPI).", "À Caen, Dame Garance préparait un poulet au gingembre et du vin de sauge. Rien qu’à l’odeur, je ne marchais plus très droit."],
+      ["Combien pèse une cotte de mailles ?", "Celle que j’ai soupesée à Falaise pesait 13 kilos. Et le casque, 6 kilos sur la tête. On comprend mieux pourquoi les combattants ont l’air un petit peu lourdauds."],
+      ["Faut-il venir déguisé ?", "Ce n’est pas obligatoire. À Bayeux, j’étais en civil, et personne ne me l’a reproché. J’y ai trouvé beaucoup de bienveillance et de bonne humeur."],
+      ["Mes conseils pour en profiter", ["Restez toute la journée, et déjeunez sur place.", "Parlez aux exposants : ce sont souvent des passionnés, et ils jouent le jeu à fond.", "Laissez-vous transporter. C’est plus facile que de porter le casque."]]
+    ],
+    "videos": ["TgmiDuN9gVg", "EN0yPnV6lfU", "qf5NCoRmOys", "WD86BRFXTL8", "ffp2TDDSpeQ", "J4lGeC7eSPI", "q0mMjD8j5oU", "DHf7XPlp8Oc"]
+  },
+  "fetes-insolites-normandie": {
+    "nom": "Fêtes insolites",
+    "rubrique": "normandie",
+    "titre": "Fêtes de village et festivals insolites en Normandie",
+    "plaque": "Le calendrier des fêtes où l’on rigole. Prévoir des bottes.",
+    "description": "Carnavals, foires, vieux tracteurs, marionnettes et cochon de Bayeux : mon calendrier des fêtes insolites de Normandie, mois par mois, avec les vidéos.",
+    "recit": [
+      ["Quelles fêtes insolites voir en Normandie, mois par mois ?", "Je les ai toutes filmées. Les dates bougent d’une année à l’autre : vérifiez toujours auprès de la commune ou de l’organisateur."],
+      ["En hiver et au printemps : carnavals et manivelles", ["Février : [le carnaval de Granville](/normandie/granville/). L’édition 2027 est annoncée du 5 au 9 février.", "Mars : [le carnaval étudiant de Caen](a9rqw3nkY7w), annoncé le jeudi 18 mars 2027. J’y ai rencontré un homme avec un micro-ondes sur la tête.", "1er mai : [la fête d’Épinay-sur-Odon](xfYBXb8zoXM), ses vieux moteurs et ses outils à manivelle."]],
+      ["En juin et juillet : chars, marionnettes et Moyen Âge", ["Autour du 21 juin : [la Saint-Jean de Percy](pfXKGI-iuv4), mon village natal. Le défilé de chars a lieu tous les deux ans.", "Début juillet : [les Médiévales de Bayeux](TgmiDuN9gVg). D’autres sont dans [mes fêtes médiévales](/fetes-medievales-normandie/).", "Juillet : [RéciDives](yn-TN1qTNPg), le festival de marionnettes de Dives-sur-Mer.", "Juillet : [Les Faltaisies](UQmFY-j_ObY), à Falaise, où je me suis incrusté dans une fête de quartier."]],
+      ["En août : la mer et les tracteurs", ["Fin juillet ou début août : [la Fête de la mer de Trouville](b0M892R40Vs), avec ses chiens sauveteurs et ses maquereaux.", "Août : [la Fête de la Mer de Courseulles](BDwMuEL907Q), et sa kermesse.", "Fin août : [les vieux tracteurs de Seulline](ye8V9fLimxs), où les panneaux étaient à l’envers."]],
+      ["À la rentrée : foires, caisses à savon et cochons", ["Deuxième semaine de septembre : [la foire de Lessay](bZJnTv5vQJM) et sa poule à lunettes.", "Septembre : [les courses de caisses à savon](/caisses-a-savon-normandie/), à Clécy et à Saint-Lô.", "Octobre : [le FêNo](XXCIZu3V_PY), à Caen ou à Rouen selon les années, avec son concours du cochon de Bayeux."]],
+      ["Comment trouver une bonne fête de village ?", "Regardez les affiches ! C’est comme ça que j’ai trouvé [le concours du plus gros tracteur](wsCKrQGchpQ), à Brectouville. Pour moi, une bonne fête, c’est la convivialité, l’échange et le plein air. À [Chalandrey](-SH5jdXKuXo), il y avait même du football dans des bulles géantes."]
+    ],
+    "videos": ["bZJnTv5vQJM", "xfYBXb8zoXM", "pfXKGI-iuv4", "yn-TN1qTNPg", "b0M892R40Vs", "BDwMuEL907Q", "ye8V9fLimxs", "wsCKrQGchpQ", "-SH5jdXKuXo", "S2VnYr_w0mc", "XXCIZu3V_PY", "UQmFY-j_ObY"]
+  }
+}
